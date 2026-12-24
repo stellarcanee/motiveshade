@@ -207,6 +207,9 @@ jobs:
           git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "public/episodes/$EP"; git diff --cached --quiet || { git commit -q -m "Ses $EP (#$NO)"; git pull -q --rebase origin "$ANA"; git push -q origin "HEAD:$ANA"; }
           gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/ses-notu.md
+      - name: Hatanın nedenini yaz
+        if: ${{ failure() }}
+        run: if [ -f out/ses-hata.md ]; then { printf '🔎 **Neden:** '; cat out/ses-hata.md; } > out/h.md; gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/h.md; fi
   video:
     name: "Video"
     needs: [karar, birlestir, ses]
