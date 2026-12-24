@@ -20,6 +20,7 @@ def find_voice():
     if ref in mine: return ref
     near = [x for x in mine if re.search(r"stellarcane|voice|ses", x.split("/")[-1])]
     if len(near) == 1: print("Ses örneği adından bulundu."); return near[0]
+    if len(mine) == 1: print("Hesaptaki tek veri seti kullanılıyor."); return mine[0]   # the notebook checks that it holds a voice recording
     if mine: dur(f"`{USER}` hesabında {len(mine)} veri seti var ama ses örneği olan seçilemedi. Adresinin son kısmını GitHub'da `SES_VERISI` değişkenine yaz.")
     dur(f"`{USER}` Kaggle hesabında hiç veri seti yok. Ses örneği başka bir hesapta olabilir ya da bu hesaba henüz yüklenmemiş.")
 VOICE = find_voice()
