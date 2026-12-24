@@ -3,7 +3,7 @@
 Konuyu yaz, onay ver, videoyu indir. Uzun video ve Short, İngilizce ve Almanca.
 
 ## Yeni bölüm
-1. **Issues → New issue.** Başlık `Bölüm: ` ile başlasın, örneğin `Bölüm: Neden esnemek bulaşıcı?` Konuyu Claude seçsin istersen `Bölüm: sen seç`. Açıklamaya uzunluğu yaz: *yalnızca Short*, *2–4 dakika + Short* ya da *8–10 dakika + Short*.
+1. **Issues → New issue.** Başlık `Bölüm: ` ile başlasın, örneğin `Bölüm: Neden esnemek bulaşıcı?` Konuyu Claude seçsin istersen `Bölüm: sen seç`. Her bölüm 8–10 dakikalık bir uzun video ve onun içinden çıkan 2–3 Short olur. Özel isteğin varsa açıklamaya yaz.
 2. Claude araştırır, metni ve sahneleri yazar. Türkçe metin ve sahne resimleri aynı sayfaya yorum olarak gelir.
 3. Yorum yaz:
 

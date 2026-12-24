@@ -1,7 +1,7 @@
 // One picture per sentence, before any video is rendered: node scripts/preview.mjs <episode> [lang]
 import {bundle} from '@remotion/bundler';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
-import {mkdirSync, readFileSync} from 'node:fs';
+import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import path from 'node:path';
 const [ep, only] = process.argv.slice(2), plan = JSON.parse(readFileSync(`public/episodes/${ep}/plan.json`, 'utf8'));
@@ -18,8 +18,13 @@ for (const lang of only ? [only] : plan.langs) for (const o of plan.outputs) {
     }
     f0 += s.frames;
   }
-  const cols = o.w > o.h ? 4 : 7;
-  execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-pattern_type', 'glob', '-i', `${dir}/*.jpg`, '-vf', `scale=${o.w > o.h ? 640 : 360}:-1,tile=${cols}x${Math.ceil(files.length / cols)}:padding=8`, '-frames:v', '1', `out/resimler/ozet-${o.id}-${lang}.jpg`]);
+  // several readable sheets instead of one endless picture
+  const wide = o.w > o.h, cols = wide ? 4 : 7, per = wide ? 20 : 14;
+  for (let k = 0; k * per < files.length; k++) {
+    const part = files.slice(k * per, (k + 1) * per), list = `${dir}/liste.txt`;
+    writeFileSync(list, part.map((f) => `file '${path.resolve(f)}'\n`).join(''));
+    execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-vf', `scale=${wide ? 640 : 360}:-1,tile=${cols}x${Math.ceil(part.length / cols)}:padding=8`, '-frames:v', '1', `out/resimler/ozet-${o.id}-${lang}-${k + 1}.jpg`]);
+  }
   console.log(`✓ ${o.id} ${lang}: ${files.length} resim`);
 }
 await puppeteerInstance.close({silent: true}).catch(() => {});

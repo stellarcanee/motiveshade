@@ -5,11 +5,12 @@ Channel: the hidden reason behind everyday things. English main language, German
 **Signature:** Moti lives the question. His **shadow** knows the hidden reason. The shadow must do something in every episode, and the ending pays it off.
 
 ## Format
-- Long: 8 to 10 minutes is the goal (about 110 to 150 lines, 45 to 65 scenes). Early episodes may be shorter.
-- Shorts: 30 to 75 s, `shorts: [{id, title, scenes}]`, built from scenes of the same episode. A Short must work alone: hook in the first second, answer inside, payoff at the end.
+- Every episode is one long video of 8:20 to 10 minutes (about 110 to 140 lines, 45 to 60 scenes) plus 2 or 3 Shorts cut from it. The checker refuses less than 8 minutes. Length comes from story, never from padding or repetition.
+- Shorts: 30 to 75 s, `shorts: [{id, title, scenes}]`, made only of scenes of the same episode. Plan them while outlining: each needs its own small question, hook in the first second, answer inside, payoff at the end, and must make sense without the rest. Two Shorts share at most one scene.
+- Long story in 5 to 7 chapters. Each chapter answers one question and opens the next. A new surprise at least every 45 seconds. The answer to the title question comes in the first third; the rest makes it bigger.
 - `"long": false` makes a stand-alone Short.
 - Story: an action the viewer can try (first 3 s) → question → mechanism → experiment → twist → try it yourself → payoff → next question.
-- Every episode needs at least one `custom` scene drawn only for it (`src/scenes/<topic>/`, register in `src/scenes/index.ts`). The opening should be custom.
+- Every episode needs at least four `custom` scenes drawn only for it, spread over the whole video (`src/scenes/<topic>/`, register in `src/scenes/index.ts`). The opening should be custom.
 
 ## Writing
 - One idea per line, at most ~110 characters. Spoken language, no filler, no rhetorical templates repeated between episodes.

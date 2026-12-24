@@ -46,6 +46,18 @@ for (const s of ep.scenes) {
 }
 for (const sh of ep.shorts ?? []) for (const x of sh.scenes) if (!ids.includes(x)) errors.push(`Short ${sh.id}: "${x}" sahnesi yok.`);
 if (!test) {
+  // length is estimated like in build.py until the voice exists; ms01 was the short pilot
+  const est = (t, c) => (t ?? '').length / c + 0.25, talk = (l) => Math.max(est(l.en, 14), est(l.de, 14.5) / 1.2);
+  const len = (s) => { const d = (s.lines ?? []).map(talk); return s.type === 'custom' ? s.lines.reduce((r, l, i) => r + Math.max((s.lines[i + 1]?.at ?? s.seconds) - l.at, d[i] + 0.12), s.lines[0]?.at ?? 0) : 0.35 + d.reduce((a, b) => a + b + 0.28, 0) - 0.28 + (s.tail ?? 0.6); };
+  const sum = (l) => l.reduce((a, id2) => a + len(ep.scenes.find((s) => s.id === id2) ?? {lines: [], type: ''}), 0), dk = (x) => `${Math.floor(x / 60)}:${String(Math.round(x % 60)).padStart(2, '0')}`;
+  if (ep.long !== false && ep.episode > 1) {
+    const T = sum(ids), nc = ep.scenes.filter((s) => s.type === 'custom').length;
+    if (T < 480) errors.push(`Uzun video tahminen ${dk(T)}. En az 8:00 olmalı.`); else if (T > 660) warns.push(`Uzun video tahminen ${dk(T)}, hedef 8:20 ile 10:00.`);
+    if (nc < 4) errors.push(`Bölüme özel çizilmiş ${nc} sahne var, en az 4 olmalı.`);
+    if (!((ep.shorts ?? []).length >= 2 && ep.shorts.length <= 3)) errors.push('Uzun videodan 2 ya da 3 Short çıkmalı.');
+    (ep.shorts ?? []).forEach((a, i) => ep.shorts.slice(i + 1).forEach((b) => { const o = a.scenes.filter((x) => b.scenes.includes(x)).length; if (o > 1) errors.push(`Short ${a.id} ve ${b.id} ${o} sahneyi paylaşıyor, en fazla 1 olabilir.`); }));
+  }
+  if (ep.episode > 1) for (const sh of ep.shorts ?? []) { const x = sum(sh.scenes); if (x < 25 || x > 80) errors.push(`Short ${sh.id} tahminen ${Math.round(x)} sn, 30 ile 75 arası olmalı.`); }
   if (!existsSync(file(id, 'sources.md'))) errors.push('sources.md yok. Kaynaksız bölüm yayınlanmaz.');
   if (!ep.thumb?.text) errors.push('"thumb" (kapak) eksik.'); if (!ep.youtube?.description?.de) errors.push('"youtube" açıklaması (en + de) eksik.');
   const sig = (s) => s.type === 'custom' ? s.component : s.type === 'moti' ? `moti-${s.set ?? 'room'}` : s.type;

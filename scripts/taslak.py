@@ -6,7 +6,7 @@ subprocess.run(["git", "add", "-A"], check=True)
 base = "origin/" + os.environ.get("ANA", "main")
 new = [f for f in run("git", "-c", "core.quotepath=off", "diff", "--cached", "--name-only", "HEAD").stdout.split("\n") if f]
 total = [f for f in run("git", "-c", "core.quotepath=off", "diff", "--cached", "--name-only", base).stdout.split("\n") if f]
-ok = lambda f: re.match(r"^(public/episodes/ms\d+-[a-z0-9-]+/(video\.json|sources\.md)|src/scenes/[\w./-]+\.tsx?|src/(icons|Stage)\.tsx|src/poses\.ts)$", f)
+ok = lambda f: re.match(r"^(public/episodes/ms\d+-[a-z0-9-]+/(video\.json|sources\.md|notlar\.md)|src/scenes/[\w./-]+\.tsx?|src/(icons|Stage)\.tsx|src/poses\.ts)$", f)
 bad = [f for f in new if not ok(f)]
 eps = sorted({f.split("/")[2] for f in total if f.startswith("public/episodes/")})
 problems = []
@@ -14,6 +14,7 @@ if bad: problems.append("İzin verilmeyen dosya değişti: " + ", ".join(bad))
 if len(eps) != 1: problems.append(f"Tam bir bölüm klasörü bekleniyordu, bulunan: {', '.join(eps) or 'yok'}")
 ep = eps[0] if len(eps) == 1 else ""
 if ep and run("git", "cat-file", "-e", f"{base}:public/episodes/{ep}/video.json").returncode == 0: problems.append(f"{ep} zaten yayın dalında var, değiştirilemez.")
+if ep and os.path.exists(f"public/episodes/{ep}/notlar.md"): problems.append("Yazım yarıda: notlar.md hâlâ duruyor.")
 if ep and not problems:
     for cmd in (["npx", "tsc", "--noEmit"], ["node", "scripts/check.mjs", ep, "--before-voice"]):
         r = run(*cmd)
@@ -31,7 +32,7 @@ if ep and os.path.exists(f"public/episodes/{ep}/video.json"):
         src = f"public/episodes/{ep}/sources.md"
         if os.path.exists(src): o += ["<details><summary>Kaynaklar</summary>", "", open(src, encoding="utf-8").read().strip(), "", "</details>", ""]
     except Exception as e: problems.append(f"video.json okunamadı: {e}")
-pics = sorted(glob.glob("out/resimler/ozet-*.jpg"))
+pics = sorted(glob.glob("out/resimler/ozet-*.jpg"), key=lambda p: ("short" in p, p))
 if pics: o += ["### Sahneler", ""] + [f"**{os.path.basename(p)[5:-4]}**\n\n![{os.path.basename(p)}](@@RESIM@@/{os.path.basename(p)})\n" for p in pics]
 if problems: o = ["⚠️ **Taslak henüz bitmedi.** Kaldığı yerden sürdürmek için `devam` yaz.", "", "```", *problems, "```", ""] + o
 else: o += ["---", "**Ne yapmak istersin?** Buraya yorum olarak yaz:", "- `onay` → ses ve videolar üretilir", "- `düzelt: ...` → isteğini yazarsın, taslak yenilenir"]
