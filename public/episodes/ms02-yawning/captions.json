@@ -1,0 +1,5602 @@
+[
+ {
+  "text": "Rule",
+  "start": 0.0,
+  "end": 0.766
+ },
+ {
+  "text": "for",
+  "start": 0.766,
+  "end": 1.0
+ },
+ {
+  "text": "this",
+  "start": 1.0,
+  "end": 1.128
+ },
+ {
+  "text": "video:",
+  "start": 1.128,
+  "end": 1.511
+ },
+ {
+  "text": "don't",
+  "start": 1.809,
+  "end": 2.085
+ },
+ {
+  "text": "yawn.",
+  "start": 2.085,
+  "end": 2.34
+ },
+ {
+  "text": "Moti",
+  "start": 3.508,
+  "end": 3.806
+ },
+ {
+  "text": "is",
+  "start": 3.806,
+  "end": 4.061
+ },
+ {
+  "text": "sure",
+  "start": 4.061,
+  "end": 4.168
+ },
+ {
+  "text": "he",
+  "start": 4.168,
+  "end": 4.359
+ },
+ {
+  "text": "can",
+  "start": 4.359,
+  "end": 4.508
+ },
+ {
+  "text": "do",
+  "start": 4.508,
+  "end": 4.657
+ },
+ {
+  "text": "it.",
+  "start": 4.657,
+  "end": 4.785
+ },
+ {
+  "text": "His",
+  "start": 5.61,
+  "end": 5.95
+ },
+ {
+  "text": "shadow",
+  "start": 5.95,
+  "end": 6.291
+ },
+ {
+  "text": "has",
+  "start": 6.291,
+  "end": 6.589
+ },
+ {
+  "text": "other",
+  "start": 6.589,
+  "end": 6.887
+ },
+ {
+  "text": "plans.",
+  "start": 6.887,
+  "end": 7.248
+ },
+ {
+  "text": "Mouth",
+  "start": 8.327,
+  "end": 9.136
+ },
+ {
+  "text": "wide,",
+  "start": 9.136,
+  "end": 9.412
+ },
+ {
+  "text": "eyes",
+  "start": 9.518,
+  "end": 9.731
+ },
+ {
+  "text": "shut,",
+  "start": 9.731,
+  "end": 10.178
+ },
+ {
+  "text": "arms",
+  "start": 10.518,
+  "end": 10.667
+ },
+ {
+  "text": "up.",
+  "start": 10.667,
+  "end": 10.901
+ },
+ {
+  "text": "And",
+  "start": 13.937,
+  "end": 14.497
+ },
+ {
+  "text": "there",
+  "start": 14.497,
+  "end": 14.837
+ },
+ {
+  "text": "it",
+  "start": 14.837,
+  "end": 14.937
+ },
+ {
+  "text": "goes.",
+  "start": 14.937,
+  "end": 15.937
+ },
+ {
+  "text": "Moti",
+  "start": 16.317,
+  "end": 16.577
+ },
+ {
+  "text": "caught",
+  "start": 16.577,
+  "end": 16.857
+ },
+ {
+  "text": "it.",
+  "start": 16.857,
+  "end": 17.077
+ },
+ {
+  "text": "How",
+  "start": 17.524,
+  "end": 17.822
+ },
+ {
+  "text": "can",
+  "start": 17.822,
+  "end": 18.12
+ },
+ {
+  "text": "someone",
+  "start": 18.12,
+  "end": 18.418
+ },
+ {
+  "text": "else's",
+  "start": 18.418,
+  "end": 18.907
+ },
+ {
+  "text": "yawn",
+  "start": 18.907,
+  "end": 19.311
+ },
+ {
+  "text": "take",
+  "start": 19.311,
+  "end": 19.609
+ },
+ {
+  "text": "over",
+  "start": 19.609,
+  "end": 19.822
+ },
+ {
+  "text": "your",
+  "start": 19.822,
+  "end": 20.056
+ },
+ {
+  "text": "face?",
+  "start": 20.056,
+  "end": 20.226
+ },
+ {
+  "text": "Did",
+  "start": 20.963,
+  "end": 21.204
+ },
+ {
+  "text": "you",
+  "start": 21.204,
+  "end": 21.365
+ },
+ {
+  "text": "just",
+  "start": 21.365,
+  "end": 21.586
+ },
+ {
+  "text": "yawn?",
+  "start": 21.586,
+  "end": 22.028
+ },
+ {
+  "text": "Or",
+  "start": 22.028,
+  "end": 22.792
+ },
+ {
+  "text": "are",
+  "start": 22.792,
+  "end": 23.073
+ },
+ {
+  "text": "you",
+  "start": 23.073,
+  "end": 23.354
+ },
+ {
+  "text": "fighting",
+  "start": 23.354,
+  "end": 23.535
+ },
+ {
+  "text": "one",
+  "start": 23.535,
+  "end": 23.796
+ },
+ {
+  "text": "right",
+  "start": 23.796,
+  "end": 24.038
+ },
+ {
+  "text": "now?",
+  "start": 24.038,
+  "end": 24.259
+ },
+ {
+  "text": "That",
+  "start": 24.846,
+  "end": 25.548
+ },
+ {
+  "text": "it",
+  "start": 25.548,
+  "end": 25.772
+ },
+ {
+  "text": "spreads",
+  "start": 25.772,
+  "end": 25.995
+ },
+ {
+  "text": "is",
+  "start": 25.995,
+  "end": 26.208
+ },
+ {
+  "text": "easy",
+  "start": 26.208,
+  "end": 26.442
+ },
+ {
+  "text": "to",
+  "start": 26.442,
+  "end": 26.697
+ },
+ {
+  "text": "test.",
+  "start": 26.697,
+  "end": 26.91
+ },
+ {
+  "text": "People",
+  "start": 28.745,
+  "end": 29.165
+ },
+ {
+  "text": "watched",
+  "start": 29.165,
+  "end": 30.285
+ },
+ {
+  "text": "a",
+  "start": 30.285,
+  "end": 30.545
+ },
+ {
+  "text": "man",
+  "start": 30.545,
+  "end": 30.865
+ },
+ {
+  "text": "yawn",
+  "start": 30.865,
+  "end": 31.285
+ },
+ {
+  "text": "for",
+  "start": 31.285,
+  "end": 31.485
+ },
+ {
+  "text": "five",
+  "start": 31.485,
+  "end": 31.705
+ },
+ {
+  "text": "minutes.",
+  "start": 31.705,
+  "end": 32.205
+ },
+ {
+  "text": "Fifty-five",
+  "start": 32.565,
+  "end": 32.745
+ },
+ {
+  "text": "percent",
+  "start": 32.745,
+  "end": 32.925
+ },
+ {
+  "text": "yawned.",
+  "start": 33.545,
+  "end": 34.105
+ },
+ {
+  "text": "When",
+  "start": 34.632,
+  "end": 35.432
+ },
+ {
+  "text": "the",
+  "start": 35.432,
+  "end": 35.592
+ },
+ {
+  "text": "man",
+  "start": 35.592,
+  "end": 35.732
+ },
+ {
+  "text": "only",
+  "start": 35.732,
+  "end": 36.032
+ },
+ {
+  "text": "smiled,",
+  "start": 36.032,
+  "end": 36.612
+ },
+ {
+  "text": "it",
+  "start": 38.312,
+  "end": 38.432
+ },
+ {
+  "text": "was",
+  "start": 38.432,
+  "end": 38.632
+ },
+ {
+  "text": "twenty-one",
+  "start": 38.632,
+  "end": 39.132
+ },
+ {
+  "text": "percent.",
+  "start": 39.132,
+  "end": 39.632
+ },
+ {
+  "text": "In",
+  "start": 40.104,
+  "end": 40.904
+ },
+ {
+  "text": "Nottingham,",
+  "start": 40.904,
+  "end": 41.644
+ },
+ {
+  "text": "thirty-six",
+  "start": 41.644,
+  "end": 42.604
+ },
+ {
+  "text": "adults",
+  "start": 42.604,
+  "end": 43.084
+ },
+ {
+  "text": "watched",
+  "start": 43.084,
+  "end": 43.404
+ },
+ {
+  "text": "videos",
+  "start": 43.404,
+  "end": 43.744
+ },
+ {
+  "text": "of",
+  "start": 43.744,
+  "end": 44.004
+ },
+ {
+  "text": "people",
+  "start": 44.004,
+  "end": 44.204
+ },
+ {
+  "text": "yawning.",
+  "start": 44.204,
+  "end": 44.604
+ },
+ {
+  "text": "Sometimes",
+  "start": 45.673,
+  "end": 46.133
+ },
+ {
+  "text": "they",
+  "start": 46.133,
+  "end": 46.333
+ },
+ {
+  "text": "were",
+  "start": 46.333,
+  "end": 46.553
+ },
+ {
+  "text": "told:",
+  "start": 46.553,
+  "end": 46.673
+ },
+ {
+  "text": "go",
+  "start": 46.673,
+  "end": 46.913
+ },
+ {
+  "text": "ahead.",
+  "start": 46.913,
+  "end": 47.433
+ },
+ {
+  "text": "Sometimes:",
+  "start": 47.433,
+  "end": 48.533
+ },
+ {
+  "text": "hold",
+  "start": 48.533,
+  "end": 48.873
+ },
+ {
+  "text": "it",
+  "start": 48.873,
+  "end": 49.053
+ },
+ {
+  "text": "in.",
+  "start": 49.053,
+  "end": 49.233
+ },
+ {
+  "text": "Holding",
+  "start": 49.782,
+  "end": 50.162
+ },
+ {
+  "text": "back",
+  "start": 50.162,
+  "end": 50.542
+ },
+ {
+  "text": "did",
+  "start": 50.542,
+  "end": 50.882
+ },
+ {
+  "text": "something",
+  "start": 50.882,
+  "end": 51.322
+ },
+ {
+  "text": "odd.",
+  "start": 51.322,
+  "end": 51.722
+ },
+ {
+  "text": "The",
+  "start": 52.282,
+  "end": 52.542
+ },
+ {
+  "text": "urge",
+  "start": 52.542,
+  "end": 52.902
+ },
+ {
+  "text": "to",
+  "start": 52.902,
+  "end": 53.302
+ },
+ {
+  "text": "yawn",
+  "start": 53.302,
+  "end": 53.962
+ },
+ {
+  "text": "grew.",
+  "start": 53.962,
+  "end": 54.362
+ },
+ {
+  "text": "Some",
+  "start": 54.955,
+  "end": 55.515
+ },
+ {
+  "text": "yawns",
+  "start": 55.515,
+  "end": 56.215
+ },
+ {
+  "text": "came",
+  "start": 56.215,
+  "end": 56.335
+ },
+ {
+  "text": "out",
+  "start": 56.335,
+  "end": 56.915
+ },
+ {
+  "text": "squashed,",
+  "start": 57.055,
+  "end": 57.695
+ },
+ {
+  "text": "but",
+  "start": 58.215,
+  "end": 58.375
+ },
+ {
+  "text": "people",
+  "start": 58.375,
+  "end": 58.655
+ },
+ {
+  "text": "stayed",
+  "start": 58.655,
+  "end": 59.035
+ },
+ {
+  "text": "just",
+  "start": 59.035,
+  "end": 59.555
+ },
+ {
+  "text": "as",
+  "start": 59.555,
+  "end": 59.855
+ },
+ {
+  "text": "catchable.",
+  "start": 59.855,
+  "end": 60.255
+ },
+ {
+  "text": "Then",
+  "start": 60.747,
+  "end": 61.427
+ },
+ {
+  "text": "they",
+  "start": 61.427,
+  "end": 61.807
+ },
+ {
+  "text": "measured",
+  "start": 61.807,
+  "end": 62.067
+ },
+ {
+  "text": "the",
+  "start": 62.067,
+  "end": 62.407
+ },
+ {
+  "text": "brain",
+  "start": 62.407,
+  "end": 62.627
+ },
+ {
+  "text": "area",
+  "start": 62.627,
+  "end": 62.907
+ },
+ {
+  "text": "that",
+  "start": 62.907,
+  "end": 63.207
+ },
+ {
+  "text": "drives",
+  "start": 63.207,
+  "end": 63.787
+ },
+ {
+  "text": "your",
+  "start": 63.787,
+  "end": 64.227
+ },
+ {
+  "text": "muscles.",
+  "start": 64.227,
+  "end": 64.567
+ },
+ {
+  "text": "The",
+  "start": 65.752,
+  "end": 66.292
+ },
+ {
+  "text": "more",
+  "start": 66.292,
+  "end": 66.592
+ },
+ {
+  "text": "excitable",
+  "start": 66.592,
+  "end": 67.072
+ },
+ {
+  "text": "it",
+  "start": 67.072,
+  "end": 67.272
+ },
+ {
+  "text": "was,",
+  "start": 67.272,
+  "end": 67.852
+ },
+ {
+  "text": "the",
+  "start": 67.852,
+  "end": 68.332
+ },
+ {
+  "text": "more",
+  "start": 68.332,
+  "end": 68.512
+ },
+ {
+  "text": "a",
+  "start": 68.512,
+  "end": 68.712
+ },
+ {
+  "text": "person",
+  "start": 68.712,
+  "end": 68.892
+ },
+ {
+  "text": "tended",
+  "start": 68.892,
+  "end": 69.212
+ },
+ {
+  "text": "to",
+  "start": 69.212,
+  "end": 69.532
+ },
+ {
+  "text": "catch",
+  "start": 69.532,
+  "end": 69.732
+ },
+ {
+  "text": "yawns.",
+  "start": 69.732,
+  "end": 70.292
+ },
+ {
+  "text": "So",
+  "start": 70.734,
+  "end": 71.014
+ },
+ {
+  "text": "here",
+  "start": 71.014,
+  "end": 71.254
+ },
+ {
+  "text": "is",
+  "start": 71.254,
+  "end": 71.934
+ },
+ {
+  "text": "one",
+  "start": 71.934,
+  "end": 72.534
+ },
+ {
+  "text": "likely",
+  "start": 72.534,
+  "end": 72.954
+ },
+ {
+  "text": "answer.",
+  "start": 72.954,
+  "end": 73.574
+ },
+ {
+  "text": "You",
+  "start": 74.754,
+  "end": 74.874
+ },
+ {
+  "text": "see",
+  "start": 74.874,
+  "end": 75.034
+ },
+ {
+  "text": "a",
+  "start": 75.034,
+  "end": 75.234
+ },
+ {
+  "text": "yawn.",
+  "start": 75.234,
+  "end": 75.394
+ },
+ {
+  "text": "That",
+  "start": 75.843,
+  "end": 76.603
+ },
+ {
+  "text": "nudges",
+  "start": 76.603,
+  "end": 77.183
+ },
+ {
+  "text": "your",
+  "start": 77.183,
+  "end": 77.683
+ },
+ {
+  "text": "movement",
+  "start": 77.683,
+  "end": 78.203
+ },
+ {
+  "text": "system",
+  "start": 78.203,
+  "end": 78.663
+ },
+ {
+  "text": "to",
+  "start": 78.663,
+  "end": 79.043
+ },
+ {
+  "text": "make",
+  "start": 79.043,
+  "end": 79.183
+ },
+ {
+  "text": "the",
+  "start": 79.183,
+  "end": 79.383
+ },
+ {
+  "text": "same",
+  "start": 79.383,
+  "end": 79.603
+ },
+ {
+  "text": "one.",
+  "start": 79.603,
+  "end": 79.783
+ },
+ {
+  "text": "Nobody",
+  "start": 80.291,
+  "end": 80.791
+ },
+ {
+  "text": "decides",
+  "start": 80.791,
+  "end": 81.151
+ },
+ {
+  "text": "to",
+  "start": 81.151,
+  "end": 81.371
+ },
+ {
+  "text": "copy.",
+  "start": 81.371,
+  "end": 81.631
+ },
+ {
+  "text": "It",
+  "start": 82.271,
+  "end": 82.451
+ },
+ {
+  "text": "happens",
+  "start": 82.451,
+  "end": 82.671
+ },
+ {
+  "text": "almost",
+  "start": 82.671,
+  "end": 82.991
+ },
+ {
+  "text": "like",
+  "start": 82.991,
+  "end": 83.191
+ },
+ {
+  "text": "a",
+  "start": 83.191,
+  "end": 83.351
+ },
+ {
+  "text": "reflex.",
+  "start": 83.351,
+  "end": 83.651
+ },
+ {
+  "text": "They",
+  "start": 84.227,
+  "end": 84.667
+ },
+ {
+  "text": "even",
+  "start": 84.667,
+  "end": 84.907
+ },
+ {
+  "text": "turned",
+  "start": 84.907,
+  "end": 85.087
+ },
+ {
+  "text": "that",
+  "start": 85.087,
+  "end": 85.327
+ },
+ {
+  "text": "area",
+  "start": 85.327,
+  "end": 85.507
+ },
+ {
+  "text": "up",
+  "start": 85.507,
+  "end": 86.067
+ },
+ {
+  "text": "with",
+  "start": 86.067,
+  "end": 86.427
+ },
+ {
+  "text": "a",
+  "start": 86.427,
+  "end": 86.587
+ },
+ {
+  "text": "gentle",
+  "start": 86.587,
+  "end": 86.827
+ },
+ {
+  "text": "electric",
+  "start": 86.827,
+  "end": 87.247
+ },
+ {
+  "text": "current.",
+  "start": 87.247,
+  "end": 87.487
+ },
+ {
+  "text": "And",
+  "start": 87.985,
+  "end": 88.585
+ },
+ {
+  "text": "the",
+  "start": 88.585,
+  "end": 88.785
+ },
+ {
+  "text": "urge",
+  "start": 88.785,
+  "end": 88.965
+ },
+ {
+  "text": "to",
+  "start": 88.965,
+  "end": 89.305
+ },
+ {
+  "text": "yawn",
+  "start": 89.305,
+  "end": 89.685
+ },
+ {
+  "text": "rose",
+  "start": 89.685,
+  "end": 90.065
+ },
+ {
+  "text": "with",
+  "start": 90.065,
+  "end": 90.325
+ },
+ {
+  "text": "it.",
+  "start": 90.325,
+  "end": 90.525
+ },
+ {
+  "text": "That",
+  "start": 91.286,
+  "end": 91.666
+ },
+ {
+  "text": "shows",
+  "start": 91.666,
+  "end": 92.046
+ },
+ {
+  "text": "how",
+  "start": 92.046,
+  "end": 92.366
+ },
+ {
+  "text": "it",
+  "start": 92.366,
+  "end": 92.526
+ },
+ {
+  "text": "can",
+  "start": 92.526,
+  "end": 92.726
+ },
+ {
+  "text": "happen.",
+  "start": 92.726,
+  "end": 93.066
+ },
+ {
+  "text": "But",
+  "start": 93.466,
+  "end": 93.566
+ },
+ {
+  "text": "what",
+  "start": 93.566,
+  "end": 93.746
+ },
+ {
+  "text": "is",
+  "start": 93.746,
+  "end": 93.926
+ },
+ {
+  "text": "it",
+  "start": 93.926,
+  "end": 94.046
+ },
+ {
+  "text": "good",
+  "start": 94.046,
+  "end": 94.146
+ },
+ {
+  "text": "for?",
+  "start": 94.146,
+  "end": 94.426
+ },
+ {
+  "text": "First,",
+  "start": 94.924,
+  "end": 95.524
+ },
+ {
+  "text": "what",
+  "start": 95.844,
+  "end": 96.084
+ },
+ {
+  "text": "can",
+  "start": 96.084,
+  "end": 96.384
+ },
+ {
+  "text": "set",
+  "start": 96.384,
+  "end": 96.604
+ },
+ {
+  "text": "it",
+  "start": 96.604,
+  "end": 96.804
+ },
+ {
+  "text": "off?",
+  "start": 96.804,
+  "end": 97.264
+ },
+ {
+  "text": "More",
+  "start": 97.524,
+  "end": 97.904
+ },
+ {
+  "text": "than",
+  "start": 97.904,
+  "end": 98.224
+ },
+ {
+  "text": "you",
+  "start": 98.224,
+  "end": 98.384
+ },
+ {
+  "text": "might",
+  "start": 98.384,
+  "end": 98.604
+ },
+ {
+  "text": "think.",
+  "start": 98.604,
+  "end": 98.904
+ },
+ {
+  "text": "Seeing",
+  "start": 99.286,
+  "end": 100.066
+ },
+ {
+  "text": "it,",
+  "start": 100.066,
+  "end": 100.486
+ },
+ {
+  "text": "hearing",
+  "start": 100.746,
+  "end": 101.106
+ },
+ {
+  "text": "it,",
+  "start": 101.106,
+  "end": 101.466
+ },
+ {
+  "text": "reading",
+  "start": 101.626,
+  "end": 101.906
+ },
+ {
+  "text": "about",
+  "start": 101.906,
+  "end": 102.266
+ },
+ {
+  "text": "it,",
+  "start": 102.266,
+  "end": 102.486
+ },
+ {
+  "text": "even",
+  "start": 102.626,
+  "end": 102.906
+ },
+ {
+  "text": "thinking",
+  "start": 102.906,
+  "end": 103.206
+ },
+ {
+  "text": "about",
+  "start": 103.206,
+  "end": 103.526
+ },
+ {
+  "text": "it.",
+  "start": 103.526,
+  "end": 103.686
+ },
+ {
+  "text": "In",
+  "start": 104.19,
+  "end": 104.53
+ },
+ {
+  "text": "another",
+  "start": 104.53,
+  "end": 104.79
+ },
+ {
+  "text": "test,",
+  "start": 104.79,
+  "end": 105.11
+ },
+ {
+  "text": "people",
+  "start": 105.47,
+  "end": 105.51
+ },
+ {
+  "text": "simply",
+  "start": 105.51,
+  "end": 106.51
+ },
+ {
+  "text": "read",
+  "start": 106.51,
+  "end": 107.25
+ },
+ {
+  "text": "for",
+  "start": 107.25,
+  "end": 107.61
+ },
+ {
+  "text": "five",
+  "start": 107.61,
+  "end": 107.97
+ },
+ {
+  "text": "minutes.",
+  "start": 107.97,
+  "end": 108.35
+ },
+ {
+  "text": "With",
+  "start": 108.937,
+  "end": 109.417
+ },
+ {
+  "text": "a",
+  "start": 109.417,
+  "end": 109.537
+ },
+ {
+  "text": "text",
+  "start": 109.537,
+  "end": 109.737
+ },
+ {
+  "text": "about",
+  "start": 109.737,
+  "end": 110.657
+ },
+ {
+  "text": "yawning,",
+  "start": 110.657,
+  "end": 111.317
+ },
+ {
+  "text": "thirty",
+  "start": 112.337,
+  "end": 112.427
+ },
+ {
+  "text": "percent",
+  "start": 112.427,
+  "end": 112.517
+ },
+ {
+  "text": "reported",
+  "start": 112.837,
+  "end": 113.157
+ },
+ {
+  "text": "a",
+  "start": 113.157,
+  "end": 113.377
+ },
+ {
+  "text": "yawn.",
+  "start": 113.377,
+  "end": 113.417
+ },
+ {
+  "text": "With",
+  "start": 113.927,
+  "end": 114.207
+ },
+ {
+  "text": "a",
+  "start": 114.207,
+  "end": 114.307
+ },
+ {
+  "text": "text",
+  "start": 114.307,
+  "end": 114.507
+ },
+ {
+  "text": "about",
+  "start": 114.507,
+  "end": 114.747
+ },
+ {
+  "text": "hiccups,",
+  "start": 114.747,
+  "end": 115.287
+ },
+ {
+  "text": "only",
+  "start": 115.667,
+  "end": 115.927
+ },
+ {
+  "text": "eleven",
+  "start": 115.927,
+  "end": 116.297
+ },
+ {
+  "text": "percent.",
+  "start": 116.297,
+  "end": 116.667
+ },
+ {
+  "text": "Your",
+  "start": 117.151,
+  "end": 117.768
+ },
+ {
+  "text": "ears",
+  "start": 117.768,
+  "end": 118.172
+ },
+ {
+  "text": "alone",
+  "start": 118.172,
+  "end": 118.555
+ },
+ {
+  "text": "can",
+  "start": 118.555,
+  "end": 118.853
+ },
+ {
+  "text": "catch",
+  "start": 118.853,
+  "end": 119.108
+ },
+ {
+  "text": "it.",
+  "start": 119.108,
+  "end": 119.342
+ },
+ {
+  "text": "Researchers",
+  "start": 120.201,
+  "end": 120.627
+ },
+ {
+  "text": "tracked",
+  "start": 120.627,
+  "end": 121.329
+ },
+ {
+  "text": "yawns",
+  "start": 121.329,
+  "end": 122.01
+ },
+ {
+  "text": "that",
+  "start": 122.01,
+  "end": 122.138
+ },
+ {
+  "text": "people",
+  "start": 122.138,
+  "end": 122.329
+ },
+ {
+  "text": "could",
+  "start": 122.329,
+  "end": 122.584
+ },
+ {
+  "text": "hear",
+  "start": 122.584,
+  "end": 122.776
+ },
+ {
+  "text": "but",
+  "start": 122.776,
+  "end": 123.031
+ },
+ {
+  "text": "not",
+  "start": 123.031,
+  "end": 123.35
+ },
+ {
+  "text": "see.",
+  "start": 123.35,
+  "end": 123.627
+ },
+ {
+  "text": "Those",
+  "start": 124.456,
+  "end": 124.856
+ },
+ {
+  "text": "spread",
+  "start": 124.856,
+  "end": 125.156
+ },
+ {
+  "text": "too,",
+  "start": 125.156,
+  "end": 125.676
+ },
+ {
+  "text": "most",
+  "start": 125.676,
+  "end": 126.056
+ },
+ {
+  "text": "between",
+  "start": 126.056,
+  "end": 127.656
+ },
+ {
+  "text": "friends",
+  "start": 127.656,
+  "end": 128.236
+ },
+ {
+  "text": "and",
+  "start": 128.236,
+  "end": 128.476
+ },
+ {
+  "text": "family.",
+  "start": 128.476,
+  "end": 128.756
+ },
+ {
+  "text": "So",
+  "start": 129.36,
+  "end": 129.722
+ },
+ {
+  "text": "which",
+  "start": 129.722,
+  "end": 129.934
+ },
+ {
+  "text": "part",
+  "start": 129.934,
+  "end": 130.169
+ },
+ {
+  "text": "of",
+  "start": 130.169,
+  "end": 130.339
+ },
+ {
+  "text": "a",
+  "start": 130.339,
+  "end": 130.488
+ },
+ {
+  "text": "yawning",
+  "start": 130.488,
+  "end": 130.743
+ },
+ {
+  "text": "face",
+  "start": 130.743,
+  "end": 131.041
+ },
+ {
+  "text": "does",
+  "start": 131.041,
+  "end": 131.317
+ },
+ {
+  "text": "the",
+  "start": 131.317,
+  "end": 131.637
+ },
+ {
+  "text": "job?",
+  "start": 131.637,
+  "end": 131.828
+ },
+ {
+  "text": "The",
+  "start": 132.585,
+  "end": 132.845
+ },
+ {
+  "text": "huge",
+  "start": 132.845,
+  "end": 133.325
+ },
+ {
+  "text": "open",
+  "start": 133.325,
+  "end": 133.705
+ },
+ {
+  "text": "mouth,",
+  "start": 133.705,
+  "end": 134.185
+ },
+ {
+  "text": "surely.",
+  "start": 134.725,
+  "end": 134.945
+ },
+ {
+  "text": "A",
+  "start": 135.518,
+  "end": 135.861
+ },
+ {
+  "text": "researcher",
+  "start": 135.861,
+  "end": 136.406
+ },
+ {
+  "text": "hid",
+  "start": 136.406,
+  "end": 136.79
+ },
+ {
+  "text": "the",
+  "start": 136.79,
+  "end": 137.032
+ },
+ {
+  "text": "mouth.",
+  "start": 137.032,
+  "end": 137.396
+ },
+ {
+  "text": "People",
+  "start": 137.799,
+  "end": 138.062
+ },
+ {
+  "text": "yawned",
+  "start": 138.062,
+  "end": 138.647
+ },
+ {
+  "text": "just",
+  "start": 138.647,
+  "end": 138.708
+ },
+ {
+  "text": "as",
+  "start": 138.708,
+  "end": 138.93
+ },
+ {
+  "text": "much.",
+  "start": 138.93,
+  "end": 139.152
+ },
+ {
+  "text": "Then",
+  "start": 139.639,
+  "end": 140.179
+ },
+ {
+  "text": "he",
+  "start": 140.179,
+  "end": 140.379
+ },
+ {
+  "text": "showed",
+  "start": 140.379,
+  "end": 140.579
+ },
+ {
+  "text": "the",
+  "start": 140.579,
+  "end": 140.779
+ },
+ {
+  "text": "mouth",
+  "start": 140.779,
+  "end": 140.919
+ },
+ {
+  "text": "alone.",
+  "start": 140.919,
+  "end": 141.359
+ },
+ {
+  "text": "It",
+  "start": 142.079,
+  "end": 142.179
+ },
+ {
+  "text": "did",
+  "start": 142.179,
+  "end": 142.419
+ },
+ {
+  "text": "no",
+  "start": 142.419,
+  "end": 142.559
+ },
+ {
+  "text": "better",
+  "start": 142.559,
+  "end": 142.799
+ },
+ {
+  "text": "than",
+  "start": 142.799,
+  "end": 143.019
+ },
+ {
+  "text": "a",
+  "start": 143.019,
+  "end": 143.159
+ },
+ {
+  "text": "smile.",
+  "start": 143.159,
+  "end": 143.339
+ },
+ {
+  "text": "So",
+  "start": 143.869,
+  "end": 144.339
+ },
+ {
+  "text": "a",
+  "start": 144.339,
+  "end": 144.349
+ },
+ {
+  "text": "hand",
+  "start": 144.339,
+  "end": 144.524
+ },
+ {
+  "text": "over",
+  "start": 144.524,
+  "end": 144.708
+ },
+ {
+  "text": "your",
+  "start": 144.708,
+  "end": 144.933
+ },
+ {
+  "text": "mouth",
+  "start": 144.933,
+  "end": 145.096
+ },
+ {
+  "text": "is",
+  "start": 145.096,
+  "end": 145.342
+ },
+ {
+  "text": "polite,",
+  "start": 145.342,
+  "end": 145.71
+ },
+ {
+  "text": "but",
+  "start": 146.139,
+  "end": 146.344
+ },
+ {
+  "text": "it",
+  "start": 146.344,
+  "end": 146.487
+ },
+ {
+  "text": "won't",
+  "start": 146.487,
+  "end": 146.774
+ },
+ {
+  "text": "stop",
+  "start": 146.774,
+  "end": 146.917
+ },
+ {
+  "text": "the",
+  "start": 146.917,
+  "end": 147.183
+ },
+ {
+  "text": "spread.",
+  "start": 147.183,
+  "end": 147.346
+ },
+ {
+  "text": "A",
+  "start": 147.93,
+  "end": 147.94
+ },
+ {
+  "text": "yawn",
+  "start": 147.93,
+  "end": 149.15
+ },
+ {
+  "text": "video",
+  "start": 149.15,
+  "end": 149.41
+ },
+ {
+  "text": "works",
+  "start": 149.41,
+  "end": 149.61
+ },
+ {
+  "text": "upside",
+  "start": 149.61,
+  "end": 149.97
+ },
+ {
+  "text": "down",
+  "start": 149.97,
+  "end": 150.43
+ },
+ {
+  "text": "or",
+  "start": 150.43,
+  "end": 150.81
+ },
+ {
+  "text": "sideways",
+  "start": 150.81,
+  "end": 151.19
+ },
+ {
+  "text": "too.",
+  "start": 151.19,
+  "end": 151.53
+ },
+ {
+  "text": "Even",
+  "start": 152.008,
+  "end": 152.571
+ },
+ {
+  "text": "a",
+  "start": 152.571,
+  "end": 152.812
+ },
+ {
+  "text": "frozen",
+  "start": 152.812,
+  "end": 153.113
+ },
+ {
+  "text": "picture",
+  "start": 153.113,
+  "end": 153.495
+ },
+ {
+  "text": "of",
+  "start": 153.495,
+  "end": 153.756
+ },
+ {
+  "text": "someone",
+  "start": 153.756,
+  "end": 154.018
+ },
+ {
+  "text": "in",
+  "start": 154.018,
+  "end": 154.219
+ },
+ {
+  "text": "mid-yawn",
+  "start": 154.219,
+  "end": 154.721
+ },
+ {
+  "text": "does",
+  "start": 154.721,
+  "end": 154.922
+ },
+ {
+  "text": "it.",
+  "start": 154.922,
+  "end": 155.043
+ },
+ {
+  "text": "Your",
+  "start": 155.483,
+  "end": 155.845
+ },
+ {
+  "text": "yawn",
+  "start": 155.845,
+  "end": 156.143
+ },
+ {
+  "text": "detector",
+  "start": 156.143,
+  "end": 156.526
+ },
+ {
+  "text": "is",
+  "start": 156.526,
+  "end": 156.781
+ },
+ {
+  "text": "not",
+  "start": 156.781,
+  "end": 156.994
+ },
+ {
+  "text": "fussy.",
+  "start": 156.994,
+  "end": 157.313
+ },
+ {
+  "text": "One",
+  "start": 158.424,
+  "end": 159.044
+ },
+ {
+  "text": "thing",
+  "start": 159.044,
+  "end": 159.184
+ },
+ {
+  "text": "can",
+  "start": 159.184,
+  "end": 159.404
+ },
+ {
+  "text": "switch",
+  "start": 159.404,
+  "end": 159.664
+ },
+ {
+  "text": "it",
+  "start": 159.664,
+  "end": 159.864
+ },
+ {
+  "text": "off:",
+  "start": 159.864,
+  "end": 160.324
+ },
+ {
+  "text": "the",
+  "start": 160.944,
+  "end": 161.044
+ },
+ {
+  "text": "feeling",
+  "start": 161.044,
+  "end": 161.724
+ },
+ {
+  "text": "of",
+  "start": 161.724,
+  "end": 162.524
+ },
+ {
+  "text": "being",
+  "start": 162.524,
+  "end": 162.904
+ },
+ {
+  "text": "watched.",
+  "start": 162.904,
+  "end": 163.424
+ },
+ {
+  "text": "A",
+  "start": 164.174,
+  "end": 164.514
+ },
+ {
+  "text": "television",
+  "start": 164.514,
+  "end": 164.954
+ },
+ {
+  "text": "crew",
+  "start": 164.954,
+  "end": 165.354
+ },
+ {
+  "text": "once",
+  "start": 165.354,
+  "end": 165.814
+ },
+ {
+  "text": "filmed",
+  "start": 165.814,
+  "end": 166.114
+ },
+ {
+  "text": "students",
+  "start": 166.114,
+  "end": 166.654
+ },
+ {
+  "text": "in",
+  "start": 166.654,
+  "end": 167.354
+ },
+ {
+  "text": "a",
+  "start": 167.354,
+  "end": 167.434
+ },
+ {
+  "text": "yawning",
+  "start": 167.434,
+  "end": 167.714
+ },
+ {
+  "text": "demonstration.",
+  "start": 167.714,
+  "end": 168.274
+ },
+ {
+  "text": "With",
+  "start": 168.878,
+  "end": 169.338
+ },
+ {
+  "text": "the",
+  "start": 169.338,
+  "end": 169.538
+ },
+ {
+  "text": "cameras",
+  "start": 169.538,
+  "end": 169.718
+ },
+ {
+  "text": "rolling,",
+  "start": 169.718,
+  "end": 170.258
+ },
+ {
+  "text": "the",
+  "start": 170.858,
+  "end": 170.978
+ },
+ {
+  "text": "yawns",
+  "start": 170.978,
+  "end": 171.518
+ },
+ {
+  "text": "almost",
+  "start": 171.518,
+  "end": 171.798
+ },
+ {
+  "text": "vanished.",
+  "start": 171.798,
+  "end": 172.158
+ },
+ {
+  "text": "Even",
+  "start": 172.728,
+  "end": 173.268
+ },
+ {
+  "text": "eager",
+  "start": 173.268,
+  "end": 174.348
+ },
+ {
+  "text": "volunteers",
+  "start": 174.348,
+  "end": 174.988
+ },
+ {
+  "text": "stopped,",
+  "start": 174.988,
+  "end": 175.448
+ },
+ {
+  "text": "without",
+  "start": 175.448,
+  "end": 176.068
+ },
+ {
+  "text": "meaning",
+  "start": 176.068,
+  "end": 176.368
+ },
+ {
+  "text": "to.",
+  "start": 176.368,
+  "end": 176.648
+ },
+ {
+  "text": "Here's",
+  "start": 177.334,
+  "end": 177.934
+ },
+ {
+  "text": "how",
+  "start": 177.934,
+  "end": 178.354
+ },
+ {
+  "text": "old",
+  "start": 178.354,
+  "end": 178.674
+ },
+ {
+  "text": "this",
+  "start": 178.674,
+  "end": 178.974
+ },
+ {
+  "text": "move",
+  "start": 178.974,
+  "end": 179.094
+ },
+ {
+  "text": "is.",
+  "start": 179.094,
+  "end": 179.534
+ },
+ {
+  "text": "Mammals",
+  "start": 180.004,
+  "end": 181.004
+ },
+ {
+  "text": "yawn.",
+  "start": 181.004,
+  "end": 182.084
+ },
+ {
+  "text": "Birds",
+  "start": 182.624,
+  "end": 182.744
+ },
+ {
+  "text": "yawn.",
+  "start": 182.744,
+  "end": 183.224
+ },
+ {
+  "text": "Even",
+  "start": 183.705,
+  "end": 184.322
+ },
+ {
+  "text": "fish,",
+  "start": 184.322,
+  "end": 184.875
+ },
+ {
+  "text": "turtles",
+  "start": 185.131,
+  "end": 185.322
+ },
+ {
+  "text": "and",
+  "start": 185.322,
+  "end": 185.577
+ },
+ {
+  "text": "crocodiles",
+  "start": 185.577,
+  "end": 186.067
+ },
+ {
+  "text": "do",
+  "start": 186.067,
+  "end": 186.258
+ },
+ {
+  "text": "it.",
+  "start": 186.258,
+  "end": 186.471
+ },
+ {
+  "text": "Why",
+  "start": 187.535,
+  "end": 187.795
+ },
+ {
+  "text": "does",
+  "start": 187.795,
+  "end": 187.975
+ },
+ {
+  "text": "anyone",
+  "start": 187.975,
+  "end": 188.255
+ },
+ {
+  "text": "yawn",
+  "start": 188.255,
+  "end": 188.575
+ },
+ {
+  "text": "in",
+  "start": 188.575,
+  "end": 188.755
+ },
+ {
+  "text": "the",
+  "start": 188.755,
+  "end": 188.855
+ },
+ {
+  "text": "first",
+  "start": 188.855,
+  "end": 189.035
+ },
+ {
+  "text": "place?",
+  "start": 189.035,
+  "end": 189.275
+ },
+ {
+  "text": "One",
+  "start": 189.85,
+  "end": 190.57
+ },
+ {
+  "text": "yawn",
+  "start": 190.57,
+  "end": 191.73
+ },
+ {
+  "text": "lasts",
+  "start": 191.73,
+  "end": 192.27
+ },
+ {
+  "text": "about",
+  "start": 192.27,
+  "end": 192.71
+ },
+ {
+  "text": "six",
+  "start": 192.71,
+  "end": 193.03
+ },
+ {
+  "text": "seconds.",
+  "start": 193.03,
+  "end": 193.43
+ },
+ {
+  "text": "Once",
+  "start": 193.999,
+  "end": 194.562
+ },
+ {
+  "text": "it",
+  "start": 194.562,
+  "end": 194.703
+ },
+ {
+  "text": "gets",
+  "start": 194.703,
+  "end": 194.965
+ },
+ {
+  "text": "going,",
+  "start": 194.965,
+  "end": 195.246
+ },
+ {
+  "text": "it",
+  "start": 195.447,
+  "end": 195.548
+ },
+ {
+  "text": "runs",
+  "start": 195.548,
+  "end": 195.809
+ },
+ {
+  "text": "to",
+  "start": 195.809,
+  "end": 196.051
+ },
+ {
+  "text": "the",
+  "start": 196.051,
+  "end": 196.192
+ },
+ {
+  "text": "end.",
+  "start": 196.192,
+  "end": 196.413
+ },
+ {
+  "text": "There",
+  "start": 196.856,
+  "end": 197.077
+ },
+ {
+  "text": "are",
+  "start": 197.077,
+  "end": 197.238
+ },
+ {
+  "text": "no",
+  "start": 197.238,
+  "end": 197.419
+ },
+ {
+  "text": "half",
+  "start": 197.419,
+  "end": 197.7
+ },
+ {
+  "text": "yawns.",
+  "start": 197.7,
+  "end": 198.183
+ },
+ {
+  "text": "Jaws",
+  "start": 198.635,
+  "end": 199.115
+ },
+ {
+  "text": "wide,",
+  "start": 199.115,
+  "end": 199.715
+ },
+ {
+  "text": "a",
+  "start": 200.015,
+  "end": 200.095
+ },
+ {
+  "text": "long",
+  "start": 200.095,
+  "end": 200.255
+ },
+ {
+  "text": "breath",
+  "start": 200.255,
+  "end": 200.475
+ },
+ {
+  "text": "in,",
+  "start": 200.475,
+  "end": 200.815
+ },
+ {
+  "text": "a",
+  "start": 201.095,
+  "end": 201.255
+ },
+ {
+  "text": "shorter",
+  "start": 201.255,
+  "end": 201.415
+ },
+ {
+  "text": "breath",
+  "start": 201.415,
+  "end": 201.675
+ },
+ {
+  "text": "out.",
+  "start": 201.675,
+  "end": 201.955
+ },
+ {
+  "text": "So",
+  "start": 202.4,
+  "end": 202.92
+ },
+ {
+  "text": "it",
+  "start": 202.92,
+  "end": 203.1
+ },
+ {
+  "text": "must",
+  "start": 203.1,
+  "end": 203.34
+ },
+ {
+  "text": "be",
+  "start": 203.34,
+  "end": 203.54
+ },
+ {
+  "text": "about",
+  "start": 203.54,
+  "end": 203.86
+ },
+ {
+  "text": "getting",
+  "start": 203.86,
+  "end": 204.24
+ },
+ {
+  "text": "more",
+  "start": 204.24,
+  "end": 204.6
+ },
+ {
+  "text": "oxygen,",
+  "start": 204.6,
+  "end": 205.1
+ },
+ {
+  "text": "right?",
+  "start": 205.52,
+  "end": 205.64
+ },
+ {
+  "text": "That",
+  "start": 206.18,
+  "end": 206.6
+ },
+ {
+  "text": "was",
+  "start": 206.6,
+  "end": 207.3
+ },
+ {
+  "text": "tested.",
+  "start": 207.3,
+  "end": 207.86
+ },
+ {
+  "text": "People",
+  "start": 208.8,
+  "end": 209.14
+ },
+ {
+  "text": "who",
+  "start": 209.14,
+  "end": 209.78
+ },
+ {
+  "text": "breathed",
+  "start": 209.78,
+  "end": 210.16
+ },
+ {
+  "text": "pure",
+  "start": 210.16,
+  "end": 210.62
+ },
+ {
+  "text": "oxygen",
+  "start": 210.62,
+  "end": 211.12
+ },
+ {
+  "text": "yawned",
+  "start": 211.12,
+  "end": 211.88
+ },
+ {
+  "text": "as",
+  "start": 211.88,
+  "end": 212.0
+ },
+ {
+  "text": "usual.",
+  "start": 212.0,
+  "end": 212.28
+ },
+ {
+  "text": "Extra",
+  "start": 212.782,
+  "end": 213.302
+ },
+ {
+  "text": "carbon",
+  "start": 213.302,
+  "end": 213.562
+ },
+ {
+  "text": "dioxide",
+  "start": 213.562,
+  "end": 214.042
+ },
+ {
+  "text": "made",
+  "start": 214.042,
+  "end": 214.262
+ },
+ {
+  "text": "no",
+  "start": 214.262,
+  "end": 214.482
+ },
+ {
+  "text": "difference",
+  "start": 214.482,
+  "end": 214.802
+ },
+ {
+  "text": "either.",
+  "start": 214.802,
+  "end": 215.102
+ },
+ {
+  "text": "Exercise",
+  "start": 215.609,
+  "end": 216.418
+ },
+ {
+  "text": "that",
+  "start": 216.418,
+  "end": 216.779
+ },
+ {
+  "text": "doubled",
+  "start": 216.779,
+  "end": 217.056
+ },
+ {
+  "text": "their",
+  "start": 217.056,
+  "end": 217.354
+ },
+ {
+  "text": "breathing",
+  "start": 217.354,
+  "end": 217.652
+ },
+ {
+  "text": "didn't",
+  "start": 217.652,
+  "end": 218.035
+ },
+ {
+  "text": "change",
+  "start": 218.035,
+  "end": 218.269
+ },
+ {
+  "text": "it.",
+  "start": 218.269,
+  "end": 218.439
+ },
+ {
+  "text": "So",
+  "start": 219.421,
+  "end": 220.341
+ },
+ {
+  "text": "what",
+  "start": 220.621,
+  "end": 220.781
+ },
+ {
+  "text": "does",
+  "start": 220.781,
+  "end": 221.021
+ },
+ {
+  "text": "go",
+  "start": 221.021,
+  "end": 221.161
+ },
+ {
+  "text": "along",
+  "start": 221.161,
+  "end": 221.341
+ },
+ {
+  "text": "with",
+  "start": 221.341,
+  "end": 221.581
+ },
+ {
+  "text": "yawning?",
+  "start": 221.581,
+  "end": 221.781
+ },
+ {
+  "text": "Boredom.",
+  "start": 222.411,
+  "end": 223.811
+ },
+ {
+  "text": "A",
+  "start": 223.811,
+  "end": 224.071
+ },
+ {
+  "text": "dull",
+  "start": 224.071,
+  "end": 224.231
+ },
+ {
+  "text": "test",
+  "start": 224.231,
+  "end": 224.511
+ },
+ {
+  "text": "screen",
+  "start": 224.511,
+  "end": 224.771
+ },
+ {
+  "text": "got",
+  "start": 224.771,
+  "end": 225.471
+ },
+ {
+  "text": "far",
+  "start": 225.471,
+  "end": 226.011
+ },
+ {
+  "text": "more",
+  "start": 226.011,
+  "end": 226.251
+ },
+ {
+  "text": "yawns",
+  "start": 226.251,
+  "end": 226.791
+ },
+ {
+  "text": "than",
+  "start": 226.791,
+  "end": 227.311
+ },
+ {
+  "text": "music",
+  "start": 227.311,
+  "end": 227.851
+ },
+ {
+  "text": "videos.",
+  "start": 227.851,
+  "end": 228.231
+ },
+ {
+  "text": "And",
+  "start": 228.772,
+  "end": 229.24
+ },
+ {
+  "text": "sleepiness,",
+  "start": 229.24,
+  "end": 229.751
+ },
+ {
+  "text": "mostly",
+  "start": 230.155,
+  "end": 230.368
+ },
+ {
+  "text": "just",
+  "start": 230.368,
+  "end": 230.708
+ },
+ {
+  "text": "after",
+  "start": 230.708,
+  "end": 230.942
+ },
+ {
+  "text": "waking",
+  "start": 230.942,
+  "end": 231.283
+ },
+ {
+  "text": "and",
+  "start": 231.283,
+  "end": 231.538
+ },
+ {
+  "text": "before",
+  "start": 231.538,
+  "end": 231.815
+ },
+ {
+  "text": "bed.",
+  "start": 231.815,
+  "end": 232.134
+ },
+ {
+  "text": "After",
+  "start": 233.704,
+  "end": 234.124
+ },
+ {
+  "text": "waking,",
+  "start": 234.124,
+  "end": 234.484
+ },
+ {
+  "text": "yawns",
+  "start": 234.704,
+  "end": 235.024
+ },
+ {
+  "text": "often",
+  "start": 235.024,
+  "end": 235.244
+ },
+ {
+  "text": "come",
+  "start": 235.244,
+  "end": 235.484
+ },
+ {
+  "text": "with",
+  "start": 235.484,
+  "end": 235.684
+ },
+ {
+  "text": "a",
+  "start": 235.684,
+  "end": 235.904
+ },
+ {
+  "text": "stretch.",
+  "start": 235.904,
+  "end": 236.224
+ },
+ {
+  "text": "Before",
+  "start": 236.844,
+  "end": 237.184
+ },
+ {
+  "text": "bed,",
+  "start": 237.184,
+  "end": 237.604
+ },
+ {
+  "text": "mostly",
+  "start": 238.084,
+  "end": 238.384
+ },
+ {
+  "text": "alone.",
+  "start": 238.384,
+  "end": 238.744
+ },
+ {
+  "text": "There",
+  "start": 239.488,
+  "end": 240.168
+ },
+ {
+  "text": "are",
+  "start": 240.168,
+  "end": 240.368
+ },
+ {
+  "text": "also",
+  "start": 240.368,
+  "end": 240.568
+ },
+ {
+  "text": "stories",
+  "start": 240.568,
+  "end": 240.868
+ },
+ {
+  "text": "of",
+  "start": 240.868,
+  "end": 241.128
+ },
+ {
+  "text": "yawns",
+  "start": 241.128,
+  "end": 242.228
+ },
+ {
+  "text": "right",
+  "start": 242.308,
+  "end": 242.448
+ },
+ {
+  "text": "before",
+  "start": 242.448,
+  "end": 242.888
+ },
+ {
+  "text": "a",
+  "start": 242.888,
+  "end": 242.898
+ },
+ {
+  "text": "first",
+  "start": 242.888,
+  "end": 243.168
+ },
+ {
+  "text": "parachute",
+  "start": 243.168,
+  "end": 243.528
+ },
+ {
+  "text": "jump.",
+  "start": 243.528,
+  "end": 243.808
+ },
+ {
+  "text": "Those",
+  "start": 244.494,
+  "end": 245.214
+ },
+ {
+  "text": "are",
+  "start": 245.214,
+  "end": 245.694
+ },
+ {
+  "text": "only",
+  "start": 245.694,
+  "end": 246.014
+ },
+ {
+  "text": "stories,",
+  "start": 246.014,
+  "end": 246.494
+ },
+ {
+  "text": "but",
+  "start": 247.434,
+  "end": 247.794
+ },
+ {
+  "text": "it",
+  "start": 247.794,
+  "end": 248.334
+ },
+ {
+  "text": "is",
+  "start": 248.334,
+  "end": 248.594
+ },
+ {
+  "text": "hardly",
+  "start": 248.594,
+  "end": 248.774
+ },
+ {
+  "text": "a",
+  "start": 248.774,
+  "end": 249.014
+ },
+ {
+  "text": "boring",
+  "start": 249.014,
+  "end": 249.214
+ },
+ {
+  "text": "moment.",
+  "start": 249.214,
+  "end": 249.594
+ },
+ {
+  "text": "One",
+  "start": 250.986,
+  "end": 251.666
+ },
+ {
+  "text": "idea:",
+  "start": 251.666,
+  "end": 252.146
+ },
+ {
+  "text": "a",
+  "start": 252.746,
+  "end": 252.946
+ },
+ {
+  "text": "yawn",
+  "start": 252.946,
+  "end": 253.406
+ },
+ {
+  "text": "helps",
+  "start": 253.406,
+  "end": 253.746
+ },
+ {
+  "text": "cool",
+  "start": 253.746,
+  "end": 254.266
+ },
+ {
+  "text": "a",
+  "start": 254.266,
+  "end": 254.586
+ },
+ {
+  "text": "warm",
+  "start": 254.586,
+  "end": 254.786
+ },
+ {
+  "text": "brain.",
+  "start": 254.786,
+  "end": 255.086
+ },
+ {
+  "text": "Fresh",
+  "start": 255.622,
+  "end": 256.431
+ },
+ {
+  "text": "air,",
+  "start": 256.431,
+  "end": 256.877
+ },
+ {
+  "text": "a",
+  "start": 257.303,
+  "end": 257.431
+ },
+ {
+  "text": "big",
+  "start": 257.431,
+  "end": 257.622
+ },
+ {
+  "text": "jaw",
+  "start": 257.622,
+  "end": 257.835
+ },
+ {
+  "text": "stretch,",
+  "start": 257.835,
+  "end": 258.324
+ },
+ {
+  "text": "and",
+  "start": 258.324,
+  "end": 259.048
+ },
+ {
+  "text": "blood",
+  "start": 259.048,
+  "end": 259.303
+ },
+ {
+  "text": "moving",
+  "start": 259.303,
+  "end": 259.665
+ },
+ {
+  "text": "through",
+  "start": 259.665,
+  "end": 259.92
+ },
+ {
+  "text": "the",
+  "start": 259.92,
+  "end": 260.069
+ },
+ {
+  "text": "head.",
+  "start": 260.069,
+  "end": 260.218
+ },
+ {
+  "text": "In",
+  "start": 261.706,
+  "end": 261.986
+ },
+ {
+  "text": "a",
+  "start": 261.986,
+  "end": 262.226
+ },
+ {
+  "text": "small",
+  "start": 262.226,
+  "end": 262.526
+ },
+ {
+  "text": "test,",
+  "start": 262.526,
+  "end": 262.986
+ },
+ {
+  "text": "people",
+  "start": 263.446,
+  "end": 263.686
+ },
+ {
+  "text": "watched",
+  "start": 263.686,
+  "end": 264.206
+ },
+ {
+  "text": "yawns",
+  "start": 264.206,
+  "end": 264.926
+ },
+ {
+  "text": "holding",
+  "start": 264.926,
+  "end": 265.206
+ },
+ {
+  "text": "a",
+  "start": 265.206,
+  "end": 265.526
+ },
+ {
+  "text": "cold",
+  "start": 265.526,
+  "end": 265.746
+ },
+ {
+  "text": "pack",
+  "start": 265.746,
+  "end": 265.926
+ },
+ {
+  "text": "to",
+  "start": 265.926,
+  "end": 266.146
+ },
+ {
+  "text": "their",
+  "start": 266.146,
+  "end": 266.326
+ },
+ {
+  "text": "forehead.",
+  "start": 266.326,
+  "end": 266.666
+ },
+ {
+  "text": "They",
+  "start": 267.22,
+  "end": 267.56
+ },
+ {
+  "text": "mostly",
+  "start": 267.56,
+  "end": 267.922
+ },
+ {
+  "text": "stopped",
+  "start": 267.922,
+  "end": 268.263
+ },
+ {
+  "text": "catching",
+  "start": 268.263,
+  "end": 268.624
+ },
+ {
+  "text": "them.",
+  "start": 268.624,
+  "end": 269.284
+ },
+ {
+  "text": "With",
+  "start": 269.497,
+  "end": 269.688
+ },
+ {
+  "text": "a",
+  "start": 269.688,
+  "end": 269.88
+ },
+ {
+  "text": "warm",
+  "start": 269.88,
+  "end": 270.071
+ },
+ {
+  "text": "pack,",
+  "start": 270.071,
+  "end": 270.284
+ },
+ {
+  "text": "they",
+  "start": 270.284,
+  "end": 270.497
+ },
+ {
+  "text": "didn't.",
+  "start": 270.497,
+  "end": 270.922
+ },
+ {
+  "text": "Not",
+  "start": 271.57,
+  "end": 272.01
+ },
+ {
+  "text": "everyone",
+  "start": 272.01,
+  "end": 272.29
+ },
+ {
+  "text": "is",
+  "start": 272.29,
+  "end": 272.57
+ },
+ {
+  "text": "convinced.",
+  "start": 272.57,
+  "end": 273.61
+ },
+ {
+  "text": "Scientists",
+  "start": 274.11,
+  "end": 274.41
+ },
+ {
+  "text": "still",
+  "start": 274.41,
+  "end": 274.75
+ },
+ {
+  "text": "argue",
+  "start": 274.75,
+  "end": 275.01
+ },
+ {
+  "text": "about",
+  "start": 275.01,
+  "end": 275.25
+ },
+ {
+  "text": "this",
+  "start": 275.25,
+  "end": 275.49
+ },
+ {
+  "text": "one.",
+  "start": 275.49,
+  "end": 275.65
+ },
+ {
+  "text": "Researchers",
+  "start": 276.061,
+  "end": 276.681
+ },
+ {
+  "text": "timed",
+  "start": 276.681,
+  "end": 277.081
+ },
+ {
+  "text": "yawns",
+  "start": 277.081,
+  "end": 277.601
+ },
+ {
+  "text": "in",
+  "start": 277.601,
+  "end": 277.961
+ },
+ {
+  "text": "a",
+  "start": 277.961,
+  "end": 278.161
+ },
+ {
+  "text": "hundred",
+  "start": 278.161,
+  "end": 278.501
+ },
+ {
+  "text": "and",
+  "start": 278.501,
+  "end": 278.741
+ },
+ {
+  "text": "one",
+  "start": 278.741,
+  "end": 278.941
+ },
+ {
+  "text": "kinds",
+  "start": 278.941,
+  "end": 279.301
+ },
+ {
+  "text": "of",
+  "start": 279.301,
+  "end": 279.601
+ },
+ {
+  "text": "mammals",
+  "start": 279.601,
+  "end": 279.881
+ },
+ {
+  "text": "and",
+  "start": 279.881,
+  "end": 280.261
+ },
+ {
+  "text": "birds.",
+  "start": 280.261,
+  "end": 280.581
+ },
+ {
+  "text": "There",
+  "start": 281.17,
+  "end": 281.35
+ },
+ {
+  "text": "is",
+  "start": 281.35,
+  "end": 281.53
+ },
+ {
+  "text": "another",
+  "start": 281.53,
+  "end": 281.83
+ },
+ {
+  "text": "clue.",
+  "start": 281.83,
+  "end": 282.27
+ },
+ {
+  "text": "Animals",
+  "start": 283.17,
+  "end": 283.45
+ },
+ {
+  "text": "with",
+  "start": 283.45,
+  "end": 283.73
+ },
+ {
+  "text": "bigger",
+  "start": 283.73,
+  "end": 284.01
+ },
+ {
+  "text": "brains",
+  "start": 284.01,
+  "end": 284.45
+ },
+ {
+  "text": "yawn",
+  "start": 284.45,
+  "end": 284.87
+ },
+ {
+  "text": "longer.",
+  "start": 284.87,
+  "end": 285.27
+ },
+ {
+  "text": "An",
+  "start": 285.874,
+  "end": 286.214
+ },
+ {
+  "text": "average",
+  "start": 286.214,
+  "end": 286.491
+ },
+ {
+  "text": "mammal",
+  "start": 286.491,
+  "end": 286.81
+ },
+ {
+  "text": "yawns",
+  "start": 286.81,
+  "end": 288.002
+ },
+ {
+  "text": "over",
+  "start": 288.002,
+  "end": 288.214
+ },
+ {
+  "text": "twice",
+  "start": 288.214,
+  "end": 288.47
+ },
+ {
+  "text": "as",
+  "start": 288.47,
+  "end": 288.704
+ },
+ {
+  "text": "long",
+  "start": 288.704,
+  "end": 288.853
+ },
+ {
+  "text": "as",
+  "start": 288.853,
+  "end": 289.023
+ },
+ {
+  "text": "an",
+  "start": 289.023,
+  "end": 289.172
+ },
+ {
+  "text": "average",
+  "start": 289.172,
+  "end": 289.406
+ },
+ {
+  "text": "bird.",
+  "start": 289.406,
+  "end": 289.661
+ },
+ {
+  "text": "Here's",
+  "start": 290.528,
+  "end": 291.468
+ },
+ {
+  "text": "something",
+  "start": 291.468,
+  "end": 292.108
+ },
+ {
+  "text": "odd.",
+  "start": 292.108,
+  "end": 293.028
+ },
+ {
+  "text": "Yawning",
+  "start": 293.028,
+  "end": 293.728
+ },
+ {
+  "text": "and",
+  "start": 293.728,
+  "end": 294.248
+ },
+ {
+  "text": "catching",
+  "start": 294.248,
+  "end": 294.608
+ },
+ {
+  "text": "yawns",
+  "start": 294.608,
+  "end": 295.528
+ },
+ {
+  "text": "don't",
+  "start": 295.528,
+  "end": 295.888
+ },
+ {
+  "text": "start",
+  "start": 295.888,
+  "end": 296.028
+ },
+ {
+  "text": "together.",
+  "start": 296.028,
+  "end": 296.488
+ },
+ {
+  "text": "We",
+  "start": 297.401,
+  "end": 297.841
+ },
+ {
+  "text": "yawn",
+  "start": 297.841,
+  "end": 298.281
+ },
+ {
+  "text": "before",
+  "start": 298.281,
+  "end": 298.541
+ },
+ {
+  "text": "birth,",
+  "start": 298.541,
+  "end": 298.981
+ },
+ {
+  "text": "by",
+  "start": 298.981,
+  "end": 299.601
+ },
+ {
+  "text": "about",
+  "start": 299.601,
+  "end": 299.801
+ },
+ {
+  "text": "the",
+  "start": 299.801,
+  "end": 299.921
+ },
+ {
+  "text": "end",
+  "start": 299.921,
+  "end": 300.041
+ },
+ {
+  "text": "of",
+  "start": 300.041,
+  "end": 300.241
+ },
+ {
+  "text": "the",
+  "start": 300.241,
+  "end": 300.341
+ },
+ {
+  "text": "third",
+  "start": 300.341,
+  "end": 300.521
+ },
+ {
+  "text": "month.",
+  "start": 300.521,
+  "end": 300.861
+ },
+ {
+  "text": "But",
+  "start": 301.358,
+  "end": 301.805
+ },
+ {
+  "text": "catching",
+  "start": 301.805,
+  "end": 302.081
+ },
+ {
+  "text": "them",
+  "start": 302.081,
+  "end": 302.358
+ },
+ {
+  "text": "jumps",
+  "start": 302.358,
+  "end": 302.571
+ },
+ {
+  "text": "much",
+  "start": 302.571,
+  "end": 302.847
+ },
+ {
+  "text": "later,",
+  "start": 302.847,
+  "end": 303.422
+ },
+ {
+  "text": "at",
+  "start": 303.869,
+  "end": 303.996
+ },
+ {
+  "text": "around",
+  "start": 303.996,
+  "end": 304.273
+ },
+ {
+  "text": "age",
+  "start": 304.273,
+  "end": 304.581
+ },
+ {
+  "text": "four.",
+  "start": 304.581,
+  "end": 304.89
+ },
+ {
+  "text": "One",
+  "start": 306.043,
+  "end": 306.639
+ },
+ {
+  "text": "team",
+  "start": 306.639,
+  "end": 306.873
+ },
+ {
+  "text": "showed",
+  "start": 306.873,
+  "end": 307.213
+ },
+ {
+  "text": "a",
+  "start": 307.213,
+  "end": 307.447
+ },
+ {
+  "text": "yawning",
+  "start": 307.447,
+  "end": 307.745
+ },
+ {
+  "text": "video",
+  "start": 307.745,
+  "end": 308.405
+ },
+ {
+  "text": "to",
+  "start": 308.405,
+  "end": 308.958
+ },
+ {
+  "text": "three",
+  "start": 308.958,
+  "end": 309.24
+ },
+ {
+  "text": "hundred",
+  "start": 309.24,
+  "end": 309.522
+ },
+ {
+  "text": "and",
+  "start": 309.522,
+  "end": 309.804
+ },
+ {
+  "text": "twenty-eight",
+  "start": 309.804,
+  "end": 310.086
+ },
+ {
+  "text": "people.",
+  "start": 310.086,
+  "end": 310.383
+ },
+ {
+  "text": "Even",
+  "start": 310.946,
+  "end": 311.661
+ },
+ {
+  "text": "grown-ups",
+  "start": 311.661,
+  "end": 312.187
+ },
+ {
+  "text": "don't",
+  "start": 312.187,
+  "end": 312.671
+ },
+ {
+  "text": "all",
+  "start": 312.671,
+  "end": 312.987
+ },
+ {
+  "text": "catch",
+  "start": 312.987,
+  "end": 313.324
+ },
+ {
+  "text": "them.",
+  "start": 313.324,
+  "end": 313.597
+ },
+ {
+  "text": "About",
+  "start": 314.096,
+  "end": 314.516
+ },
+ {
+  "text": "seven",
+  "start": 314.516,
+  "end": 314.896
+ },
+ {
+  "text": "in",
+  "start": 314.896,
+  "end": 315.036
+ },
+ {
+  "text": "ten",
+  "start": 315.036,
+  "end": 315.256
+ },
+ {
+  "text": "of",
+  "start": 315.256,
+  "end": 315.356
+ },
+ {
+  "text": "them",
+  "start": 315.356,
+  "end": 315.856
+ },
+ {
+  "text": "yawned",
+  "start": 315.856,
+  "end": 316.616
+ },
+ {
+  "text": "at",
+  "start": 316.616,
+  "end": 316.736
+ },
+ {
+  "text": "least",
+  "start": 316.736,
+  "end": 317.016
+ },
+ {
+  "text": "once.",
+  "start": 317.016,
+  "end": 317.376
+ },
+ {
+  "text": "And",
+  "start": 317.947,
+  "end": 318.327
+ },
+ {
+  "text": "each",
+  "start": 318.327,
+  "end": 318.627
+ },
+ {
+  "text": "person",
+  "start": 318.627,
+  "end": 319.047
+ },
+ {
+  "text": "stayed",
+  "start": 319.047,
+  "end": 319.427
+ },
+ {
+  "text": "remarkably",
+  "start": 319.427,
+  "end": 320.227
+ },
+ {
+  "text": "similar",
+  "start": 320.227,
+  "end": 320.747
+ },
+ {
+  "text": "from",
+  "start": 320.747,
+  "end": 321.287
+ },
+ {
+  "text": "one",
+  "start": 321.287,
+  "end": 321.607
+ },
+ {
+  "text": "test",
+  "start": 321.607,
+  "end": 321.807
+ },
+ {
+  "text": "to",
+  "start": 321.807,
+  "end": 322.027
+ },
+ {
+  "text": "the",
+  "start": 322.027,
+  "end": 322.167
+ },
+ {
+  "text": "next.",
+  "start": 322.167,
+  "end": 322.427
+ },
+ {
+  "text": "A",
+  "start": 322.878,
+  "end": 323.358
+ },
+ {
+  "text": "popular",
+  "start": 323.358,
+  "end": 323.778
+ },
+ {
+  "text": "idea:",
+  "start": 323.778,
+  "end": 324.218
+ },
+ {
+  "text": "people",
+  "start": 324.438,
+  "end": 324.618
+ },
+ {
+  "text": "who",
+  "start": 324.618,
+  "end": 324.878
+ },
+ {
+  "text": "catch",
+  "start": 324.878,
+  "end": 325.098
+ },
+ {
+  "text": "yawns",
+  "start": 325.098,
+  "end": 326.338
+ },
+ {
+  "text": "feel",
+  "start": 326.338,
+  "end": 326.578
+ },
+ {
+  "text": "more",
+  "start": 326.578,
+  "end": 327.118
+ },
+ {
+  "text": "for",
+  "start": 327.118,
+  "end": 327.478
+ },
+ {
+  "text": "others.",
+  "start": 327.478,
+  "end": 327.858
+ },
+ {
+  "text": "Something",
+  "start": 328.428,
+  "end": 329.248
+ },
+ {
+  "text": "does",
+  "start": 329.248,
+  "end": 329.668
+ },
+ {
+  "text": "point",
+  "start": 329.668,
+  "end": 329.968
+ },
+ {
+  "text": "that",
+  "start": 329.968,
+  "end": 330.248
+ },
+ {
+  "text": "way.",
+  "start": 330.248,
+  "end": 330.568
+ },
+ {
+  "text": "Two",
+  "start": 330.888,
+  "end": 331.068
+ },
+ {
+  "text": "researchers",
+  "start": 331.068,
+  "end": 331.528
+ },
+ {
+  "text": "watched",
+  "start": 331.528,
+  "end": 331.928
+ },
+ {
+  "text": "real-life",
+  "start": 331.928,
+  "end": 332.728
+ },
+ {
+  "text": "yawns",
+  "start": 332.728,
+  "end": 333.388
+ },
+ {
+  "text": "for",
+  "start": 333.388,
+  "end": 333.628
+ },
+ {
+  "text": "a",
+  "start": 333.628,
+  "end": 333.868
+ },
+ {
+  "text": "year.",
+  "start": 333.868,
+  "end": 334.108
+ },
+ {
+  "text": "Yawns",
+  "start": 334.858,
+  "end": 335.698
+ },
+ {
+  "text": "jumped",
+  "start": 335.698,
+  "end": 335.918
+ },
+ {
+  "text": "most",
+  "start": 335.918,
+  "end": 336.298
+ },
+ {
+  "text": "within",
+  "start": 336.298,
+  "end": 336.558
+ },
+ {
+  "text": "families,",
+  "start": 336.558,
+  "end": 337.058
+ },
+ {
+  "text": "then",
+  "start": 337.058,
+  "end": 337.638
+ },
+ {
+  "text": "between",
+  "start": 337.638,
+  "end": 338.018
+ },
+ {
+  "text": "friends.",
+  "start": 338.018,
+  "end": 338.378
+ },
+ {
+  "text": "Then",
+  "start": 338.936,
+  "end": 339.276
+ },
+ {
+  "text": "acquaintances.",
+  "start": 339.276,
+  "end": 340.056
+ },
+ {
+  "text": "Strangers",
+  "start": 340.496,
+  "end": 341.176
+ },
+ {
+  "text": "came",
+  "start": 341.176,
+  "end": 341.716
+ },
+ {
+  "text": "last.",
+  "start": 341.716,
+  "end": 342.056
+ },
+ {
+  "text": "But",
+  "start": 342.552,
+  "end": 342.852
+ },
+ {
+  "text": "in",
+  "start": 342.852,
+  "end": 343.072
+ },
+ {
+  "text": "the",
+  "start": 343.072,
+  "end": 343.332
+ },
+ {
+  "text": "big",
+  "start": 343.332,
+  "end": 343.532
+ },
+ {
+  "text": "video",
+  "start": 343.532,
+  "end": 343.912
+ },
+ {
+  "text": "test,",
+  "start": 343.912,
+  "end": 344.312
+ },
+ {
+  "text": "empathy",
+  "start": 344.752,
+  "end": 345.052
+ },
+ {
+  "text": "scores",
+  "start": 345.052,
+  "end": 345.452
+ },
+ {
+  "text": "didn't",
+  "start": 345.452,
+  "end": 345.972
+ },
+ {
+  "text": "predict",
+  "start": 345.972,
+  "end": 346.232
+ },
+ {
+  "text": "who",
+  "start": 346.232,
+  "end": 346.552
+ },
+ {
+  "text": "yawned.",
+  "start": 346.552,
+  "end": 346.852
+ },
+ {
+  "text": "Age",
+  "start": 347.235,
+  "end": 347.935
+ },
+ {
+  "text": "did",
+  "start": 347.935,
+  "end": 348.495
+ },
+ {
+  "text": "a",
+  "start": 348.495,
+  "end": 348.675
+ },
+ {
+  "text": "little.",
+  "start": 348.675,
+  "end": 349.235
+ },
+ {
+  "text": "Older",
+  "start": 349.695,
+  "end": 349.755
+ },
+ {
+  "text": "people",
+  "start": 349.755,
+  "end": 350.135
+ },
+ {
+  "text": "tended",
+  "start": 350.135,
+  "end": 350.375
+ },
+ {
+  "text": "to",
+  "start": 350.375,
+  "end": 350.635
+ },
+ {
+  "text": "catch",
+  "start": 350.635,
+  "end": 350.835
+ },
+ {
+  "text": "fewer.",
+  "start": 350.835,
+  "end": 351.195
+ },
+ {
+  "text": "And",
+  "start": 352.04,
+  "end": 352.52
+ },
+ {
+  "text": "age",
+  "start": 352.52,
+  "end": 352.78
+ },
+ {
+  "text": "explained",
+  "start": 352.78,
+  "end": 353.36
+ },
+ {
+  "text": "only",
+  "start": 353.36,
+  "end": 353.78
+ },
+ {
+  "text": "about",
+  "start": 353.78,
+  "end": 354.16
+ },
+ {
+  "text": "eight",
+  "start": 354.16,
+  "end": 354.33
+ },
+ {
+  "text": "percent",
+  "start": 354.33,
+  "end": 354.5
+ },
+ {
+  "text": "of",
+  "start": 354.74,
+  "end": 354.86
+ },
+ {
+  "text": "the",
+  "start": 354.86,
+  "end": 355.02
+ },
+ {
+  "text": "difference.",
+  "start": 355.02,
+  "end": 355.24
+ },
+ {
+  "text": "A",
+  "start": 355.805,
+  "end": 356.265
+ },
+ {
+  "text": "later",
+  "start": 356.265,
+  "end": 356.485
+ },
+ {
+  "text": "review",
+  "start": 356.485,
+  "end": 356.705
+ },
+ {
+  "text": "agreed:",
+  "start": 356.705,
+  "end": 357.085
+ },
+ {
+  "text": "the",
+  "start": 357.085,
+  "end": 357.785
+ },
+ {
+  "text": "link",
+  "start": 357.785,
+  "end": 358.025
+ },
+ {
+  "text": "to",
+  "start": 358.025,
+  "end": 358.285
+ },
+ {
+  "text": "empathy",
+  "start": 358.285,
+  "end": 358.665
+ },
+ {
+  "text": "isn't",
+  "start": 358.665,
+  "end": 359.625
+ },
+ {
+  "text": "proven",
+  "start": 359.625,
+  "end": 359.885
+ },
+ {
+  "text": "yet.",
+  "start": 359.885,
+  "end": 360.205
+ },
+ {
+  "text": "And",
+  "start": 360.673,
+  "end": 360.933
+ },
+ {
+  "text": "it",
+  "start": 360.933,
+  "end": 361.053
+ },
+ {
+  "text": "isn't",
+  "start": 361.053,
+  "end": 361.313
+ },
+ {
+  "text": "only",
+  "start": 361.313,
+  "end": 361.513
+ },
+ {
+  "text": "us.",
+  "start": 361.513,
+  "end": 362.253
+ },
+ {
+  "text": "Chimpanzees",
+  "start": 362.773,
+  "end": 363.353
+ },
+ {
+  "text": "yawned",
+  "start": 363.353,
+  "end": 363.953
+ },
+ {
+  "text": "more",
+  "start": 363.953,
+  "end": 364.433
+ },
+ {
+  "text": "at",
+  "start": 364.873,
+  "end": 365.073
+ },
+ {
+  "text": "yawns",
+  "start": 365.073,
+  "end": 365.493
+ },
+ {
+  "text": "from",
+  "start": 365.493,
+  "end": 365.653
+ },
+ {
+  "text": "their",
+  "start": 365.653,
+  "end": 365.873
+ },
+ {
+  "text": "own",
+  "start": 365.873,
+  "end": 366.193
+ },
+ {
+  "text": "group.",
+  "start": 366.193,
+  "end": 366.353
+ },
+ {
+  "text": "Dogs",
+  "start": 366.827,
+  "end": 367.44
+ },
+ {
+  "text": "catch",
+  "start": 367.44,
+  "end": 368.196
+ },
+ {
+  "text": "yawns",
+  "start": 368.482,
+  "end": 368.911
+ },
+ {
+  "text": "too,",
+  "start": 368.911,
+  "end": 369.157
+ },
+ {
+  "text": "even",
+  "start": 369.525,
+  "end": 369.729
+ },
+ {
+  "text": "from",
+  "start": 369.729,
+  "end": 369.954
+ },
+ {
+  "text": "people.",
+  "start": 369.954,
+  "end": 370.219
+ },
+ {
+  "text": "One",
+  "start": 370.711,
+  "end": 371.151
+ },
+ {
+  "text": "study",
+  "start": 371.151,
+  "end": 371.491
+ },
+ {
+  "text": "saw",
+  "start": 371.491,
+  "end": 371.771
+ },
+ {
+  "text": "more",
+  "start": 371.771,
+  "end": 372.071
+ },
+ {
+  "text": "for",
+  "start": 372.071,
+  "end": 372.331
+ },
+ {
+  "text": "their",
+  "start": 372.331,
+  "end": 372.551
+ },
+ {
+  "text": "owners.",
+  "start": 372.551,
+  "end": 372.911
+ },
+ {
+  "text": "A",
+  "start": 374.091,
+  "end": 374.271
+ },
+ {
+  "text": "larger",
+  "start": 374.271,
+  "end": 374.571
+ },
+ {
+  "text": "reanalysis",
+  "start": 374.571,
+  "end": 375.331
+ },
+ {
+  "text": "found",
+  "start": 375.331,
+  "end": 375.651
+ },
+ {
+  "text": "no",
+  "start": 375.651,
+  "end": 375.971
+ },
+ {
+  "text": "favourite.",
+  "start": 375.971,
+  "end": 376.311
+ },
+ {
+  "text": "What",
+  "start": 376.823,
+  "end": 377.103
+ },
+ {
+  "text": "could",
+  "start": 377.103,
+  "end": 377.323
+ },
+ {
+  "text": "a",
+  "start": 377.323,
+  "end": 377.443
+ },
+ {
+  "text": "caught",
+  "start": 377.443,
+  "end": 377.623
+ },
+ {
+  "text": "yawn",
+  "start": 377.623,
+  "end": 377.923
+ },
+ {
+  "text": "be",
+  "start": 377.923,
+  "end": 378.143
+ },
+ {
+  "text": "good",
+  "start": 378.143,
+  "end": 378.323
+ },
+ {
+  "text": "for?",
+  "start": 378.323,
+  "end": 378.923
+ },
+ {
+  "text": "Ask",
+  "start": 380.063,
+  "end": 380.303
+ },
+ {
+  "text": "lions.",
+  "start": 380.303,
+  "end": 381.063
+ },
+ {
+  "text": "In",
+  "start": 382.017,
+  "end": 382.377
+ },
+ {
+  "text": "South",
+  "start": 382.377,
+  "end": 382.637
+ },
+ {
+  "text": "Africa,",
+  "start": 382.637,
+  "end": 383.377
+ },
+ {
+  "text": "researchers",
+  "start": 383.637,
+  "end": 383.997
+ },
+ {
+  "text": "filmed",
+  "start": 383.997,
+  "end": 384.317
+ },
+ {
+  "text": "two",
+  "start": 384.317,
+  "end": 384.657
+ },
+ {
+  "text": "groups",
+  "start": 384.657,
+  "end": 384.937
+ },
+ {
+  "text": "of",
+  "start": 384.937,
+  "end": 385.157
+ },
+ {
+  "text": "wild",
+  "start": 385.157,
+  "end": 385.377
+ },
+ {
+  "text": "lions.",
+  "start": 385.377,
+  "end": 385.657
+ },
+ {
+  "text": "One",
+  "start": 386.209,
+  "end": 386.669
+ },
+ {
+  "text": "lion",
+  "start": 386.669,
+  "end": 387.009
+ },
+ {
+  "text": "yawns.",
+  "start": 387.009,
+  "end": 387.969
+ },
+ {
+  "text": "Another",
+  "start": 388.109,
+  "end": 388.309
+ },
+ {
+  "text": "sees",
+  "start": 388.309,
+  "end": 388.609
+ },
+ {
+  "text": "it",
+  "start": 388.609,
+  "end": 388.889
+ },
+ {
+  "text": "and",
+  "start": 388.889,
+  "end": 389.169
+ },
+ {
+  "text": "yawns",
+  "start": 389.169,
+  "end": 389.689
+ },
+ {
+  "text": "too.",
+  "start": 389.689,
+  "end": 389.889
+ },
+ {
+  "text": "Then",
+  "start": 390.38,
+  "end": 390.72
+ },
+ {
+  "text": "the",
+  "start": 390.72,
+  "end": 390.827
+ },
+ {
+  "text": "first",
+  "start": 390.827,
+  "end": 390.997
+ },
+ {
+  "text": "one",
+  "start": 390.997,
+  "end": 391.189
+ },
+ {
+  "text": "stands",
+  "start": 391.189,
+  "end": 391.444
+ },
+ {
+  "text": "up.",
+  "start": 391.444,
+  "end": 391.699
+ },
+ {
+  "text": "And",
+  "start": 392.263,
+  "end": 392.763
+ },
+ {
+  "text": "the",
+  "start": 392.763,
+  "end": 392.903
+ },
+ {
+  "text": "second",
+  "start": 392.903,
+  "end": 393.143
+ },
+ {
+  "text": "one",
+  "start": 393.143,
+  "end": 393.343
+ },
+ {
+  "text": "gets",
+  "start": 393.343,
+  "end": 393.623
+ },
+ {
+  "text": "up",
+  "start": 393.623,
+  "end": 393.903
+ },
+ {
+  "text": "too",
+  "start": 393.903,
+  "end": 394.163
+ },
+ {
+  "text": "and",
+  "start": 394.163,
+  "end": 394.623
+ },
+ {
+  "text": "follows.",
+  "start": 394.623,
+  "end": 394.883
+ },
+ {
+  "text": "Lions",
+  "start": 395.559,
+  "end": 396.459
+ },
+ {
+  "text": "that",
+  "start": 396.459,
+  "end": 396.899
+ },
+ {
+  "text": "caught",
+  "start": 396.899,
+  "end": 397.139
+ },
+ {
+  "text": "the",
+  "start": 397.139,
+  "end": 397.459
+ },
+ {
+  "text": "yawn",
+  "start": 397.459,
+  "end": 398.619
+ },
+ {
+  "text": "copied",
+  "start": 398.999,
+  "end": 399.179
+ },
+ {
+  "text": "the",
+  "start": 399.179,
+  "end": 399.499
+ },
+ {
+  "text": "next",
+  "start": 399.499,
+  "end": 399.899
+ },
+ {
+  "text": "move",
+  "start": 399.899,
+  "end": 400.359
+ },
+ {
+  "text": "about",
+  "start": 400.359,
+  "end": 400.859
+ },
+ {
+  "text": "seven",
+  "start": 400.859,
+  "end": 401.239
+ },
+ {
+  "text": "times",
+  "start": 401.239,
+  "end": 401.919
+ },
+ {
+  "text": "in",
+  "start": 401.919,
+  "end": 402.459
+ },
+ {
+  "text": "ten.",
+  "start": 402.459,
+  "end": 402.739
+ },
+ {
+  "text": "Without",
+  "start": 403.335,
+  "end": 403.835
+ },
+ {
+  "text": "any",
+  "start": 403.835,
+  "end": 404.235
+ },
+ {
+  "text": "yawn,",
+  "start": 404.235,
+  "end": 404.815
+ },
+ {
+  "text": "it",
+  "start": 405.335,
+  "end": 405.475
+ },
+ {
+  "text": "was",
+  "start": 405.475,
+  "end": 405.675
+ },
+ {
+  "text": "about",
+  "start": 405.675,
+  "end": 406.015
+ },
+ {
+  "text": "four",
+  "start": 406.015,
+  "end": 406.375
+ },
+ {
+  "text": "in",
+  "start": 406.375,
+  "end": 406.635
+ },
+ {
+  "text": "ten.",
+  "start": 406.635,
+  "end": 406.915
+ },
+ {
+  "text": "And",
+  "start": 407.506,
+  "end": 407.866
+ },
+ {
+  "text": "if",
+  "start": 407.866,
+  "end": 408.046
+ },
+ {
+  "text": "a",
+  "start": 408.046,
+  "end": 408.326
+ },
+ {
+  "text": "yawn",
+  "start": 408.326,
+  "end": 408.786
+ },
+ {
+  "text": "didn't",
+  "start": 408.786,
+  "end": 409.146
+ },
+ {
+  "text": "spread,",
+  "start": 409.146,
+  "end": 409.426
+ },
+ {
+  "text": "only",
+  "start": 409.826,
+  "end": 410.126
+ },
+ {
+  "text": "about",
+  "start": 410.126,
+  "end": 410.466
+ },
+ {
+  "text": "one",
+  "start": 410.466,
+  "end": 410.606
+ },
+ {
+  "text": "in",
+  "start": 410.606,
+  "end": 410.886
+ },
+ {
+  "text": "ten.",
+  "start": 410.886,
+  "end": 411.126
+ },
+ {
+  "text": "And",
+  "start": 412.349,
+  "end": 412.829
+ },
+ {
+  "text": "most",
+  "start": 412.829,
+  "end": 413.109
+ },
+ {
+  "text": "caught",
+  "start": 413.109,
+  "end": 413.349
+ },
+ {
+  "text": "yawns",
+  "start": 413.349,
+  "end": 414.149
+ },
+ {
+  "text": "came",
+  "start": 414.149,
+  "end": 414.309
+ },
+ {
+  "text": "within",
+  "start": 414.309,
+  "end": 414.569
+ },
+ {
+  "text": "the",
+  "start": 414.569,
+  "end": 414.729
+ },
+ {
+  "text": "very",
+  "start": 414.729,
+  "end": 414.929
+ },
+ {
+  "text": "first",
+  "start": 414.929,
+  "end": 415.189
+ },
+ {
+  "text": "minute.",
+  "start": 415.189,
+  "end": 415.429
+ },
+ {
+  "text": "So",
+  "start": 415.912,
+  "end": 416.532
+ },
+ {
+  "text": "a",
+  "start": 416.532,
+  "end": 416.812
+ },
+ {
+  "text": "yawn",
+  "start": 416.812,
+  "end": 417.312
+ },
+ {
+  "text": "might",
+  "start": 417.312,
+  "end": 417.652
+ },
+ {
+  "text": "work",
+  "start": 417.652,
+  "end": 417.992
+ },
+ {
+  "text": "like",
+  "start": 417.992,
+  "end": 418.552
+ },
+ {
+  "text": "a",
+  "start": 418.552,
+  "end": 418.712
+ },
+ {
+  "text": "quiet",
+  "start": 418.712,
+  "end": 418.852
+ },
+ {
+  "text": "message",
+  "start": 418.852,
+  "end": 419.192
+ },
+ {
+  "text": "to",
+  "start": 419.192,
+  "end": 419.412
+ },
+ {
+  "text": "the",
+  "start": 419.412,
+  "end": 419.552
+ },
+ {
+  "text": "group.",
+  "start": 419.552,
+  "end": 419.692
+ },
+ {
+  "text": "Something",
+  "start": 420.168,
+  "end": 420.788
+ },
+ {
+  "text": "is",
+  "start": 420.788,
+  "end": 421.288
+ },
+ {
+  "text": "about",
+  "start": 421.288,
+  "end": 421.548
+ },
+ {
+  "text": "to",
+  "start": 421.548,
+  "end": 421.808
+ },
+ {
+  "text": "change.",
+  "start": 421.808,
+  "end": 422.168
+ },
+ {
+  "text": "Let's",
+  "start": 422.808,
+  "end": 423.068
+ },
+ {
+  "text": "do",
+  "start": 423.068,
+  "end": 423.168
+ },
+ {
+  "text": "it",
+  "start": 423.168,
+  "end": 423.328
+ },
+ {
+  "text": "together.",
+  "start": 423.328,
+  "end": 423.588
+ },
+ {
+  "text": "For",
+  "start": 424.168,
+  "end": 424.408
+ },
+ {
+  "text": "people,",
+  "start": 424.408,
+  "end": 424.788
+ },
+ {
+  "text": "that",
+  "start": 425.948,
+  "end": 426.228
+ },
+ {
+  "text": "part",
+  "start": 426.228,
+  "end": 426.388
+ },
+ {
+  "text": "is",
+  "start": 426.388,
+  "end": 426.648
+ },
+ {
+  "text": "still",
+  "start": 426.648,
+  "end": 426.768
+ },
+ {
+  "text": "an",
+  "start": 426.768,
+  "end": 426.988
+ },
+ {
+  "text": "open",
+  "start": 426.988,
+  "end": 427.148
+ },
+ {
+  "text": "question.",
+  "start": 427.148,
+  "end": 427.548
+ },
+ {
+  "text": "There",
+  "start": 428.147,
+  "end": 428.892
+ },
+ {
+  "text": "may",
+  "start": 428.892,
+  "end": 429.147
+ },
+ {
+  "text": "be",
+  "start": 429.147,
+  "end": 429.317
+ },
+ {
+  "text": "a",
+  "start": 429.317,
+  "end": 429.402
+ },
+ {
+  "text": "second",
+  "start": 429.402,
+  "end": 429.658
+ },
+ {
+  "text": "use:",
+  "start": 429.658,
+  "end": 429.977
+ },
+ {
+  "text": "keeping",
+  "start": 430.509,
+  "end": 430.658
+ },
+ {
+  "text": "watch.",
+  "start": 430.658,
+  "end": 431.041
+ },
+ {
+  "text": "In",
+  "start": 432.196,
+  "end": 432.707
+ },
+ {
+  "text": "one",
+  "start": 432.707,
+  "end": 432.941
+ },
+ {
+  "text": "experiment,",
+  "start": 432.941,
+  "end": 433.643
+ },
+ {
+  "text": "people",
+  "start": 434.217,
+  "end": 434.473
+ },
+ {
+  "text": "searched",
+  "start": 434.473,
+  "end": 434.898
+ },
+ {
+  "text": "pictures",
+  "start": 434.898,
+  "end": 435.366
+ },
+ {
+  "text": "for",
+  "start": 435.366,
+  "end": 435.643
+ },
+ {
+  "text": "snakes.",
+  "start": 435.643,
+  "end": 436.047
+ },
+ {
+  "text": "After",
+  "start": 436.983,
+  "end": 437.323
+ },
+ {
+  "text": "watching",
+  "start": 437.323,
+  "end": 437.623
+ },
+ {
+  "text": "others",
+  "start": 437.623,
+  "end": 437.923
+ },
+ {
+  "text": "yawn,",
+  "start": 437.923,
+  "end": 438.683
+ },
+ {
+  "text": "they",
+  "start": 439.303,
+  "end": 439.443
+ },
+ {
+  "text": "found",
+  "start": 439.443,
+  "end": 439.643
+ },
+ {
+  "text": "the",
+  "start": 439.643,
+  "end": 439.863
+ },
+ {
+  "text": "snakes",
+  "start": 439.863,
+  "end": 440.063
+ },
+ {
+  "text": "faster.",
+  "start": 440.063,
+  "end": 440.563
+ },
+ {
+  "text": "A",
+  "start": 441.09,
+  "end": 441.81
+ },
+ {
+  "text": "tired",
+  "start": 441.81,
+  "end": 441.95
+ },
+ {
+  "text": "neighbour",
+  "start": 441.95,
+  "end": 442.51
+ },
+ {
+  "text": "may",
+  "start": 442.51,
+  "end": 442.87
+ },
+ {
+  "text": "be",
+  "start": 442.87,
+  "end": 443.11
+ },
+ {
+  "text": "your",
+  "start": 443.11,
+  "end": 443.69
+ },
+ {
+  "text": "cue",
+  "start": 443.69,
+  "end": 444.07
+ },
+ {
+  "text": "to",
+  "start": 444.07,
+  "end": 444.67
+ },
+ {
+  "text": "stay",
+  "start": 444.67,
+  "end": 444.85
+ },
+ {
+  "text": "sharp.",
+  "start": 444.85,
+  "end": 445.13
+ },
+ {
+  "text": "Want",
+  "start": 445.623,
+  "end": 446.368
+ },
+ {
+  "text": "to",
+  "start": 446.368,
+  "end": 446.623
+ },
+ {
+  "text": "run",
+  "start": 446.623,
+  "end": 446.751
+ },
+ {
+  "text": "your",
+  "start": 446.751,
+  "end": 447.006
+ },
+ {
+  "text": "own",
+  "start": 447.006,
+  "end": 447.24
+ },
+ {
+  "text": "yawn",
+  "start": 447.24,
+  "end": 447.41
+ },
+ {
+  "text": "experiment?",
+  "start": 447.41,
+  "end": 447.9
+ },
+ {
+  "text": "When",
+  "start": 448.962,
+  "end": 449.387
+ },
+ {
+  "text": "one",
+  "start": 449.387,
+  "end": 449.711
+ },
+ {
+  "text": "starts,",
+  "start": 449.711,
+  "end": 450.237
+ },
+ {
+  "text": "clench",
+  "start": 450.884,
+  "end": 451.046
+ },
+ {
+  "text": "your",
+  "start": 451.046,
+  "end": 451.309
+ },
+ {
+  "text": "teeth",
+  "start": 451.309,
+  "end": 451.572
+ },
+ {
+  "text": "and",
+  "start": 451.572,
+  "end": 451.917
+ },
+ {
+  "text": "keep",
+  "start": 451.917,
+  "end": 452.119
+ },
+ {
+  "text": "breathing.",
+  "start": 452.119,
+  "end": 452.463
+ },
+ {
+  "text": "It",
+  "start": 453.04,
+  "end": 453.5
+ },
+ {
+  "text": "tends",
+  "start": 453.5,
+  "end": 453.7
+ },
+ {
+  "text": "to",
+  "start": 453.7,
+  "end": 453.98
+ },
+ {
+  "text": "feel",
+  "start": 453.98,
+  "end": 454.2
+ },
+ {
+  "text": "stuck",
+  "start": 454.2,
+  "end": 454.58
+ },
+ {
+  "text": "halfway,",
+  "start": 454.58,
+  "end": 455.08
+ },
+ {
+  "text": "like",
+  "start": 456.0,
+  "end": 456.2
+ },
+ {
+  "text": "it",
+  "start": 456.2,
+  "end": 456.42
+ },
+ {
+  "text": "can't",
+  "start": 456.42,
+  "end": 456.74
+ },
+ {
+  "text": "finish.",
+  "start": 456.74,
+  "end": 456.98
+ },
+ {
+  "text": "Next",
+  "start": 457.531,
+  "end": 457.871
+ },
+ {
+  "text": "time,",
+  "start": 457.871,
+  "end": 458.254
+ },
+ {
+  "text": "pinch",
+  "start": 458.51,
+  "end": 458.616
+ },
+ {
+  "text": "your",
+  "start": 458.616,
+  "end": 458.829
+ },
+ {
+  "text": "nose",
+  "start": 458.829,
+  "end": 458.999
+ },
+ {
+  "text": "instead.",
+  "start": 458.999,
+  "end": 459.488
+ },
+ {
+  "text": "The",
+  "start": 459.978,
+  "end": 460.105
+ },
+ {
+  "text": "yawn",
+  "start": 460.105,
+  "end": 460.254
+ },
+ {
+  "text": "works",
+  "start": 460.254,
+  "end": 460.51
+ },
+ {
+  "text": "fine.",
+  "start": 460.51,
+  "end": 460.829
+ },
+ {
+  "text": "But",
+  "start": 461.403,
+  "end": 461.903
+ },
+ {
+  "text": "try",
+  "start": 461.903,
+  "end": 462.103
+ },
+ {
+  "text": "breathing",
+  "start": 462.103,
+  "end": 462.423
+ },
+ {
+  "text": "in",
+  "start": 462.423,
+  "end": 462.643
+ },
+ {
+  "text": "only",
+  "start": 462.643,
+  "end": 462.863
+ },
+ {
+  "text": "through",
+  "start": 462.863,
+  "end": 463.123
+ },
+ {
+  "text": "your",
+  "start": 463.123,
+  "end": 463.263
+ },
+ {
+  "text": "nose,",
+  "start": 463.263,
+  "end": 463.563
+ },
+ {
+  "text": "and",
+  "start": 464.083,
+  "end": 464.223
+ },
+ {
+  "text": "it",
+  "start": 464.223,
+  "end": 464.433
+ },
+ {
+  "text": "stalls.",
+  "start": 464.433,
+  "end": 464.643
+ },
+ {
+  "text": "Or",
+  "start": 465.799,
+  "end": 466.267
+ },
+ {
+  "text": "test",
+  "start": 466.267,
+  "end": 466.735
+ },
+ {
+  "text": "it",
+  "start": 466.735,
+  "end": 466.927
+ },
+ {
+  "text": "on",
+  "start": 466.927,
+  "end": 467.076
+ },
+ {
+  "text": "someone",
+  "start": 467.076,
+  "end": 467.331
+ },
+ {
+  "text": "else.",
+  "start": 467.331,
+  "end": 467.991
+ },
+ {
+  "text": "Yawn",
+  "start": 468.331,
+  "end": 468.523
+ },
+ {
+  "text": "where",
+  "start": 468.523,
+  "end": 468.757
+ },
+ {
+  "text": "a",
+  "start": 468.757,
+  "end": 468.906
+ },
+ {
+  "text": "friend",
+  "start": 468.906,
+  "end": 469.033
+ },
+ {
+  "text": "can",
+  "start": 469.033,
+  "end": 469.31
+ },
+ {
+  "text": "see",
+  "start": 469.31,
+  "end": 469.48
+ },
+ {
+  "text": "you.",
+  "start": 469.48,
+  "end": 469.714
+ },
+ {
+  "text": "Or",
+  "start": 471.929,
+  "end": 472.397
+ },
+ {
+  "text": "make",
+  "start": 472.397,
+  "end": 472.546
+ },
+ {
+  "text": "it",
+  "start": 472.546,
+  "end": 472.716
+ },
+ {
+  "text": "loud",
+  "start": 472.716,
+  "end": 472.865
+ },
+ {
+  "text": "enough",
+  "start": 472.865,
+  "end": 473.078
+ },
+ {
+  "text": "to",
+  "start": 473.078,
+  "end": 473.291
+ },
+ {
+  "text": "hear",
+  "start": 473.291,
+  "end": 473.461
+ },
+ {
+  "text": "from",
+  "start": 473.461,
+  "end": 473.716
+ },
+ {
+  "text": "the",
+  "start": 473.716,
+  "end": 473.844
+ },
+ {
+  "text": "next",
+  "start": 473.844,
+  "end": 474.078
+ },
+ {
+  "text": "room.",
+  "start": 474.078,
+  "end": 474.312
+ },
+ {
+  "text": "Then",
+  "start": 475.659,
+  "end": 476.021
+ },
+ {
+  "text": "wait",
+  "start": 476.021,
+  "end": 476.212
+ },
+ {
+  "text": "a",
+  "start": 476.212,
+  "end": 476.255
+ },
+ {
+  "text": "few",
+  "start": 476.255,
+  "end": 476.446
+ },
+ {
+  "text": "minutes.",
+  "start": 476.446,
+  "end": 476.872
+ },
+ {
+  "text": "Not",
+  "start": 477.319,
+  "end": 477.51
+ },
+ {
+  "text": "everyone",
+  "start": 477.51,
+  "end": 477.936
+ },
+ {
+  "text": "will",
+  "start": 477.936,
+  "end": 478.212
+ },
+ {
+  "text": "join",
+  "start": 478.212,
+  "end": 478.404
+ },
+ {
+  "text": "in.",
+  "start": 478.404,
+  "end": 478.574
+ },
+ {
+  "text": "Your",
+  "start": 480.271,
+  "end": 480.803
+ },
+ {
+  "text": "brain",
+  "start": 480.803,
+  "end": 481.016
+ },
+ {
+  "text": "copies",
+  "start": 481.016,
+  "end": 481.399
+ },
+ {
+  "text": "a",
+  "start": 481.399,
+  "end": 481.633
+ },
+ {
+  "text": "yawn",
+  "start": 481.633,
+  "end": 481.824
+ },
+ {
+  "text": "almost",
+  "start": 481.824,
+  "end": 482.569
+ },
+ {
+  "text": "by",
+  "start": 482.569,
+  "end": 482.845
+ },
+ {
+  "text": "itself.",
+  "start": 482.845,
+  "end": 483.186
+ },
+ {
+  "text": "The",
+  "start": 484.423,
+  "end": 485.125
+ },
+ {
+  "text": "yawn",
+  "start": 485.125,
+  "end": 485.487
+ },
+ {
+  "text": "may",
+  "start": 485.487,
+  "end": 485.7
+ },
+ {
+  "text": "cool",
+  "start": 485.7,
+  "end": 485.976
+ },
+ {
+  "text": "a",
+  "start": 485.976,
+  "end": 486.125
+ },
+ {
+  "text": "head",
+  "start": 486.125,
+  "end": 486.253
+ },
+ {
+  "text": "that",
+  "start": 486.253,
+  "end": 486.466
+ },
+ {
+  "text": "needs",
+  "start": 486.466,
+  "end": 486.7
+ },
+ {
+  "text": "to",
+  "start": 486.7,
+  "end": 487.019
+ },
+ {
+  "text": "stay",
+  "start": 487.019,
+  "end": 487.146
+ },
+ {
+  "text": "alert.",
+  "start": 487.146,
+  "end": 487.38
+ },
+ {
+  "text": "And",
+  "start": 488.739,
+  "end": 489.139
+ },
+ {
+  "text": "copying",
+  "start": 489.139,
+  "end": 489.299
+ },
+ {
+  "text": "it",
+  "start": 489.299,
+  "end": 489.639
+ },
+ {
+  "text": "may",
+  "start": 489.639,
+  "end": 489.999
+ },
+ {
+  "text": "help",
+  "start": 489.999,
+  "end": 490.259
+ },
+ {
+  "text": "a",
+  "start": 490.259,
+  "end": 490.659
+ },
+ {
+  "text": "group",
+  "start": 490.659,
+  "end": 490.979
+ },
+ {
+  "text": "move",
+  "start": 490.979,
+  "end": 491.619
+ },
+ {
+  "text": "as",
+  "start": 491.619,
+  "end": 492.039
+ },
+ {
+  "text": "one.",
+  "start": 492.039,
+  "end": 492.219
+ },
+ {
+  "text": "Which",
+  "start": 492.696,
+  "end": 493.228
+ },
+ {
+  "text": "brings",
+  "start": 493.228,
+  "end": 493.547
+ },
+ {
+  "text": "us",
+  "start": 493.547,
+  "end": 493.845
+ },
+ {
+  "text": "back",
+  "start": 493.845,
+  "end": 494.058
+ },
+ {
+  "text": "to",
+  "start": 494.058,
+  "end": 494.292
+ },
+ {
+  "text": "Moti's",
+  "start": 494.292,
+  "end": 494.739
+ },
+ {
+  "text": "shadow.",
+  "start": 494.739,
+  "end": 494.909
+ },
+ {
+  "text": "It",
+  "start": 495.78,
+  "end": 496.2
+ },
+ {
+  "text": "yawns.",
+  "start": 496.2,
+  "end": 497.26
+ },
+ {
+  "text": "Moti",
+  "start": 497.6,
+  "end": 498.44
+ },
+ {
+  "text": "yawns",
+  "start": 498.44,
+  "end": 499.74
+ },
+ {
+  "text": "back.",
+  "start": 499.74,
+  "end": 500.06
+ },
+ {
+  "text": "Then",
+  "start": 500.654,
+  "end": 501.154
+ },
+ {
+  "text": "the",
+  "start": 501.154,
+  "end": 501.434
+ },
+ {
+  "text": "shadow",
+  "start": 501.434,
+  "end": 501.934
+ },
+ {
+  "text": "sets",
+  "start": 501.934,
+  "end": 502.654
+ },
+ {
+  "text": "off.",
+  "start": 502.654,
+  "end": 503.114
+ },
+ {
+  "text": "And",
+  "start": 503.602,
+  "end": 504.242
+ },
+ {
+  "text": "Moti",
+  "start": 504.242,
+  "end": 504.922
+ },
+ {
+  "text": "follows.",
+  "start": 504.922,
+  "end": 505.522
+ },
+ {
+  "text": "So",
+  "start": 506.082,
+  "end": 506.382
+ },
+ {
+  "text": "who",
+  "start": 506.382,
+  "end": 506.582
+ },
+ {
+  "text": "is",
+  "start": 506.582,
+  "end": 506.822
+ },
+ {
+  "text": "the",
+  "start": 506.822,
+  "end": 507.002
+ },
+ {
+  "text": "shadow",
+  "start": 507.002,
+  "end": 507.222
+ },
+ {
+  "text": "now?",
+  "start": 507.222,
+  "end": 507.442
+ },
+ {
+  "text": "Next",
+  "start": 507.943,
+  "end": 508.603
+ },
+ {
+  "text": "question:",
+  "start": 508.603,
+  "end": 509.023
+ },
+ {
+  "text": "why",
+  "start": 509.263,
+  "end": 509.583
+ },
+ {
+  "text": "does",
+  "start": 509.583,
+  "end": 509.783
+ },
+ {
+  "text": "your",
+  "start": 509.783,
+  "end": 510.063
+ },
+ {
+  "text": "own",
+  "start": 510.063,
+  "end": 510.283
+ },
+ {
+  "text": "voice",
+  "start": 510.283,
+  "end": 510.543
+ },
+ {
+  "text": "sound",
+  "start": 510.543,
+  "end": 510.803
+ },
+ {
+  "text": "so",
+  "start": 510.803,
+  "end": 511.103
+ },
+ {
+  "text": "strange",
+  "start": 511.103,
+  "end": 511.483
+ },
+ {
+  "text": "on",
+  "start": 511.483,
+  "end": 511.723
+ },
+ {
+  "text": "a",
+  "start": 511.723,
+  "end": 511.923
+ },
+ {
+  "text": "recording?",
+  "start": 511.923,
+  "end": 512.183
+ }
+]

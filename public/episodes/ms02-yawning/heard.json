@@ -1,0 +1,1640 @@
+[
+ {
+  "scene": "o1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Rule for this video: don't yawn.",
+  "heard": "Rule for this video, don't yawn."
+ },
+ {
+  "scene": "o1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti is sure he can do it.",
+  "heard": "Moti is sure he can do it."
+ },
+ {
+  "scene": "o1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow has other plans.",
+  "heard": "His shadow has other plans."
+ },
+ {
+  "scene": "o1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Mouth wide, eyes shut, arms up.",
+  "heard": "Mouth wide, eyes shut, arms up."
+ },
+ {
+  "scene": "o1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And there it goes. Moti caught it.",
+  "heard": "And there it goes, Moti caught it."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "How can someone else's yawn take over your face?",
+  "heard": "How can someone else's yawn take over your face?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Did you just yawn? Or are you fighting one right now?",
+  "heard": "Did you just yawn? Are you fighting one right now?"
+ },
+ {
+  "scene": "v1-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "That it spreads is easy to test.",
+  "heard": "that its read is easy to test."
+ },
+ {
+  "scene": "v1-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "People watched a man yawn for five minutes. Fifty-five percent yawned.",
+  "heard": "Uh, people watched a man yawn for five minutes. 55 % yawned."
+ },
+ {
+  "scene": "v1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When the man only smiled, it was twenty-one percent.",
+  "heard": "When the man only smiled, it was 21%."
+ },
+ {
+  "scene": "r1-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "In Nottingham, thirty-six adults watched videos of people yawning.",
+  "heard": "Nottingham 36 adults watch videos of people yawning"
+ },
+ {
+  "scene": "r1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Sometimes they were told: go ahead. Sometimes: hold it in.",
+  "heard": "Sometimes they were told go ahead sometimes hold it in"
+ },
+ {
+  "scene": "r1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Holding back did something odd. The urge to yawn grew.",
+  "heard": "Holding back did something odd. The urge to yawn grew."
+ },
+ {
+  "scene": "r1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Some yawns came out squashed, but people stayed just as catchable.",
+  "heard": "Some yawns came out, squashed, but people stayed just as catchable."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then they measured the brain area that drives your muscles.",
+  "heard": "Then they measured the brain area that drives your muscles."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "The more excitable it was, the more a person tended to catch yawns.",
+  "heard": "The more excitable it was the more the person tended to catch yawns"
+ },
+ {
+  "scene": "h1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So here is one likely answer. You see a yawn.",
+  "heard": "So here is one likely answer. You see a yawn."
+ },
+ {
+  "scene": "h1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "That nudges your movement system to make the same one.",
+  "heard": "that nudges your movement system to make the same one."
+ },
+ {
+  "scene": "h1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Nobody decides to copy. It happens almost like a reflex.",
+  "heard": "Nobody decides to copy. It happens almost like a reflex."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "They even turned that area up with a gentle electric current.",
+  "heard": "They even turn that area up with a gentle electric current."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And the urge to yawn rose with it.",
+  "heard": "and the urge to yawn rose with it."
+ },
+ {
+  "scene": "m1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "That shows how it can happen. But what is it good for?",
+  "heard": "That shows how it can happen. But what is it good for?"
+ },
+ {
+  "scene": "k1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "First, what can set it off? More than you might think.",
+  "heard": "First, what can set it off? More than you might think."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Seeing it, hearing it, reading about it, even thinking about it.",
+  "heard": "seeing it, hearing it, reading about it, even thinking about it."
+ },
+ {
+  "scene": "v2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In another test, people simply read for five minutes.",
+  "heard": "In another test, people simply read for five minutes."
+ },
+ {
+  "scene": "v2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With a text about yawning, thirty percent reported a yawn.",
+  "heard": "With a text about yawning, 30 % reported a yawn."
+ },
+ {
+  "scene": "v2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With a text about hiccups, only eleven percent.",
+  "heard": "with a text about hiccups, only 11%."
+ },
+ {
+  "scene": "m2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your ears alone can catch it.",
+  "heard": "Your ears alone can catch it."
+ },
+ {
+  "scene": "m2-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Researchers tracked yawns that people could hear but not see.",
+  "heard": "The researchers tracked yawns that people could hear but not see."
+ },
+ {
+  "scene": "m2-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Those spread too, most between friends and family.",
+  "heard": "those spread to most between friends and family."
+ },
+ {
+  "scene": "w1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So which part of a yawning face does the job?",
+  "heard": "So which part of a yawning face does the job?"
+ },
+ {
+  "scene": "w1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The huge open mouth, surely.",
+  "heard": "The huge open mouth, surely?"
+ },
+ {
+  "scene": "w1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A researcher hid the mouth. People yawned just as much.",
+  "heard": "A researcher hid the mouth. People yawned just as much."
+ },
+ {
+  "scene": "w1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then he showed the mouth alone. It did no better than a smile.",
+  "heard": "Then he showed the mouth alone, it did no better than a smile."
+ },
+ {
+  "scene": "w1-5",
+  "lang": "en",
+  "score": 0.99,
+  "script": "So a hand over your mouth is polite, but it won't stop the spread.",
+  "heard": "So hand over your mouth is polite, but it won't stop the spread."
+ },
+ {
+  "scene": "m3-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "A yawn video works upside down or sideways too.",
+  "heard": "yawn video works upside down or sideways too"
+ },
+ {
+  "scene": "m3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Even a frozen picture of someone in mid-yawn does it.",
+  "heard": "Even a frozen picture of someone in mid -yawn does it."
+ },
+ {
+  "scene": "m3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your yawn detector is not fussy.",
+  "heard": "Your yawn detector is not fussy."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One thing can switch it off: the feeling of being watched.",
+  "heard": "One thing can switch it off, the feeling of being watched."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A television crew once filmed students in a yawning demonstration.",
+  "heard": "A television crew once filmed students in a yawning demonstration."
+ },
+ {
+  "scene": "p1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With the cameras rolling, the yawns almost vanished.",
+  "heard": "With the cameras rolling, the yawns almost vanished."
+ },
+ {
+  "scene": "p1-4",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Even eager volunteers stopped, without meaning to.",
+  "heard": "Even Eager Volunteer stopped without meaning to."
+ },
+ {
+  "scene": "k2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Here's how old this move is.",
+  "heard": "Here's how old this move is."
+ },
+ {
+  "scene": "k2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Mammals yawn. Birds yawn.",
+  "heard": "Mammals yawn. Birds yawn."
+ },
+ {
+  "scene": "k2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Even fish, turtles and crocodiles do it.",
+  "heard": "Even fish, turtles and crocodiles do it."
+ },
+ {
+  "scene": "q2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Why does anyone yawn in the first place?",
+  "heard": "Why does anyone yawn in the first place?"
+ },
+ {
+  "scene": "y1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One yawn lasts about six seconds.",
+  "heard": "One yawn lasts about six seconds."
+ },
+ {
+  "scene": "y1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Once it gets going, it runs to the end. There are no half yawns.",
+  "heard": "Once it gets going, it runs to the end. There are no half yawns."
+ },
+ {
+  "scene": "y1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Jaws wide, a long breath in, a shorter breath out.",
+  "heard": "Jaws wide, a long breath in, a shorter breath out."
+ },
+ {
+  "scene": "y1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So it must be about getting more oxygen, right?",
+  "heard": "So it must be about getting more oxygen, right?"
+ },
+ {
+  "scene": "x1-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "That was tested. People who breathed pure oxygen yawned as usual.",
+  "heard": "That was tested. People who breathe pure oxygen yawned as usual."
+ },
+ {
+  "scene": "x1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Extra carbon dioxide made no difference either.",
+  "heard": "Extra carbon dioxide made no difference either."
+ },
+ {
+  "scene": "x1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Exercise that doubled their breathing didn't change it.",
+  "heard": "exercise that doubled their breathing didn't change it."
+ },
+ {
+  "scene": "m4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So what does go along with yawning?",
+  "heard": "So, what does go along with yawning?"
+ },
+ {
+  "scene": "m4-2",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Boredom. A dull test screen got far more yawns than music videos.",
+  "heard": "Boredom, dull test screen got far more yawns than music videos"
+ },
+ {
+  "scene": "m4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And sleepiness, mostly just after waking and before bed.",
+  "heard": "and sleepiness, mostly just after waking and before bed."
+ },
+ {
+  "scene": "m7-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "After waking, yawns often come with a stretch. Before bed, mostly alone.",
+  "heard": "After waking, yawns often come with a stretch. Before bed, mostly alone."
+ },
+ {
+  "scene": "m7-2",
+  "lang": "en",
+  "score": 0.99,
+  "script": "There are also stories of yawns right before a first parachute jump.",
+  "heard": "There are also stories of yawns, right before first parachute jump."
+ },
+ {
+  "scene": "m7-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Those are only stories, but it is hardly a boring moment.",
+  "heard": "Those are only stories, but it is hardly a boring moment."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One idea: a yawn helps cool a warm brain.",
+  "heard": "One idea, a yawn helps cool a warm brain."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Fresh air, a big jaw stretch, and blood moving through the head.",
+  "heard": "Fresh air, a big jaw stretch and blood moving through the head."
+ },
+ {
+  "scene": "c1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In a small test, people watched yawns holding a cold pack to their forehead.",
+  "heard": "In a small test, people watched yawns holding a cold pack to their forehead."
+ },
+ {
+  "scene": "c1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "They mostly stopped catching them. With a warm pack, they didn't.",
+  "heard": "They mostly stopped catching them, with a warm pack they didn't."
+ },
+ {
+  "scene": "c1-5",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Not everyone is convinced. Scientists still argue about this one.",
+  "heard": "Not everyone is convinced, scientists will argue about this one."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Researchers timed yawns in a hundred and one kinds of mammals and birds.",
+  "heard": "researchers timed yawns in a hundred and one kinds of mammals and birds."
+ },
+ {
+  "scene": "v3-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "There is another clue. Animals with bigger brains yawn longer.",
+  "heard": "There's another clue, animals with bigger brains yawn longer."
+ },
+ {
+  "scene": "v3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "An average mammal yawns over twice as long as an average bird.",
+  "heard": "an average mammal yawns over twice as long as an average bird."
+ },
+ {
+  "scene": "h2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Here's something odd. Yawning and catching yawns don't start together.",
+  "heard": "Here's something odd yawning and catching yawns don't start together"
+ },
+ {
+  "scene": "h2-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "We yawn before birth, by about the end of the third month.",
+  "heard": "were yawned before birth by about the end of the third month."
+ },
+ {
+  "scene": "h2-3",
+  "lang": "en",
+  "score": 0.95,
+  "script": "But catching them jumps much later, at around age four.",
+  "heard": "but catching them jumps much later, at around H4."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "One team showed a yawning video to three hundred and twenty-eight people.",
+  "heard": "One theme showed a yawning video to 328 people."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Even grown-ups don't all catch them.",
+  "heard": "Even grown -ups don't all catch them."
+ },
+ {
+  "scene": "n1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "About seven in ten of them yawned at least once.",
+  "heard": "About 7 in 10 of them yawned at least once."
+ },
+ {
+  "scene": "n1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And each person stayed remarkably similar from one test to the next.",
+  "heard": "and each person stayed remarkably similar from one test to the next."
+ },
+ {
+  "scene": "q3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A popular idea: people who catch yawns feel more for others.",
+  "heard": "A popular idea, people who catch yawns feel more for others."
+ },
+ {
+  "scene": "h3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Something does point that way. Two researchers watched real-life yawns for a year.",
+  "heard": "Something does point that way, two researchers watched real life yawns for a year."
+ },
+ {
+  "scene": "h3-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Yawns jumped most within families, then between friends.",
+  "heard": "Yawns jump most within families than between friends."
+ },
+ {
+  "scene": "h3-3",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Then acquaintances. Strangers came last.",
+  "heard": "than acquaintances. Strangers came last."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But in the big video test, empathy scores didn't predict who yawned.",
+  "heard": "But in the big video test, empathy scores didn't predict who yawned."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Age did a little. Older people tended to catch fewer.",
+  "heard": "Age did a little, older people tended to catch fewer."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And age explained only about eight percent of the difference.",
+  "heard": "and age explained only about 8 % of the difference."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A later review agreed: the link to empathy isn't proven yet.",
+  "heard": "A later review agreed the link to empathy isn't proven yet"
+ },
+ {
+  "scene": "m5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And it isn't only us. Chimpanzees yawned more at yawns from their own group.",
+  "heard": "And it isn't only us, chimpanzees yawned more, at yawns from their own group."
+ },
+ {
+  "scene": "m5-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Dogs catch yawns too, even from people.",
+  "heard": "dobs catch, yawns too, even from people."
+ },
+ {
+  "scene": "m5-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "One study saw more for their owners. A larger reanalysis found no favourite.",
+  "heard": "One study saw more for their owners. A larger reanalysis found no favorite."
+ },
+ {
+  "scene": "l1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "What could a caught yawn be good for? Ask lions.",
+  "heard": "What could a caught yawn be good for? Ask lions."
+ },
+ {
+  "scene": "l1-2",
+  "lang": "en",
+  "score": 0.95,
+  "script": "In South Africa, researchers filmed two groups of wild lions.",
+  "heard": "In South Africa, researchers filmed two groups of white lions."
+ },
+ {
+  "scene": "l1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One lion yawns. Another sees it and yawns too.",
+  "heard": "One lion yawns, another sees it and yawns too."
+ },
+ {
+  "scene": "l1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then the first one stands up.",
+  "heard": "Then the first one stands up."
+ },
+ {
+  "scene": "l1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And the second one gets up too and follows.",
+  "heard": "And the second one gets up too and follows."
+ },
+ {
+  "scene": "l2-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Lions that caught the yawn copied the next move about seven times in ten.",
+  "heard": "Lions had caught the yawn, copied the next move about seven times in ten."
+ },
+ {
+  "scene": "l2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Without any yawn, it was about four in ten.",
+  "heard": "without any yawn. It was about four in ten."
+ },
+ {
+  "scene": "l2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And if a yawn didn't spread, only about one in ten.",
+  "heard": "And if a yawn didn't spread, only about one in ten."
+ },
+ {
+  "scene": "l2-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And most caught yawns came within the very first minute.",
+  "heard": "and most caught yawns came within the very first minute."
+ },
+ {
+  "scene": "l3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So a yawn might work like a quiet message to the group.",
+  "heard": "so a yawn might work like a quiet message to the group."
+ },
+ {
+  "scene": "l3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Something is about to change. Let's do it together.",
+  "heard": "Something is about to change. Let's do it together."
+ },
+ {
+  "scene": "l3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "For people, that part is still an open question.",
+  "heard": "For people, that part is still an open question."
+ },
+ {
+  "scene": "z1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "There may be a second use: keeping watch.",
+  "heard": "There may be a second use, keeping watch."
+ },
+ {
+  "scene": "z1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In one experiment, people searched pictures for snakes.",
+  "heard": "In one experiment, people searched pictures for snakes."
+ },
+ {
+  "scene": "z1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "After watching others yawn, they found the snakes faster.",
+  "heard": "After watching others yawn, they found the snakes faster."
+ },
+ {
+  "scene": "z1-4",
+  "lang": "en",
+  "score": 0.99,
+  "script": "A tired neighbour may be your cue to stay sharp.",
+  "heard": "A tired neighbor may be your cue to stay sharp."
+ },
+ {
+  "scene": "m6-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Want to run your own yawn experiment?",
+  "heard": "Want to run your own yarn experiment?"
+ },
+ {
+  "scene": "m6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When one starts, clench your teeth and keep breathing.",
+  "heard": "When one starts, clench your teeth and keep breathing."
+ },
+ {
+  "scene": "m6-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It tends to feel stuck halfway, like it can't finish.",
+  "heard": "It tends to feel stuck halfway, like it can't finish."
+ },
+ {
+  "scene": "p3-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Next time, pinch your nose instead. The yawn works fine.",
+  "heard": "Next time, pinch your nose instead. The yarn works fine."
+ },
+ {
+  "scene": "p3-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "But try breathing in only through your nose, and it stalls.",
+  "heard": "But try breathing in only through your nose, and it's taller."
+ },
+ {
+  "scene": "m8-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Or test it on someone else. Yawn where a friend can see you.",
+  "heard": "or test it on someone else, yawn where a friend can see you."
+ },
+ {
+  "scene": "m8-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Or make it loud enough to hear from the next room.",
+  "heard": "or make it loud enough to hear from the next room."
+ },
+ {
+  "scene": "m8-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then wait a few minutes. Not everyone will join in.",
+  "heard": "then wait a few minutes, not everyone will join in."
+ },
+ {
+  "scene": "h4-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Your brain copies a yawn almost by itself.",
+  "heard": "Your brain copies a yarn almost by itself."
+ },
+ {
+  "scene": "h4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The yawn may cool a head that needs to stay alert.",
+  "heard": "The yawn may cool a head that needs to stay alert."
+ },
+ {
+  "scene": "h4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And copying it may help a group move as one.",
+  "heard": "and copying it may help a group move as one."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Which brings us back to Moti's shadow.",
+  "heard": "Which brings us back to Moti's shadow."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It yawns. Moti yawns back.",
+  "heard": "It yawns. Moti yawns back."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then the shadow sets off.",
+  "heard": "then the shadow sets off."
+ },
+ {
+  "scene": "e1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And Moti follows. So who is the shadow now?",
+  "heard": "and Moti follows. So who is the shadow now?"
+ },
+ {
+  "scene": "u1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Next question: why does your own voice sound so strange on a recording?",
+  "heard": "Next question, why does your own voice sound so strange on a recording?"
+ },
+ {
+  "scene": "o1-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Eine Regel für dieses Video: Nicht gähnen.",
+  "heard": "Eine Regel für dieses Video, nicht gärnen."
+ },
+ {
+  "scene": "o1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti ist sicher, dass er das schafft.",
+  "heard": "Moti ist sicher, dass er das schafft."
+ },
+ {
+  "scene": "o1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten hat andere Pläne.",
+  "heard": "Sein Schatten hat andere Pläne."
+ },
+ {
+  "scene": "o1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Mund weit auf, Augen zu, Arme hoch.",
+  "heard": "Mund weit auf, Augen zu, Arme hoch."
+ },
+ {
+  "scene": "o1-5",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Und schon ist es passiert. Angesteckt.",
+  "heard": "Und schon ist das passiert. Angesteckt."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Wie kann ein fremdes Gähnen dein Gesicht übernehmen?",
+  "heard": "Wie kann ein Fremdes Gän in dein Gesicht übernehmen?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Hast du gerade gegähnt? Oder kämpfst du noch dagegen?",
+  "heard": "Hast du gerade gegent oder kämpfst du noch dagegen?"
+ },
+ {
+  "scene": "v1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dass es ansteckt, lässt sich leicht testen.",
+  "heard": "dass es ansteckt. Lässt sich leicht testen."
+ },
+ {
+  "scene": "v1-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Leute sahen fünf Minuten lang einen Mann gähnen. Fünfundfünfzig Prozent gähnten mit.",
+  "heard": "Leute seien 5 Minuten lang einen Mann gähnen. 55 % gähnten mit."
+ },
+ {
+  "scene": "v1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Lächelte der Mann nur, waren es einundzwanzig Prozent.",
+  "heard": "lächelte der Mann nur, waren es 21 Prozent."
+ },
+ {
+  "scene": "r1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In Nottingham sahen sechsunddreißig Erwachsene Videos von Gähnenden.",
+  "heard": "In Nottingham sahen 36 erwachsene Videos von Gähnenden."
+ },
+ {
+  "scene": "r1-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Mal hieß es: Nur zu. Mal: Halt es zurück.",
+  "heard": "Mal hieß es nur, zu mal hat es zurück."
+ },
+ {
+  "scene": "r1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Zurückhalten tat etwas Seltsames: Der Drang wuchs.",
+  "heard": "Das Zurückhalten tat etwas Seltsames. Der Drang wuchs."
+ },
+ {
+  "scene": "r1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Manche Gähner wurden erstickt, anfällig blieben die Leute genauso.",
+  "heard": "Manche Gähner wurden erstickt. Anfällig blieben die Leute genauso."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann maßen sie das Hirnareal, das deine Muskeln steuert.",
+  "heard": "Dann maßen Sie das Hirnareal, das deine Muskeln steuert."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Je erregbarer es war, desto eher steckte sich jemand an.",
+  "heard": "Je erregbarer es war, desto eher steckte sich jemand an."
+ },
+ {
+  "scene": "h1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine wahrscheinliche Antwort: Du siehst ein Gähnen.",
+  "heard": "Eine wahrscheinliche Antwort. Du siehst ein Gähnen."
+ },
+ {
+  "scene": "h1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das stupst dein Bewegungssystem an, dasselbe zu tun.",
+  "heard": "Das stupst dein Bewegungssystem an, dasselbe zu tun."
+ },
+ {
+  "scene": "h1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Niemand beschließt das. Es passiert fast wie ein Reflex.",
+  "heard": "Niemand beschließt das. Es passiert fast wie ein Reflex."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Sie drehten das Areal sogar mit sanftem Strom auf.",
+  "heard": "Sie drehten das Areal sogar mit sanften Strom auf."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und der Gähndrang stieg mit.",
+  "heard": "Und der Gähndrang stieg mit."
+ },
+ {
+  "scene": "m1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das zeigt, wie es geht. Aber wozu ist es gut?",
+  "heard": "Das zeigt, wie es geht. Aber wozu ist es gut?"
+ },
+ {
+  "scene": "k1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Erst mal: Was löst es aus? Mehr, als du denkst.",
+  "heard": "Erstmal. Was löst es aus? Mehr als du denkst."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sehen, hören, darüber lesen, sogar daran denken.",
+  "heard": "Sehen, hören, darüber lesen, sogar daran denken."
+ },
+ {
+  "scene": "v2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In einem anderen Test lasen Leute einfach fünf Minuten.",
+  "heard": "In einem anderen Test lasen Leute einfach 5 Minuten."
+ },
+ {
+  "scene": "v2-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Beim Text übers Gähnen meldeten dreißig Prozent ein Gähnen.",
+  "heard": "Beim Text übers Gähnen meldeten 30 % an Gähnen."
+ },
+ {
+  "scene": "v2-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Beim Text über Schluckauf nur elf Prozent.",
+  "heard": "Beim Text überschlug auf nur 11%."
+ },
+ {
+  "scene": "m2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sogar deine Ohren allein fangen es ein.",
+  "heard": "Sogar deine Ohren allein fangen es ein."
+ },
+ {
+  "scene": "m2-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Forschende verfolgten Gähner, die man hörte, aber nicht sah.",
+  "heard": "Forschende verfolgten Gähne, die man hörte, aber nicht sah."
+ },
+ {
+  "scene": "m2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Auch die steckten an, am meisten unter Freunden und Familie.",
+  "heard": "Auch die steckten an, am meisten unter Freunden und Familie."
+ },
+ {
+  "scene": "w1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Welcher Teil eines gähnenden Gesichts steckt eigentlich an?",
+  "heard": "Welcher Teil eines gähnenden Gesichts steckt eigentlich an?"
+ },
+ {
+  "scene": "w1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sicher der riesige offene Mund.",
+  "heard": "sicher der riesige offene Mund."
+ },
+ {
+  "scene": "w1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Forscher verdeckte den Mund. Die Leute gähnten genauso oft.",
+  "heard": "Ein Forscher verdeckte den Mund. Die Leute gähnten genauso oft."
+ },
+ {
+  "scene": "w1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann zeigte er nur den Mund. Er wirkte nicht besser als ein Lächeln.",
+  "heard": "Dann zeigte er nur den Mund. Er wirkte nicht besser als ein Lächeln."
+ },
+ {
+  "scene": "w1-5",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Die Hand vor dem Mund ist höflich, stoppt die Ansteckung aber nicht.",
+  "heard": "Die Hand vor dem Mund ist höflich, stoppt die Ansteckl' aber nicht."
+ },
+ {
+  "scene": "m3-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Ein Gähnvideo wirkt auch kopfüber oder seitwärts.",
+  "heard": "Ein Gain -Video wirkt auch kopfüber oder seitwärts."
+ },
+ {
+  "scene": "m3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sogar ein Standbild mitten im Gähnen reicht.",
+  "heard": "sogar ein Standbild mitten im Gähnen reicht."
+ },
+ {
+  "scene": "m3-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Dein Gähn-Detektor ist nicht wählerisch.",
+  "heard": "Dein Gändetektor ist nicht wählerisch."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eines kann es abschalten: das Gefühl, beobachtet zu werden.",
+  "heard": "Eines kann es abschalten, das Gefühl beobachtet zu werden."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Ein Fernsehteam filmte einmal Studierende bei einem Gähnversuch.",
+  "heard": "Ein Fernsehteam filmte einmal Studierende bei einem Gainversuch."
+ },
+ {
+  "scene": "p1-3",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Sobald die Kameras liefen, verschwand das Gähnen fast.",
+  "heard": "Sobald die Kameras liefen, verschwand das Gehen fast."
+ },
+ {
+  "scene": "p1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Selbst eifrige Freiwillige hörten auf, ganz ohne Absicht.",
+  "heard": "Selbsteifrige Freiwillige hörten auf, ganz ohne Absicht."
+ },
+ {
+  "scene": "k2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "So alt ist diese Bewegung:",
+  "heard": "So, alt ist diese Bewegung."
+ },
+ {
+  "scene": "k2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Säugetiere gähnen. Vögel gähnen.",
+  "heard": "Säugetiere gähnen. Vögel gähnen."
+ },
+ {
+  "scene": "k2-3",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Sogar Fische, Schildkröten und Krokodile tun es.",
+  "heard": "Sogar Fische, Schildkäuten und Krokodile tun es."
+ },
+ {
+  "scene": "q2-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Warum gähnt man überhaupt?",
+  "heard": "Warum gehnt man überhaupt?"
+ },
+ {
+  "scene": "y1-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Ein Gähnen dauert etwa sechs Sekunden.",
+  "heard": "Ein Genen dauert etwa 6 Sekunden."
+ },
+ {
+  "scene": "y1-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Einmal begonnen, läuft es durch. Halbe Gähner gibt es nicht.",
+  "heard": "Einmal begonnen, läuft es durch. Halbe Gähne gibt es nicht."
+ },
+ {
+  "scene": "y1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Kiefer weit auf, lang einatmen, kürzer ausatmen.",
+  "heard": "Kiefer weit auf, lang einatmen, kürzer ausatmen."
+ },
+ {
+  "scene": "y1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Also geht es um mehr Sauerstoff, oder?",
+  "heard": "Also geht es um mehr Sauerstoff, oder?"
+ },
+ {
+  "scene": "x1-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Das wurde getestet. Mit reinem Sauerstoff gähnte man wie sonst.",
+  "heard": "Das wurde getestet. Mit reinem Sauerstoff gehnte man wie sonst."
+ },
+ {
+  "scene": "x1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Auch mehr Kohlendioxid änderte nichts.",
+  "heard": "Auch mehr Kohlendioxid änderte nichts."
+ },
+ {
+  "scene": "x1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sport, der die Atmung verdoppelte, änderte auch nichts.",
+  "heard": "Sport, der die Atmung verdoppelte, änderte auch nichts."
+ },
+ {
+  "scene": "m4-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Was geht denn wirklich mit Gähnen einher?",
+  "heard": "Was geht denn wirklich mit Genen einher?"
+ },
+ {
+  "scene": "m4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Langeweile. Vor einem Testbild gähnte man viel öfter als bei Musikvideos.",
+  "heard": "Langeweile. Vor einem Testbild gähnte man viel öfter als bei Musikvideos."
+ },
+ {
+  "scene": "m4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und Müdigkeit, vor allem nach dem Aufwachen und vor dem Schlafen.",
+  "heard": "und Müdigkeit, vor allem nach dem Aufwachen und vor dem Schlafen."
+ },
+ {
+  "scene": "m7-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nach dem Aufwachen mit Strecken, vor dem Schlafen meist ohne.",
+  "heard": "nach dem Aufwachen mit Strecken vor dem Schlafen meist ohne."
+ },
+ {
+  "scene": "m7-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es gibt auch Berichte vom Gähnen kurz vor dem ersten Fallschirmsprung.",
+  "heard": "Es gibt auch Berichte vom Gähnen kurz vor dem ersten Fallschirmsprung."
+ },
+ {
+  "scene": "m7-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nur Anekdoten, aber langweilig ist dieser Moment wohl kaum.",
+  "heard": "Nur Anekdoten, aber langweilig ist dieser Moment wohl kaum."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine Idee: Gähnen hilft, ein warmes Gehirn zu kühlen.",
+  "heard": "eine Idee, Gähnen hilft, ein warmes Gehirn zu kühlen."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Frische Luft, ein gedehnter Kiefer und Blut, das durch den Kopf strömt.",
+  "heard": "frische Luft, ein gedehnter Kiefer und Blut, das durch den Kopf strömt."
+ },
+ {
+  "scene": "c1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In einem kleinen Test hielten Leute beim Zusehen ein Kühlpack an die Stirn.",
+  "heard": "In einem kleinen Test hielten Leute beim Zusehen ein Kühlpack an die Stirn."
+ },
+ {
+  "scene": "c1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sie steckten sich kaum noch an. Mit warmem Pack schon.",
+  "heard": "Sie steckten sich kaum noch an, mit warmem Pack schon."
+ },
+ {
+  "scene": "c1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nicht alle sind überzeugt. Darüber wird noch gestritten.",
+  "heard": "nicht alle sind überzeugt. Darüber wird noch gestritten."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Gemessen wurden Gähner von hunderteins Säugetier- und Vogelarten.",
+  "heard": "Gemessen wurden Gene von hundertein Säugetier - und Vogelarten."
+ },
+ {
+  "scene": "v3-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Noch ein Hinweis: Tiere mit größerem Gehirn gähnen länger.",
+  "heard": "Noch ein Hinweis, Tiere mit größerem Gehirn gehen länger."
+ },
+ {
+  "scene": "v3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein typischer Säuger gähnt mehr als doppelt so lang wie ein Vogel.",
+  "heard": "Ein typischer Säuger gähnt mehr als doppelt so lang wie ein Vogel."
+ },
+ {
+  "scene": "h2-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Seltsam: Gähnen und Angestecktwerden beginnen nicht gleichzeitig.",
+  "heard": "Seltsam gähnen und angesteckt werden beginne nicht gleichzeitig."
+ },
+ {
+  "scene": "h2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Gegähnt wird schon im Mutterleib, etwa ab dem dritten Monat.",
+  "heard": "Gegähnt wird schon im Mutterleib etwa ab dem dritten Monat."
+ },
+ {
+  "scene": "h2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Anstecken kommt viel später, mit etwa vier Jahren.",
+  "heard": "Das Anstecken kommt viel später, mit etwa vier Jahren."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Ein Team zeigte dreihundertachtundzwanzig Leuten ein Gähnvideo.",
+  "heard": "Ein Team zeigt 328 Leuten ein Gen -Video."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und auch Erwachsene stecken sich nicht alle an.",
+  "heard": "Und auch Erwachsene stecken sich nicht alle an."
+ },
+ {
+  "scene": "n1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Etwa sieben von zehn gähnten mindestens einmal.",
+  "heard": "Etwa sieben von zehn gähnten mindestens einmal."
+ },
+ {
+  "scene": "n1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und jede Person blieb von Test zu Test erstaunlich gleich.",
+  "heard": "Und jede Person blieb von Test zu Test erstaunlich gleich."
+ },
+ {
+  "scene": "q3-1",
+  "lang": "de",
+  "score": 0.94,
+  "script": "Eine beliebte Idee: Wer mitgähnt, fühlt stärker mit anderen.",
+  "heard": "Eine beliebte Idee, wer mitkennt, fühlt stärker mit anderen."
+ },
+ {
+  "scene": "h3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dafür spricht etwas: Zwei Forscherinnen beobachteten ein Jahr lang Gähner im Alltag.",
+  "heard": "Dafür spricht etwas. Zwei Forscherinnen beobachteten ein jahrlang Gähner im Alltag."
+ },
+ {
+  "scene": "h3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Am stärksten sprang es in der Familie über, dann unter Freunden.",
+  "heard": "Am stärksten sprang es in der Familie über, dann unter Freunden."
+ },
+ {
+  "scene": "h3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann unter Bekannten. Fremde kamen zuletzt.",
+  "heard": "dann unter Bekannten. Fremde kamen zuletzt."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Im großen Videotest sagte der Mitgefühl-Wert aber nichts voraus.",
+  "heard": "Im großen Videotest sagte der Mitgefühl wert, aber nichts voraus."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Das Alter schon etwas: Ältere gähnten seltener mit.",
+  "heard": "des Alters schon etwas. Ältere gähnten seltener mit."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und das Alter erklärte nur etwa acht Prozent der Unterschiede.",
+  "heard": "und das Alter erklärte nur etwa 8 % der Unterschiede."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Auch eine Übersichtsarbeit fand: Der Zusammenhang ist noch nicht belegt.",
+  "heard": "auch eine Übersichtsarbeit fand. Der Zusammenhang ist noch nicht belegt."
+ },
+ {
+  "scene": "m5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nicht nur wir: Schimpansen gähnten mehr, wenn die eigene Gruppe gähnte.",
+  "heard": "nicht nur wir, Schimpansen gähnten mehr, wenn die eigene Gruppe gähnte."
+ },
+ {
+  "scene": "m5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Auch Hunde stecken sich an, sogar bei Menschen.",
+  "heard": "Auch Hunde stecken sich an, sogar bei Menschen."
+ },
+ {
+  "scene": "m5-3",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Eine Studie sah mehr beim eigenen Menschen, eine größere Auswertung nicht.",
+  "heard": "eine Studie sei mehr beim eigenen Menschen, eine größere Auswertung nicht."
+ },
+ {
+  "scene": "l1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wozu könnte ein angestecktes Gähnen gut sein? Frag die Löwen.",
+  "heard": "Wozu könnte ein angestecktes Gähnen gut sein? Frag die Löwen!"
+ },
+ {
+  "scene": "l1-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "In Südafrika filmten Forschende zwei Gruppen wilder Löwen.",
+  "heard": "In Südafrika filmten forschende zwei Gruppen weder Löwen."
+ },
+ {
+  "scene": "l1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Löwe gähnt. Ein anderer sieht es und gähnt mit.",
+  "heard": "Ein Löwe gähnt, ein anderer sieht es und gähnt mit."
+ },
+ {
+  "scene": "l1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann steht der erste auf.",
+  "heard": "dann steht der erste auf."
+ },
+ {
+  "scene": "l1-5",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Und der zweite steht auch auf und geht hinterher.",
+  "heard": "Und der zweite steht doch auf und geht hinterher."
+ },
+ {
+  "scene": "l2-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Wer mitgähnte, machte die nächste Bewegung etwa siebenmal in zehn nach.",
+  "heard": "Wer mitgehnte, machte die nächste Bewegung etwa siebenmal in zehn nach."
+ },
+ {
+  "scene": "l2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ganz ohne Gähnen etwa viermal in zehn.",
+  "heard": "Ganz ohne Gähnen, etwa viermal in zehn."
+ },
+ {
+  "scene": "l2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und sprang das Gähnen nicht über, nur etwa einmal.",
+  "heard": "Und sprang das Gähnen nicht über, nur etwa einmal."
+ },
+ {
+  "scene": "l2-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und meist gähnten sie schon in der ersten Minute mit.",
+  "heard": "Und meist gähnten sie schon in der ersten Minute mit."
+ },
+ {
+  "scene": "l3-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Ein Gähnen wirkt vielleicht wie eine stille Nachricht an die Gruppe.",
+  "heard": "Ein Gähnen wird vielleicht wie eine stille Nachricht an die Gruppe."
+ },
+ {
+  "scene": "l3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Gleich ändert sich was. Machen wir es zusammen.",
+  "heard": "Gleich ändert sich was. Machen wir es zusammen!"
+ },
+ {
+  "scene": "l3-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Beim Menschen ist das noch eine offene Frage.",
+  "heard": "Bei Menschen ist das noch eine offene Frage."
+ },
+ {
+  "scene": "z1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Vielleicht hilft es noch bei etwas: beim Wachehalten.",
+  "heard": "Vielleicht hilft es noch bei etwas beim Wachehalten."
+ },
+ {
+  "scene": "z1-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "In einem Experiment suchten Menschen auf Bildern nach Schlangen.",
+  "heard": "in einem Experiments suchten Menschen auf Bildern nachschlagen."
+ },
+ {
+  "scene": "z1-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Nach Videos von Gähnenden fanden sie die Schlangen schneller.",
+  "heard": "Nach Videos von Gähnenen fanden sie die Schlangen schneller."
+ },
+ {
+  "scene": "z1-4",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Ist jemand neben dir müde, pass du besser auf.",
+  "heard": "Ist jemand neben dir müde? Passt du besser auf?"
+ },
+ {
+  "scene": "m6-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Willst du selbst ein Gähn-Experiment machen?",
+  "heard": "willst du selbst ein Gen -Experiment machen."
+ },
+ {
+  "scene": "m6-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Wenn eins kommt, beiß die Zähne zusammen und atme weiter.",
+  "heard": "Wenn eins kommt, beißt die Zähne zusammen und atme weiter."
+ },
+ {
+  "scene": "m6-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Es fühlt sich an, als bliebe es auf halbem Weg stecken.",
+  "heard": "Es fühlt sich an, als blieb er es auf halbem weg stecken."
+ },
+ {
+  "scene": "p3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Halt dir beim nächsten Mal die Nase zu. Das Gähnen klappt.",
+  "heard": "Halt dir beim nächsten Mal die Nase zu, das Gähnen klappt."
+ },
+ {
+  "scene": "p3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Atmest du aber nur durch die Nase ein, stockt es.",
+  "heard": "Atmest du aber nur durch die Nase ein, stockt es."
+ },
+ {
+  "scene": "m8-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Oder teste andere: Gähne so, dass jemand es sieht.",
+  "heard": "Oder teste andere Gene so, dass jemand es sieht."
+ },
+ {
+  "scene": "m8-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Oder so laut, dass man es nebenan hört.",
+  "heard": "oder so laut, dass man es nebenan hört."
+ },
+ {
+  "scene": "m8-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann warte ein paar Minuten. Nicht alle machen mit.",
+  "heard": "Dann warte ein paar Minuten. Nicht alle machen mit."
+ },
+ {
+  "scene": "h4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dein Gehirn kopiert ein Gähnen fast von selbst.",
+  "heard": "Dein Gehirn kopiert ein Gähnen fast von selbst."
+ },
+ {
+  "scene": "h4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es kühlt vielleicht einen Kopf, der wach bleiben soll.",
+  "heard": "Es kühlt vielleicht einen Kopf, der wach bleiben soll."
+ },
+ {
+  "scene": "h4-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Und das Mitmachen hilft einer Gruppe vielleicht, gemeinsam zu handeln.",
+  "heard": "Und das Mitmachen hilft eine Gruppe vielleicht gemeinsam zu handeln."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und damit zurück zu Motis Schatten.",
+  "heard": "und damit zurück zu Moti's Schatten."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Er gähnt. Moti gähnt zurück.",
+  "heard": "Er gähnt. Moji gähnt zurück."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann geht der Schatten los.",
+  "heard": "Dann geht der Schatten los."
+ },
+ {
+  "scene": "e1-4",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Und Moti geht hinterher. Wer ist jetzt der Schatten?",
+  "heard": "und Mutti geht hinterher. Wer ist jetzt der Schatten?"
+ },
+ {
+  "scene": "u1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nächste Frage: Warum klingt deine Stimme auf Aufnahmen so fremd?",
+  "heard": "Nächste Frage, warum klingt deine Stimme auf Aufnahmen so fremd?"
+ }
+]
