@@ -1,1 +1,35 @@
-# motiveshade
+# MotiveShade üretim hattı
+
+Konuyu yaz, onay ver, videoyu indir. Uzun video ve Short, İngilizce ve Almanca.
+
+## Yeni bölüm
+1. **Issues → New issue.** Başlık `Bölüm: ` ile başlasın, örneğin `Bölüm: Neden esnemek bulaşıcı?` Konuyu Claude seçsin istersen `Bölüm: sen seç`. Açıklamaya uzunluğu yaz: *yalnızca Short*, *2–4 dakika + Short* ya da *8–10 dakika + Short*.
+2. Claude araştırır, metni ve sahneleri yazar. Türkçe metin ve sahne resimleri aynı sayfaya yorum olarak gelir.
+3. Yorum yaz:
+
+| Yorum | Ne olur |
+|---|---|
+| `onay` | Kaggle sesi, GitHub videoları üretir |
+| `düzelt: …` | İsteğine göre taslak yenilenir |
+| `devam` | Yarıda kalan yazma işi sürer |
+| `ses` | Ses ve videolar yeniden üretilir |
+| `video` | Yalnızca videolar yeniden çizilir |
+
+4. "Hazır" yorumundaki bağlantıdan `video-<bölüm>` dosyasını indir, izle, YouTube'a yükle.
+
+Hazır yazılmış bir bölümü üretmek için başlığa klasör adını yaz: `Bölüm: ms01-tickle`.
+
+## İndirilen dosyalar
+| Dosya | Ne işe yarar |
+|---|---|
+| `…-long-en.mp4`, `…-short-a-en.mp4` | YouTube'a yüklenecek videolar |
+| `…-almanca-ses.m4a` | Studio → Diller → Almanca → Dublaj |
+| `…-de.mp4` | Tamamen Almanca sürüm |
+| `….srt` | Alt yazılar, iki dilde |
+| `kapak-en.png`, `kapak-de.png` | Kapak |
+| `youtube-metinleri.md` | Başlık, açıklama, kaynaklar, etiketler |
+
+## Bir kez yapılan ayarlar
+Settings → Secrets and variables → Actions
+- **Secrets:** `CLAUDE_CODE_OAUTH_TOKEN`, `KAGGLE_API_TOKEN`
+- **Variables:** `KAGGLE_KULLANICI`; isteğe bağlı `SES_VERISI` (varsayılan `stellarcane-voice`) ve `CLAUDE_MODEL`

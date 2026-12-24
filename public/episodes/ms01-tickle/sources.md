@@ -1,0 +1,6 @@
+- Blakemore, Wolpert & Frith (1998), Nature Neuroscience: Central cancellation of self-produced tickle sensation. https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf
+- Blakemore, Wolpert & Frith (1999), NeuroImage: The cerebellum contributes to somatosensory cortical activity during self-produced tactile stimulation. https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf
+- Blakemore, Wolpert & Frith (2000), NeuroReport: Why can't you tickle yourself? https://pubmed.ncbi.nlm.nih.gov/10943682/
+- Tickling, Encyclopedia of Humor Studies (two kinds of tickle, Hall & Allin 1897). https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-humor-studies/chpt/tickling
+- Ishiyama & Brecht (2016), Science: Neural correlates of ticklishness in the rat somatosensory cortex. https://pubmed.ncbi.nlm.nih.gov/27846607
+- Science News (2016): Giggling rats help reveal how brain creates joy (50 kHz). https://www.sciencenews.org/article/giggling-rats-help-reveal-how-brain-creates-joy

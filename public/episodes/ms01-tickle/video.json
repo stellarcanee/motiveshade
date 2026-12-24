@@ -1,0 +1,562 @@
+{
+ "id": "ms01-tickle",
+ "episode": 1,
+ "title": {
+  "en": "Why Can't You Tickle Yourself?",
+  "de": "Warum kannst du dich nicht selbst kitzeln?"
+ },
+ "fps": 30,
+ "pronounce": {},
+ "pronounceDe": {},
+ "shorts": [
+  {
+   "id": "a",
+   "title": {
+    "en": "Why can't you tickle yourself?",
+    "de": "Warum kannst du dich nicht selbst kitzeln?"
+   },
+   "scenes": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "custom",
+   "component": "tickle-1",
+   "seconds": 14.5,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.75,
+     "s": "pop"
+    },
+    {
+     "at": 1.15,
+     "s": "pop"
+    },
+    {
+     "at": 1.55,
+     "s": "pop"
+    },
+    {
+     "at": 3.0,
+     "s": "whoosh"
+    },
+    {
+     "at": 3.75,
+     "s": "boing"
+    },
+    {
+     "at": 7.15,
+     "s": "pop"
+    },
+    {
+     "at": 9.6,
+     "s": "whoosh"
+    },
+    {
+     "at": 10.1,
+     "s": "tick"
+    },
+    {
+     "at": 11.0,
+     "s": "ding"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Try to tickle yourself. Go on.",
+     "de": "Kitzel dich mal selbst.",
+     "tr": "Kendini gıdıklamayı dene. Hadi.",
+     "at": 0.2
+    },
+    {
+     "en": "Nothing.",
+     "de": "Nichts.",
+     "tr": "Hiçbir şey olmadı.",
+     "at": 2.2
+    },
+    {
+     "en": "Now let someone else do it.",
+     "de": "Und jetzt jemand anders.",
+     "tr": "Şimdi başkası yapsın.",
+     "at": 3.0
+    },
+    {
+     "en": "Same feather, same spot. Nothing.",
+     "de": "Gleiche Feder, gleiche Stelle. Nichts.",
+     "tr": "Aynı tüy, aynı yer. Yine bir şey yok.",
+     "at": 7.7
+    },
+    {
+     "en": "So why can't you tickle yourself?",
+     "de": "Warum kannst du dich nicht selbst kitzeln?",
+     "tr": "Peki neden kendini gıdıklayamıyorsun?",
+     "at": 11.7
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "custom",
+   "component": "tickle-2",
+   "seconds": 11.5,
+   "music": "think",
+   "sfx": [
+    {
+     "at": 0.1,
+     "s": "whoosh"
+    },
+    {
+     "at": 0.8,
+     "s": "tick"
+    },
+    {
+     "at": 3.7,
+     "s": "ding"
+    },
+    {
+     "at": 5.6,
+     "s": "pop"
+    },
+    {
+     "at": 7.6,
+     "s": "down"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Every time you move, your brain also makes a prediction.",
+     "de": "Bei jeder Bewegung macht dein Gehirn auch eine Vorhersage.",
+     "tr": "Her hareketinde beynin bir de tahmin yapar.",
+     "at": 0.4
+    },
+    {
+     "en": "Your cerebellum works out what you're about to feel,",
+     "de": "Dein Kleinhirn berechnet, was du gleich spüren wirst,",
+     "tr": "Beyinciğin birazdan ne hissedeceğini hesaplar",
+     "at": 4.1
+    },
+    {
+     "en": "and helps turn that feeling down.",
+     "de": "und hilft, dieses Gefühl zu dämpfen.",
+     "tr": "ve o hissin kısılmasına yardım eder.",
+     "at": 7.4
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "custom",
+   "component": "tickle-3",
+   "seconds": 12.5,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.3,
+     "s": "servo"
+    },
+    {
+     "at": 6.5,
+     "s": "tick"
+    },
+    {
+     "at": 6.6,
+     "s": "ding"
+    },
+    {
+     "at": 8.2,
+     "s": "boing"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In one experiment, people tickled themselves through a robot.",
+     "de": "In einem Experiment kitzelten sich Menschen selbst, über einen Roboter.",
+     "tr": "Bir deneyde insanlar kendilerini bir robot aracılığıyla gıdıkladı.",
+     "at": 0.3
+    },
+    {
+     "en": "With no delay? Barely a tickle.",
+     "de": "Ohne Verzögerung? Kaum ein Kitzeln.",
+     "tr": "Gecikme yokken neredeyse hiç gıdıklanmadılar.",
+     "at": 4.2
+    },
+    {
+     "en": "Delay it by a fifth of a second, and it felt more ticklish.",
+     "de": "Mit einer Fünftelsekunde Verzögerung kitzelte es stärker.",
+     "tr": "Saniyenin beşte biri kadar gecikince daha çok gıdıklandılar.",
+     "at": 6.6
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "type": "focus",
+   "bg": "navy",
+   "icons": [
+    "shirt",
+    "chair",
+    "hand",
+    "phone",
+    "cup",
+    "shoe",
+    "wind",
+    "book"
+   ],
+   "highlight": "spider",
+   "hot": 2,
+   "music": "think",
+   "lines": [
+    {
+     "en": "Why would a brain do that?",
+     "de": "Warum macht ein Gehirn so etwas?",
+     "tr": "Bir beyin bunu neden yapsın?"
+    },
+    {
+     "en": "One likely reason: your skin never stops reporting. Clothes, chairs, your own hands.",
+     "de": "Ein wahrscheinlicher Grund: Deine Haut meldet ständig etwas. Kleidung, Stühle, deine eigenen Hände.",
+     "tr": "Muhtemel bir neden: Derin hiç durmadan haber yollar. Kıyafet, sandalye, kendi ellerin."
+    },
+    {
+     "en": "Turn down what you expect, and the surprise stands out. Like a spider.",
+     "de": "Wird das Erwartete leiser, fällt die Überraschung auf. Zum Beispiel eine Spinne.",
+     "tr": "Beklediğini kısarsan sürpriz öne çıkar. Örneğin bir örümcek."
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "compare",
+   "bg": "teal",
+   "music": "play",
+   "title": {
+    "en": "TWO KINDS OF TICKLE",
+    "de": "ZWEI ARTEN VON KITZELN"
+   },
+   "items": [
+    {
+     "icon": "ant",
+     "name": "Knismesis",
+     "sub": {
+      "en": "light",
+      "de": "leicht"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "works on yourself",
+      "de": "geht auch allein"
+     }
+    },
+    {
+     "icon": "laugh",
+     "name": "Gargalesis",
+     "sub": {
+      "en": "heavy",
+      "de": "kräftig"
+     },
+     "on": 2,
+     "mark": "cross",
+     "markText": {
+      "en": "needs someone else",
+      "de": "braucht jemand anderen"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "There is a twist. Scientists know two kinds of tickle.",
+     "de": "Es gibt einen Haken. Die Forschung kennt zwei Arten von Kitzeln.",
+     "tr": "Bir sürpriz var. Bilim iki tür gıdıklanma tanıyor."
+    },
+    {
+     "en": "The light kind, like an insect walking on your arm. That one you can do yourself.",
+     "de": "Das leichte, wie ein Insekt auf deinem Arm. Das schaffst du auch selbst.",
+     "tr": "Hafif olanı, kolunda yürüyen bir böcek gibi. Onu kendin de yapabilirsin."
+    },
+    {
+     "en": "The heavy kind makes you laugh. For that, you almost always need someone else.",
+     "de": "Das kräftige bringt dich zum Lachen. Dafür brauchst du fast immer jemand anderen.",
+     "tr": "Güçlü olanı seni güldürür. Onun için neredeyse her zaman başkası gerekir."
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "fact",
+   "bg": "plum",
+   "value": 1897,
+   "plain": true,
+   "label": {
+    "en": "the year both got a name",
+    "de": "in diesem Jahr bekamen beide einen Namen"
+   },
+   "source": "Hall & Allin, 1897",
+   "music": "play",
+   "lines": [
+    {
+     "en": "They got their names back in eighteen ninety-seven.",
+     "de": "Ihre Namen bekamen sie schon achtzehnhundertsiebenundneunzig.",
+     "tr": "Adlarını ta 1897'de aldılar."
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "bars",
+   "bg": "sand",
+   "unit": "kHz",
+   "max": 60,
+   "title": {
+    "en": "HOW HIGH IS THE SOUND?",
+    "de": "WIE HOCH IST DER TON?"
+   },
+   "source": "Ishiyama & Brecht, Science 2016",
+   "music": "play",
+   "items": [
+    {
+     "icon": "ear",
+     "name": {
+      "en": "Our hearing ends",
+      "de": "Unser Gehör endet"
+     },
+     "value": 20,
+     "on": 1
+    },
+    {
+     "icon": "rat",
+     "name": {
+      "en": "Tickled rats",
+      "de": "Gekitzelte Ratten"
+     },
+     "value": 50,
+     "on": 1,
+     "hot": true
+    }
+   ],
+   "lines": [
+    {
+     "en": "And we are not the only ones. Tickled rats chirp.",
+     "de": "Und wir sind nicht die Einzigen. Gekitzelte Ratten zwitschern.",
+     "tr": "Üstelik yalnız değiliz. Gıdıklanan sıçanlar cıvıldar."
+    },
+    {
+     "en": "You just can't hear it. The calls are at about fifty kilohertz, and our ears stop near twenty.",
+     "de": "Du hörst es nur nicht. Die Rufe liegen bei etwa fünfzig Kilohertz, unsere Ohren enden bei rund zwanzig.",
+     "tr": "Sen sadece duyamazsın. Sesler yaklaşık 50 kilohertz, bizim kulağımız 20 civarında biter."
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "moti",
+   "set": "night",
+   "shadow": "copy",
+   "music": "tense",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "think"
+    },
+    {
+     "on": 1,
+     "pose": "scared"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "rat",
+     "label": {
+      "en": "relaxed",
+      "de": "entspannt"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "bolt",
+     "label": {
+      "en": "anxious",
+      "de": "ängstlich"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "But the mood has to be right.",
+     "de": "Aber die Stimmung muss passen.",
+     "tr": "Ama ruh hâli uygun olmalı."
+    },
+    {
+     "en": "When the rats were anxious, they chirped less.",
+     "de": "Waren die Ratten ängstlich, zwitscherten sie weniger.",
+     "tr": "Sıçanlar kaygılıyken daha az cıvıldadı."
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "type": "brain",
+   "bg": "teal",
+   "region": "touch",
+   "label": {
+    "en": "TOUCH AREA",
+    "de": "TASTZENTRUM"
+   },
+   "on": 0,
+   "add": 0.8,
+   "music": "think",
+   "source": "Blakemore et al., 1998",
+   "lines": [
+    {
+     "en": "In people, the brain's touch area reacts more strongly to someone else than to your own hand.",
+     "de": "Beim Menschen reagiert das Tastzentrum auf andere stärker als auf die eigene Hand.",
+     "tr": "İnsanda beynin dokunma bölgesi başkasına, kendi eline göre daha güçlü tepki verir."
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "invite"
+    },
+    {
+     "on": 1,
+     "pose": "show"
+    },
+    {
+     "on": 2,
+     "pose": "point"
+    }
+   ],
+   "show": [
+    {
+     "on": 1,
+     "icon": "feather",
+     "label": {
+      "en": "1. a friend",
+      "de": "1. jemand anders"
+     }
+    },
+    {
+     "on": 2,
+     "icon": "hand",
+     "label": {
+      "en": "2. you",
+      "de": "2. du selbst"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "Want to test it?",
+     "de": "Willst du es testen?",
+     "tr": "Denemek ister misin?"
+    },
+    {
+     "en": "Have a friend brush your palm.",
+     "de": "Lass jemanden über deine Handfläche streichen.",
+     "tr": "Bir arkadaşın avucuna hafifçe dokunsun."
+    },
+    {
+     "en": "Then copy the same move yourself.",
+     "de": "Dann mach dieselbe Bewegung selbst.",
+     "tr": "Sonra aynı hareketi kendin yap."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "custom",
+   "component": "tickle-4",
+   "seconds": 7,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 1.7,
+     "s": "tick"
+    },
+    {
+     "at": 2.4,
+     "s": "whoosh"
+    },
+    {
+     "at": 3.5,
+     "s": "boing"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Your brain sees you coming.",
+     "de": "Dein Gehirn sieht dich kommen.",
+     "tr": "Beynin senin geleceğini bilir.",
+     "at": 0.3
+    },
+    {
+     "en": "But not everyone else.",
+     "de": "Aber nicht die anderen.",
+     "tr": "Ama başkalarını tahmin edemez.",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "outro",
+   "icon": "yawn",
+   "text": {
+    "en": "Why is yawning contagious?",
+    "de": "Warum ist Gähnen ansteckend?"
+   },
+   "kicker": {
+    "en": "NEXT QUESTION",
+    "de": "NÄCHSTE FRAGE"
+   },
+   "music": "play",
+   "tail": 3.5,
+   "lines": [
+    {
+     "en": "Next question: why do you yawn when someone else yawns?",
+     "de": "Nächste Frage: Warum gähnst du, wenn jemand anders gähnt?",
+     "tr": "Sıradaki soru: Başkası esneyince neden sen de esnersin?"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "text": {
+   "en": "You can't tickle yourself",
+   "de": "Kitzeln? Nicht allein!"
+  },
+  "pose": "surprised",
+  "icon": "feather",
+  "bg": "plum"
+ },
+ "youtube": {
+  "description": {
+   "en": "Try to tickle yourself. Nothing happens. Your brain saw you coming.\nMoti and his shadow look at the hidden reason, a tickling robot, and rats that chirp when you tickle them.\n\nThe original robot study touched the palm with soft foam. We drew a feather and a belly instead, and the TICKLE bar only shows less and more, not measured values.",
+   "de": "Kitzel dich mal selbst. Nichts passiert. Dein Gehirn hat dich kommen sehen.\nMoti und sein Schatten zeigen den verborgenen Grund, einen Kitzelroboter und Ratten, die beim Kitzeln zwitschern.\n\nIn der Originalstudie berührte weicher Schaumstoff die Handfläche. Wir haben stattdessen eine Feder und einen Bauch gezeichnet. Der Balken KITZELN zeigt nur weniger und mehr, keine Messwerte."
+  },
+  "tags": [
+   "tickle",
+   "brain",
+   "cerebellum",
+   "neuroscience",
+   "animation",
+   "why",
+   "psychology"
+  ]
+ }
+}

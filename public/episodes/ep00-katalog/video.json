@@ -1,0 +1,355 @@
+{
+ "id": "ep00-katalog",
+ "title": {
+  "en": "Scene catalogue (test)",
+  "de": "Szenenkatalog (Test)"
+ },
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "k1",
+   "type": "question",
+   "bg": "plum",
+   "text": {
+    "en": "Why do we need to sleep at all?",
+    "de": "Warum müssen wir überhaupt schlafen?"
+   },
+   "lines": [
+    {
+     "en": "Why do we need to sleep at all?",
+     "de": "Warum müssen wir überhaupt schlafen?",
+     "tr": "Neden uyumamız gerekiyor?"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "type": "chain",
+   "bg": "navy",
+   "title": {
+    "en": "STEP BY STEP",
+    "de": "SCHRITT FÜR SCHRITT"
+   },
+   "items": [
+    {
+     "icon": "brain",
+     "name": {
+      "en": "Brain signal",
+      "de": "Hirnsignal"
+     }
+    },
+    {
+     "icon": "heart",
+     "name": {
+      "en": "Faster heart",
+      "de": "Schnelleres Herz"
+     }
+    },
+    {
+     "icon": "laugh",
+     "name": {
+      "en": "Laughter",
+      "de": "Lachen"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "First, this happens in the brain.",
+     "de": "Zuerst passiert das im Gehirn.",
+     "tr": "Önce beyinde bu olur."
+    },
+    {
+     "en": "Then your heart reacts.",
+     "de": "Dann reagiert dein Herz.",
+     "tr": "Sonra kalbin tepki verir."
+    },
+    {
+     "en": "And finally, you laugh out loud.",
+     "de": "Und am Ende lachst du laut.",
+     "tr": "Sonunda yüksek sesle gülersin."
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "type": "crowd",
+   "bg": "teal",
+   "total": 10,
+   "value": 7,
+   "label": {
+    "en": "7 in 10 people (test)",
+    "de": "7 von 10 Menschen (Test)"
+   },
+   "lines": [
+    {
+     "en": "This is what seven in ten people looks like.",
+     "de": "So sehen sieben von zehn Menschen aus.",
+     "tr": "On kişiden yedisi böyle görünür."
+    }
+   ],
+   "source": "Test"
+  },
+  {
+   "id": "k4",
+   "type": "moti",
+   "set": "street",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "wave"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Moti can stand on the street.",
+     "de": "Moti kann auf der Straße stehen.",
+     "tr": "Moti sokakta durabilir."
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "type": "moti",
+   "set": "lab",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "flask",
+     "label": {
+      "en": "a test",
+      "de": "ein Test"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "Or in the lab, with a card.",
+     "de": "Oder im Labor, mit einer Karte.",
+     "tr": "Ya da kartla laboratuvarda."
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "type": "moti",
+   "set": "night",
+   "shadow": "point",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "en": "At night, the shadow can point.",
+     "de": "Nachts kann der Schatten zeigen.",
+     "tr": "Gece gölge işaret edebilir."
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "type": "fact",
+   "bg": "plum",
+   "value": 12.5,
+   "decimals": 1,
+   "suffix": "%",
+   "label": {
+    "en": "numbers follow each language",
+    "de": "Zahlen folgen jeder Sprache"
+   },
+   "source": "Test",
+   "lines": [
+    {
+     "en": "Numbers count up.",
+     "de": "Zahlen zählen hoch.",
+     "tr": "Sayılar artarak çıkar."
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "type": "focus",
+   "bg": "navy",
+   "icons": [
+    "sun",
+    "moon",
+    "apple",
+    "clock",
+    "drop",
+    "fire"
+   ],
+   "highlight": "question",
+   "hot": 0,
+   "lines": [
+    {
+     "en": "One of these stands out from the rest.",
+     "de": "Eines davon sticht heraus.",
+     "tr": "Bunlardan biri öne çıkar."
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "type": "compare",
+   "bg": "teal",
+   "title": {
+    "en": "TWO THINGS",
+    "de": "ZWEI DINGE"
+   },
+   "items": [
+    {
+     "icon": "sun",
+     "name": {
+      "en": "Day",
+      "de": "Tag"
+     },
+     "sub": {
+      "en": "bright",
+      "de": "hell"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "awake",
+      "de": "wach"
+     }
+    },
+    {
+     "icon": "moon",
+     "name": {
+      "en": "Night",
+      "de": "Nacht"
+     },
+     "sub": {
+      "en": "dark",
+      "de": "dunkel"
+     },
+     "on": 1,
+     "mark": "cross",
+     "markText": {
+      "en": "asleep",
+      "de": "schlafend"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "First, this happens in the brain.",
+     "de": "Zuerst passiert das im Gehirn.",
+     "tr": "Önce beyinde bu olur."
+    },
+    {
+     "en": "Then your heart reacts.",
+     "de": "Dann reagiert dein Herz.",
+     "tr": "Sonra kalbin tepki verir."
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "type": "bars",
+   "bg": "sand",
+   "unit": "%",
+   "max": 100,
+   "title": {
+    "en": "BARS START AT ZERO",
+    "de": "BALKEN BEGINNEN BEI NULL"
+   },
+   "items": [
+    {
+     "icon": "eye",
+     "name": {
+      "en": "Seeing",
+      "de": "Sehen"
+     },
+     "value": 80
+    },
+    {
+     "icon": "nose",
+     "name": {
+      "en": "Smelling",
+      "de": "Riechen"
+     },
+     "value": 35,
+     "hot": true
+    }
+   ],
+   "source": "Test",
+   "lines": [
+    {
+     "en": "Bars always start at zero.",
+     "de": "Balken beginnen immer bei null.",
+     "tr": "Çubuklar hep sıfırdan başlar."
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "type": "brain",
+   "bg": "teal",
+   "region": "vision",
+   "label": {
+    "en": "SEEING",
+    "de": "SEHEN"
+   },
+   "lines": [
+    {
+     "en": "The seeing area sits at the back.",
+     "de": "Das Sehzentrum liegt hinten.",
+     "tr": "Görme bölgesi arkadadır."
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "type": "outro",
+   "kicker": {
+    "en": "NEXT QUESTION",
+    "de": "NÄCHSTE FRAGE"
+   },
+   "text": {
+    "en": "Why do we dream?",
+    "de": "Warum träumen wir?"
+   },
+   "lines": [
+    {
+     "en": "See you next time.",
+     "de": "Bis zum nächsten Mal.",
+     "tr": "Görüşürüz."
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "a",
+   "title": {
+    "en": "Catalogue",
+    "de": "Katalog"
+   },
+   "scenes": [
+    "k1",
+    "k2",
+    "k3",
+    "k4",
+    "k5",
+    "k6",
+    "k7",
+    "k8",
+    "k9",
+    "k10",
+    "k11",
+    "k12"
+   ]
+  }
+ ]
+}

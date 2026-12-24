@@ -1,0 +1,237 @@
+name: "Bölüm hattı"
+# Issue aç: "Bölüm: konu". Yorumlar: onay · düzelt: … · devam · ses · video
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+concurrency:
+  group: bolum-${{ github.event.issue.number }}
+permissions:
+  contents: read
+env:
+  ANA: ${{ github.event.repository.default_branch }}
+  NO: ${{ github.event.issue.number }}
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  karar:
+    name: "Komutu oku"
+    # yalnızca depo sahibi başlatabilir
+    if: ${{ github.actor == github.repository_owner && github.event.issue.user.login == github.repository_owner && !github.event.issue.pull_request && startsWith(github.event.issue.title, 'Bölüm') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    outputs:
+      is: ${{ steps.k.outputs.is }}
+      dal: ${{ steps.k.outputs.dal }}
+      ep: ${{ steps.k.outputs.ep }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - id: k
+        env:
+          BASLIK: ${{ github.event.issue.title }}
+          OLAY: ${{ github.event_name }}
+          YORUM: ${{ github.event.comment.body }}
+        run: |
+          IS=yok
+          # başlıkta hazır bir bölümün klasör adı varsa yazma adımı atlanır
+          EP=$(printf '%s' "$BASLIK" | grep -oE 'ms[0-9]+-[a-z0-9-]+' | head -1 || true)
+          [ -n "$EP" ] && [ -f "public/episodes/$EP/video.json" ] || EP=""
+          if [ "$OLAY" = issues ]; then IS=yaz; [ -z "$EP" ] || IS=ses; else
+            C=$(printf '%s' "$YORUM" | head -c 40 | python3 -c "import sys;print(sys.stdin.read().strip().replace('İ','i').lower())")
+            case "$C" in
+              onay*) IS=onay;; düzelt*|duzelt*) IS=yaz;; devam*) IS=yaz;; ses*) IS=ses;; video*) IS=video;;
+            esac
+          fi
+          DAL="$ANA"
+          if gh api "repos/$GITHUB_REPOSITORY/branches/bolum-$NO" >/dev/null 2>&1; then DAL="bolum-$NO"; fi
+          echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "dal=$DAL" >> "$GITHUB_OUTPUT"; echo "ep=$EP" >> "$GITHUB_OUTPUT"
+          case "$IS" in
+            yaz) M="✍️ Yazıyorum: araştırma, metin, sahneler ve ön izleme.";;
+            onay) M="🎙️ Onay alındı. Ses Kaggle'da üretiliyor, ardından videolar çizilecek.";;
+            ses) M="🎙️ Ses Kaggle'da üretiliyor, ardından videolar çizilecek.";; video) M="🎬 Videolar yeniden çiziliyor.";; *) exit 0;;
+          esac
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -b "$M [Canlı durum]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
+  yaz:
+    name: "Claude yazıyor"
+    needs: karar
+    if: ${{ needs.karar.outputs.is == 'yaz' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.karar.outputs.dal }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy scipy && npm ci && npx remotion browser ensure
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: İsteği dosyaya yaz
+        env:
+          BASLIK: ${{ github.event.issue.title }}
+          GOVDE: ${{ github.event.issue.body }}
+          YORUM: ${{ github.event.comment.body }}
+        run: |
+          mkdir -p out && printf 'Başlık: %s\n\n%s\n\n---\nSon yorum:\n%s\n' "$BASLIK" "$GOVDE" "$YORUM" > out/istek.md
+      - name: Claude
+        id: claude
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MODEL: ${{ vars.CLAUDE_MODEL }}
+          GH_TOKEN: ""
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "CLAUDE_CODE_OAUTH_TOKEN eksik" | tee out/claude.txt; exit 1; fi
+          set -o pipefail
+          timeout 150m claude -p "$(cat scripts/gorev.md)" ${MODEL:+--model "$MODEL"} --permission-mode acceptEdits \
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(npx tsc --noEmit),Bash(node scripts/check.mjs *),Bash(node scripts/preview.mjs *),Bash(python scripts/build.py plan *),Bash(python scripts/build.py info *),Bash(ls *)" \
+            --disallowedTools "Edit(scripts/**),Write(scripts/**),Edit(.github/**),Write(.github/**),Edit(kaggle/**),Write(kaggle/**),Edit(package.json),Write(package.json)" \
+            2>&1 | tee out/claude.txt
+      - name: Denetle ve özetle
+        if: ${{ always() }}
+        run: |
+          git checkout -q HEAD -- scripts package.json package-lock.json .github kaggle
+          python scripts/taslak.py "$NO"
+          if [ "${{ steps.claude.outcome }}" != success ]; then { echo "⚠️ Claude yarıda kaldı (kullanım sınırı ya da hata olabilir). Bir süre sonra \`devam\` yaz."; echo; echo '```'; tail -c 700 out/claude.txt; echo; echo '```'; echo; cat out/yorum.md; } > out/y && mv out/y out/yorum.md; fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: ara-taslak
+          path: |
+            out/degisiklik.patch
+            out/yorum.md
+            out/durum.json
+            out/resimler/ozet-*.jpg
+          retention-days: 3
+  taslak:
+    name: "Taslağı gönder"
+    needs: [karar, yaz]
+    if: ${{ always() && needs.karar.outputs.is == 'yaz' && needs.yaz.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.karar.outputs.dal }}
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: ara-taslak
+          path: /tmp/t
+      - run: |
+          git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -s /tmp/t/degisiklik.patch ]; then
+            git checkout -q -B "bolum-$NO"; git apply --index --binary /tmp/t/degisiklik.patch; git commit -q -m "Taslak (#$NO)"; git push -q origin "bolum-$NO"
+          fi
+          URL=""
+          if ls /tmp/t/resimler/*.jpg >/dev/null 2>&1; then
+            git checkout -q --orphan resim; git rm -rfq . ; cp /tmp/t/resimler/*.jpg .; git add -- *.jpg; git commit -q -m "Ön izleme (#$NO)"; git push -q -f origin "HEAD:refs/heads/onizleme-$NO"
+            URL="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$(git rev-parse HEAD)"
+          fi
+          sed "s|@@RESIM@@|$URL|g" /tmp/t/yorum.md > /tmp/y.md
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F /tmp/y.md
+  birlestir:
+    name: "Onayı işle"
+    needs: karar
+    if: ${{ contains(fromJson('["onay","ses","video"]'), needs.karar.outputs.is) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      ep: ${{ steps.b.outputs.ep }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: b
+        env:
+          IS: ${{ needs.karar.outputs.is }}
+          HAZIR: ${{ needs.karar.outputs.ep }}
+        run: |
+          git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          EP=$(git log --format=%s -F --grep "(#$NO)" | sed -nE 's/^Bölüm (ms[0-9]+-[a-z0-9-]+) .*/\1/p' | head -1)
+          EP="${EP:-$HAZIR}"
+          if [ "$IS" = onay ] && git rev-parse -q --verify "origin/bolum-$NO" >/dev/null; then
+            NEW=$(git diff --name-only "origin/$ANA...origin/bolum-$NO" | sed -nE 's|^public/episodes/(ms[0-9]+-[a-z0-9-]+)/.*|\1|p' | sort -u)
+            [ "$(printf '%s\n' "$NEW" | grep -c .)" = 1 ] || { echo "Onaylanacak taslak bulunamadı."; exit 1; }
+            git merge -q --squash "origin/bolum-$NO"; node scripts/check.mjs "$NEW" --before-voice
+            git commit -q -m "Bölüm $NEW onaylandı (#$NO)"; git push -q origin "HEAD:$ANA"; EP="$NEW"
+          fi
+          [ -n "$EP" ] || { echo "Bu isteğe ait onaylı bölüm yok."; exit 1; }
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"
+  ses:
+    name: "Ses (Kaggle)"
+    needs: [karar, birlestir]
+    if: ${{ needs.karar.outputs.is != 'video' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install -q "kaggle>=2.2.6"
+      - env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_KULLANICI: ${{ vars.KAGGLE_KULLANICI }}
+          SES_VERISI: ${{ vars.SES_VERISI }}
+          EP: ${{ needs.birlestir.outputs.ep }}
+        run: python scripts/kaggle_ses.py "$EP" && node scripts/check.mjs "$EP" --force
+      - env:
+          EP: ${{ needs.birlestir.outputs.ep }}
+        run: |
+          git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "public/episodes/$EP"; git diff --cached --quiet || { git commit -q -m "Ses $EP (#$NO)"; git pull -q --rebase origin "$ANA"; git push -q origin "HEAD:$ANA"; }
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/ses-notu.md
+  video:
+    name: "Video"
+    needs: [karar, birlestir, ses]
+    if: ${{ !cancelled() && needs.birlestir.result == 'success' && (needs.ses.result == 'success' || needs.karar.outputs.is == 'video') }}
+    uses: ./.github/workflows/render.yml
+    with:
+      episode: ${{ needs.birlestir.outputs.ep }}
+      force: true
+  sonuc:
+    name: "Haber ver"
+    needs: [karar, birlestir, ses, video]
+    if: ${{ always() && contains(fromJson('["onay","ses","video"]'), needs.karar.outputs.is) }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - env:
+          EP: ${{ needs.birlestir.outputs.ep }}
+          B: ${{ needs.birlestir.result }}
+          S: ${{ needs.ses.result }}
+          V: ${{ needs.video.result }}
+        run: |
+          L="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ "$V" = success ]; then M="✅ **$EP hazır.** [Bu sayfanın en altından]($L#artifacts) \`video-$EP\` dosyasını indir. İçinde videolar, Almanca ses, alt yazılar, kapaklar ve YouTube metinleri var."
+          elif [ "$B" != success ]; then M="❌ Onaylanacak taslak bulunamadı ya da birleştirilemedi. [Ayrıntı]($L)"
+          elif [ "$S" = failure ]; then M="❌ Ses üretilemedi. [Ayrıntı]($L). Düzelince \`ses\` yaz."
+          else M="❌ Video çizimi tamamlanmadı. [Ayrıntı]($L). Yeniden denemek için \`video\` yaz."; fi
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -b "$M"

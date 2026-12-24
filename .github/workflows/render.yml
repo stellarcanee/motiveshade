@@ -1,0 +1,148 @@
+name: "Video üret"
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Bölüm klasörünün adı"
+        required: true
+        default: "ms01-tickle"
+      preview_only:
+        description: "Sadece resimler (ses gerekmez)"
+        type: boolean
+        default: false
+      german_video:
+        description: "Ekran yazıları Almanca olan ikinci video da üret"
+        type: boolean
+        default: true
+      force:
+        description: "Tekrar uyarılarını yok say"
+        type: boolean
+        default: false
+  workflow_call:
+    inputs:
+      episode: {type: string, required: true}
+      preview_only: {type: boolean, default: false}
+      german_video: {type: boolean, default: true}
+      force: {type: boolean, default: false}
+env:
+  EPISODE: ${{ inputs.episode }}
+permissions:
+  contents: read
+jobs:
+  hazirlik:
+    name: "1 Kontrol ve ses"
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      isler: ${{ steps.plan.outputs.isler }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Bölüm kontrolü
+        run: node scripts/check.mjs "$EPISODE" ${{ inputs.force && '--force' || '' }} ${{ inputs.preview_only && '--before-voice' || '' }}
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy scipy
+      - id: plan
+        name: Zamanlama
+        run: echo "isler=$(python scripts/build.py plan "$EPISODE" ${{ inputs.german_video && '--langs=both' || '' }})" >> "$GITHUB_OUTPUT"
+      - name: Ses, müzik, efekt ve alt yazı
+        if: ${{ !inputs.preview_only }}
+        run: python scripts/build.py audio "$EPISODE"
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Kapak resimleri
+        run: |
+          mkdir -p out
+          if grep -q '"thumb"' "public/episodes/$EPISODE/video.json"; then
+            for l in en de; do npx remotion still Thumb "out/kapak-$l.png" --props="{\"episode\":\"$EPISODE\",\"out\":\"thumb\",\"lang\":\"$l\"}"; done
+          fi
+      - name: Sahne resimleri
+        if: ${{ inputs.preview_only }}
+        run: node scripts/preview.mjs "$EPISODE" && cp out/kapak-*.png out/resimler/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: ${{ inputs.preview_only }}
+        with:
+          name: resimler-${{ inputs.episode }}
+          path: out/resimler/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ara-plan
+          path: public/episodes/${{ inputs.episode }}/plan.json
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ara-ses
+          path: out/*.*
+          if-no-files-found: ignore
+          retention-days: 1
+  cizim:
+    name: "2 Çizim ${{ matrix.is.out }} ${{ matrix.is.lang }} ${{ matrix.is.a }}"
+    needs: hazirlik
+    if: ${{ !inputs.preview_only }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        is: ${{ fromJson(needs.hazirlik.outputs.isler) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: ara-plan
+          path: public/episodes/${{ inputs.episode }}/
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Çizim
+        run: |
+          N=$(printf '%06d' ${{ matrix.is.a }})
+          npx remotion render Video "out/parca/${{ matrix.is.out }}_${{ matrix.is.lang }}_$N.mp4" --frames=${{ matrix.is.a }}-${{ matrix.is.b }} --muted --log=error --props="{\"episode\":\"$EPISODE\",\"out\":\"${{ matrix.is.out }}\",\"lang\":\"${{ matrix.is.lang }}\"}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ara-parca-${{ matrix.is.out }}-${{ matrix.is.lang }}-${{ matrix.is.a }}
+          path: out/parca/*.mp4
+          if-no-files-found: error
+          retention-days: 1
+  birlestir:
+    name: "3 Birleştir"
+    needs: cizim
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: ara-plan
+          path: public/episodes/${{ inputs.episode }}/
+      - uses: actions/download-artifact@v4
+        with:
+          name: ara-ses
+          path: out/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ara-parca-*
+          path: out/parca/
+          merge-multiple: true
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: python3 scripts/join.py "$EPISODE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.episode }}
+          path: out/${{ inputs.episode }}/
+          if-no-files-found: error
