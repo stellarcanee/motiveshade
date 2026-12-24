@@ -1,0 +1,22 @@
+name: "Bekçi"
+# Yarıda kalan işleri kendiliğinden sürdürür, sıradaki bölümü başlatır.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: bekci
+permissions:
+  contents: read
+  issues: write
+  actions: write
+jobs:
+  bak:
+    name: "Bak ve sürdür"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/bekci.py
+        env:
+          GH_TOKEN: ${{ github.token }}

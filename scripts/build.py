@@ -26,6 +26,7 @@ def talk(lid, line):
     est = lambda t, cps: len(t) / cps + .25
     return max(est(line["en"], 14), est(line.get("de", ""), 14.5) / 1.2)
 
+MIN_LONG, PAD = 486, 0.0   # a long video never ends below 8 minutes: small extra breaths close a gap
 def scene_plan(s):
     """Lines never overlap. A drawn scene (with `seconds`/`at`) waits for a long sentence; a library scene follows the voice."""
     ids = [f"{s['id']}-{i + 1}" for i in range(len(s["lines"]))]
@@ -38,13 +39,17 @@ def scene_plan(s):
         length = r[-1]
     else:
         r = [s.get("lead", LEAD)]
-        for d in dur: r.append(r[-1] + d + GAP)
+        for d in dur: r.append(r[-1] + d + GAP + PAD)
         length, warp = r[-1] - GAP + s.get("tail", TAIL), None
     frames = math.ceil(length * FPS)
     return {"id": s["id"], "frames": frames, "warp": warp, "lines": [{"id": i, "start": round(t, 3), "dur": round(d, 3)} for i, t, d in zip(ids, r, dur)]}
 
 def make_plan():
+    global PAD
     sc = {s["id"]: scene_plan(s) for s in C["scenes"]}
+    if C.get("long", True) and C.get("episode", 0) > 1:
+        short = MIN_LONG - sum(x["frames"] for x in sc.values()) / FPS; n = sum(len(s["lines"]) for s in C["scenes"] if "seconds" not in s)
+        if short > 0 and n: PAD = min(.45, short / n); sc = {s["id"]: scene_plan(s) for s in C["scenes"]}
     outs = []
     if C.get("long", True): outs.append({"id": "long", "w": 1920, "h": 1080, "scenes": [s["id"] for s in C["scenes"]]})
     for sh in C.get("shorts", []): outs.append({"id": f"short-{sh['id']}", "w": 1080, "h": 1920, "scenes": sh["scenes"]})

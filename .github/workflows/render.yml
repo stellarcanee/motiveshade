@@ -48,15 +48,14 @@ jobs:
           python-version: "3.13"
       - name: Bölüm kontrolü
         run: node scripts/check.mjs "$EPISODE" ${{ inputs.force && '--force' || '' }} ${{ inputs.preview_only && '--before-voice' || '' }}
-      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy scipy
+      - run: bash scripts/dene.sh "sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy scipy"
       - id: plan
         name: Zamanlama
         run: echo "isler=$(python scripts/build.py plan "$EPISODE" ${{ inputs.german_video && '--langs=both' || '' }})" >> "$GITHUB_OUTPUT"
       - name: Ses, müzik, efekt ve alt yazı
         if: ${{ !inputs.preview_only }}
         run: python scripts/build.py audio "$EPISODE"
-      - run: npm ci
-      - run: npx remotion browser ensure
+      - run: bash scripts/dene.sh "npm ci" && bash scripts/dene.sh "npx remotion browser ensure"
       - name: Kapak resimleri
         run: |
           mkdir -p out
@@ -105,12 +104,11 @@ jobs:
         with:
           name: ara-plan
           path: public/episodes/${{ inputs.episode }}/
-      - run: npm ci
-      - run: npx remotion browser ensure
+      - run: bash scripts/dene.sh "npm ci" && bash scripts/dene.sh "npx remotion browser ensure"
       - name: Çizim
         run: |
           N=$(printf '%06d' ${{ matrix.is.a }})
-          npx remotion render Video "out/parca/${{ matrix.is.out }}_${{ matrix.is.lang }}_$N.mp4" --frames=${{ matrix.is.a }}-${{ matrix.is.b }} --muted --log=error --props="{\"episode\":\"$EPISODE\",\"out\":\"${{ matrix.is.out }}\",\"lang\":\"${{ matrix.is.lang }}\"}"
+          for i in 1 2 3; do npx remotion render Video "out/parca/${{ matrix.is.out }}_${{ matrix.is.lang }}_$N.mp4" --frames=${{ matrix.is.a }}-${{ matrix.is.b }} --muted --log=error --props="{\"episode\":\"$EPISODE\",\"out\":\"${{ matrix.is.out }}\",\"lang\":\"${{ matrix.is.lang }}\"}" && exit 0; sleep 10; done; exit 1
       - uses: actions/upload-artifact@v4
         with:
           name: ara-parca-${{ matrix.is.out }}-${{ matrix.is.lang }}-${{ matrix.is.a }}
@@ -139,7 +137,7 @@ jobs:
           pattern: ara-parca-*
           path: out/parca/
           merge-multiple: true
-      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: bash scripts/dene.sh "sudo apt-get update -q && sudo apt-get install -y -q ffmpeg"
       - run: python3 scripts/join.py "$EPISODE"
       - uses: actions/upload-artifact@v4
         with:

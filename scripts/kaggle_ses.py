@@ -6,7 +6,8 @@ WAIT = int(os.environ.get("BEKLE", 60)); KERNEL = f"{USER}/motiveshade-ses"
 def dur(msg, log=""):
     """Stops and leaves the reason for the owner's comment."""
     os.makedirs("out", exist_ok=True); open("out/ses-hata.md", "w", encoding="utf-8").write(msg); sys.exit(f"✗ {msg}\n{log}")
-def kg(*a, tries=1):
+class Again(Exception): pass
+def kg(*a, tries=3):
     for i in range(tries):
         r = subprocess.run(["kaggle", *a], capture_output=True, text=True); t = r.stdout + r.stderr
         if r.returncode == 0: return t
@@ -58,19 +59,25 @@ def produce():
     out = kg("kernels", "push", "-p", W, "--accelerator", "NvidiaTeslaT4", "-t", "18000"); print(out.strip())
     if "not valid dataset" in out: dur("Kaggle ses örneği veri setini deftere bağlayamadı.", out[-400:])
     m = re.search(r"version (\d+) successfully", out)
-    if not m: dur("Kaggle defteri başlatmadı.", out[-400:])
+    if not m: raise Again("Kaggle defteri başlatmadı (haftalık GPU süresi dolmuş olabilir).")
     run = f"{KERNEL}/{m[1]}"; t0 = time.time(); last = ""
     while True:
         time.sleep(WAIT); st = kg("kernels", "status", run, tries=5); s = (re.search(r'status "(?:\w+\.)?(\w+)"', st) or [0, "?"])[1].upper()
         if s != last: print(f"{int(time.time() - t0) // 60} dk: {s}", flush=True); last = s
         if s == "COMPLETE": break
-        if s in ("ERROR", "CANCEL_ACKNOWLEDGED", "CANCEL_REQUESTED"): dur(f"Kaggle defteri hata verdi. Kaydı: https://www.kaggle.com/code/{KERNEL}", st.strip()[-600:])
+        if s in ("ERROR", "CANCEL_ACKNOWLEDGED", "CANCEL_REQUESTED"): raise Again(f"Kaggle defteri hata verdi. Kaydı: https://www.kaggle.com/code/{KERNEL}")
         if time.time() - t0 > 5 * 3600: dur("Kaggle 5 saatte bitmedi.")
-    if not fetch(run): dur(f"Ses üretildi ama indirilen dosya bu metne uymuyor ya da eksik. Defter: https://www.kaggle.com/code/{KERNEL}")
+    if not fetch(run): raise Again(f"Ses üretildi ama indirilen dosya bu metne uymuyor ya da eksik. Defter: https://www.kaggle.com/code/{KERNEL}")
 
 # a sound that was made but never arrived is used again instead of spending GPU time twice
 if not os.path.exists(f"{D}/timing.json") and fetch(KERNEL, quiet=True): print("Son çalıştırmada üretilen hazır ses kullanıldı.")
-else: produce()
+else:
+    for i in range(3):
+        try: produce(); break
+        except Again as e:
+            print(f"! {i + 1}. deneme: {e}", flush=True)
+            if i == 2: dur(str(e))
+            time.sleep(WAIT * 5)
 low = [r for r in json.load(open(f"{D}/heard.json", encoding="utf-8")) if r["score"] < .95]
 with open("out/ses-notu.md", "w", encoding="utf-8") as f:
     if low: f.write(f"⚠️ {len(low)} cümlede telaffuz şüpheli, videoda dikkatle dinle:\n" + "\n".join(f"- {r['lang']} {r['scene']}: “{r['script']}” → duyulan: “{r['heard']}”" for r in low[:15]))

@@ -11,9 +11,15 @@ Konuyu yaz, onay ver, videoyu indir. Uzun video ve Short, İngilizce ve Almanca.
 |---|---|
 | `onay` | Kaggle sesi, GitHub videoları üretir |
 | `düzelt: …` | İsteğine göre taslak yenilenir |
-| `devam` | Yarıda kalan yazma işi sürer |
+| `devam` | Yarıda kalan yazma işi hemen sürer (yazmasan da saatte bir kendisi dener) |
 | `ses` | Ses ve videolar yeniden üretilir |
 | `video` | Yalnızca videolar yeniden çizilir |
+
+Hataları sen takip etmezsin:
+- Metin kısaysa ya da denetimden geçmezse Claude kendisi düzeltir; sana yalnızca geçen taslak onaya gelir.
+- Kullanım sınırı dolarsa ya da Kaggle, GitHub takılırsa `Bekçi` yaklaşık saatte bir bakar ve işi sürdürür.
+- Birden çok konu açabilirsin. Sıraya girer, tek tek yazılır.
+- Yalnızca 🆘 yorumu görürsen sayfanın bağlantısını Claude'a gönder.
 
 4. "Hazır" yorumundaki bağlantıdan `video-<bölüm>` dosyasını indir, izle, YouTube'a yükle.
 

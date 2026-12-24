@@ -49,7 +49,7 @@ Poses: src/poses.ts. Icons: src/icons.tsx (add new ones there, 120×120 box, pal
 - No known characters, logos or real people.
 
 ## Pipeline
-The owner opens an issue titled `Bölüm: <topic>`. `.github/workflows/bolum.yml` runs Claude Code with `scripts/gorev.md`, sends him the Turkish text and pictures, and waits. His comments steer it: `onay` (merge, Kaggle voice, videos), `düzelt: …`, `devam`, `ses`, `video`. Nothing is published to YouTube automatically.
+The owner opens an issue titled `Bölüm: <topic>`. `.github/workflows/bolum.yml` runs Claude Code with `scripts/gorev.md`, sends him the Turkish text and pictures, and waits. `scripts/yaz.py` sends every checker problem back to Claude until none is left, and `bekci.yml` resumes hourly after limits or outages, so the owner never handles technical errors. One episode is written at a time, others queue. His comments steer it: `onay` (merge, Kaggle voice, videos), `düzelt: …`, `devam`, `ses`, `video`. Nothing is published to YouTube automatically.
 
 ## Check before delivering
 `node scripts/check.mjs <id> --before-voice`, then `python scripts/build.py plan <id>` and `node scripts/preview.mjs <id>`; look at every picture in both languages and formats. The checker refuses missing translations, unknown names, two neighbouring scenes of one type, more than 25 % of one type and text shared with earlier episodes.
