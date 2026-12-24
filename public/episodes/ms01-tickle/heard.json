@@ -1,0 +1,408 @@
+[
+ {
+  "scene": "s1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Try to tickle yourself. Go on.",
+  "heard": "try to tickle yourself. Go on."
+ },
+ {
+  "scene": "s1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Nothing.",
+  "heard": "Nothing"
+ },
+ {
+  "scene": "s1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now let someone else do it.",
+  "heard": "Now, let someone else do it."
+ },
+ {
+  "scene": "s1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Same feather, same spot. Nothing.",
+  "heard": "Same feather, same spot, nothing."
+ },
+ {
+  "scene": "s1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So why can't you tickle yourself?",
+  "heard": "So why can't you tickle yourself?"
+ },
+ {
+  "scene": "s2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Every time you move, your brain also makes a prediction.",
+  "heard": "Every time you move, your brain also makes a prediction."
+ },
+ {
+  "scene": "s2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your cerebellum works out what you're about to feel,",
+  "heard": "Your cerebellum works out what you're about to feel."
+ },
+ {
+  "scene": "s2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "and helps turn that feeling down.",
+  "heard": "and helps turn that feeling down."
+ },
+ {
+  "scene": "s3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In one experiment, people tickled themselves through a robot.",
+  "heard": "In one experiment, people tickled themselves through a robot."
+ },
+ {
+  "scene": "s3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With no delay? Barely a tickle.",
+  "heard": "with no delay, barely a tickle."
+ },
+ {
+  "scene": "s3-3",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Delay it by a fifth of a second, and it felt more ticklish.",
+  "heard": "delayed by a fifth of a second and it felt more ticklish."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Why would a brain do that?",
+  "heard": "Why would a brain do that?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One likely reason: your skin never stops reporting. Clothes, chairs, your own hands.",
+  "heard": "One likely reason, your skin never stops reporting. Clothes, chairs, your own hands."
+ },
+ {
+  "scene": "q1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Turn down what you expect, and the surprise stands out. Like a spider.",
+  "heard": "turn down what you expect and the surprise stands out like a spider."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "There is a twist. Scientists know two kinds of tickle.",
+  "heard": "There is a twist. Scientists know two kinds of tickle."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The light kind, like an insect walking on your arm. That one you can do yourself.",
+  "heard": "the light kind like an insect walking on your arm, that one you can do yourself."
+ },
+ {
+  "scene": "c1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The heavy kind makes you laugh. For that, you almost always need someone else.",
+  "heard": "The heavy kind makes you laugh, for that you almost always need someone else."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "en",
+  "score": 0.8,
+  "script": "They got their names back in eighteen ninety-seven.",
+  "heard": "They got their names back in 1897."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And we are not the only ones. Tickled rats chirp.",
+  "heard": "and we are not the only ones, tickled rats, chirp."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "You just can't hear it. The calls are at about fifty kilohertz, and our ears stop near twenty.",
+  "heard": "You just can't hear it. The calls are at about 50 kHz and our ears stop near 20."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But the mood has to be right.",
+  "heard": "but the mood has to be right."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When the rats were anxious, they chirped less.",
+  "heard": "When the rats were anxious, they chirped less."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In people, the brain's touch area reacts more strongly to someone else than to your own hand.",
+  "heard": "In people, the brain's touch area reacts more strongly to someone else than to your own hand."
+ },
+ {
+  "scene": "t1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Want to test it?",
+  "heard": "Want to test it?"
+ },
+ {
+  "scene": "t1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Have a friend brush your palm.",
+  "heard": "Have a friend brush your palm."
+ },
+ {
+  "scene": "t1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then copy the same move yourself.",
+  "heard": "then copy the same move yourself."
+ },
+ {
+  "scene": "s4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your brain sees you coming.",
+  "heard": "your brain sees you coming."
+ },
+ {
+  "scene": "s4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But not everyone else.",
+  "heard": "but not everyone else."
+ },
+ {
+  "scene": "o1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Next question: why do you yawn when someone else yawns?",
+  "heard": "Next question, why do you yawn when someone else yawns?"
+ },
+ {
+  "scene": "s1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Kitzel dich mal selbst.",
+  "heard": "Kitzel dich mal selbst."
+ },
+ {
+  "scene": "s1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nichts.",
+  "heard": "Nichts."
+ },
+ {
+  "scene": "s1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und jetzt jemand anders.",
+  "heard": "und jetzt jemand anders."
+ },
+ {
+  "scene": "s1-4",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Gleiche Feder, gleiche Stelle. Nichts.",
+  "heard": "Gleiche Feder, gleiche Stille. Nichts."
+ },
+ {
+  "scene": "s1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum kannst du dich nicht selbst kitzeln?",
+  "heard": "Warum kannst du dich nicht selbst kitzeln?"
+ },
+ {
+  "scene": "s2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Bei jeder Bewegung macht dein Gehirn auch eine Vorhersage.",
+  "heard": "Bei jeder Bewegung macht dein Gehirn auch eine Vorhersage."
+ },
+ {
+  "scene": "s2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dein Kleinhirn berechnet, was du gleich spüren wirst,",
+  "heard": "Dein Kleinhirn berechnet, was du gleich spüren wirst."
+ },
+ {
+  "scene": "s2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "und hilft, dieses Gefühl zu dämpfen.",
+  "heard": "und hilft, dieses Gefühl zu dämpfen."
+ },
+ {
+  "scene": "s3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In einem Experiment kitzelten sich Menschen selbst, über einen Roboter.",
+  "heard": "In einem Experiment kitzelten sich Menschen selbst über einen Roboter."
+ },
+ {
+  "scene": "s3-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Ohne Verzögerung? Kaum ein Kitzeln.",
+  "heard": "Ohne Verzögerung. Kaum in Kitzeln."
+ },
+ {
+  "scene": "s3-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Mit einer Fünftelsekunde Verzögerung kitzelte es stärker.",
+  "heard": "Mit einer 5. Sekunde Verzögerung kitzelt es stärker."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum macht ein Gehirn so etwas?",
+  "heard": "Warum macht ein Gehirn so etwas?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Ein wahrscheinlicher Grund: Deine Haut meldet ständig etwas. Kleidung, Stühle, deine eigenen Hände.",
+  "heard": "Ein wahrscheinlicher Grund. Deine Haut meldet ständig etwas. Pleidung, spüle deine eigenen Hände."
+ },
+ {
+  "scene": "q1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wird das Erwartete leiser, fällt die Überraschung auf. Zum Beispiel eine Spinne.",
+  "heard": "Wird das erwartete leiser, fällt die Überraschung auf, zum Beispiel eine Spinne."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es gibt einen Haken. Die Forschung kennt zwei Arten von Kitzeln.",
+  "heard": "Es gibt einen Haken. Die Forschung kennt zwei Arten von Kitzeln."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das leichte, wie ein Insekt auf deinem Arm. Das schaffst du auch selbst.",
+  "heard": "Das leichte wie ein Insekt auf deinem Arm. Das schaffst du auch selbst."
+ },
+ {
+  "scene": "c1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das kräftige bringt dich zum Lachen. Dafür brauchst du fast immer jemand anderen.",
+  "heard": "Das Kräftige bringt dich zum Lachen. Dafür brauchst du fast immer jemand anderen."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "de",
+  "score": 0.88,
+  "script": "Ihre Namen bekamen sie schon achtzehnhundertsiebenundneunzig.",
+  "heard": "Ihre Namen bekamen Sie schon 1897."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Und wir sind nicht die Einzigen. Gekitzelte Ratten zwitschern.",
+  "heard": "Und wir sind nicht die einzigen gekitzelten Rattenzwitschern."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Du hörst es nur nicht. Die Rufe liegen bei etwa fünfzig Kilohertz, unsere Ohren enden bei rund zwanzig.",
+  "heard": "Du hörst es nur nicht. Die Hofe liegen bei etwa 50 Kilohertz. Unsere Ohren enden bei rund 20."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Aber die Stimmung muss passen.",
+  "heard": "aber die Stimmung muss passen."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Waren die Ratten ängstlich, zwitscherten sie weniger.",
+  "heard": "Waren die harten ängstlich, Zwitscherten sie weniger."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beim Menschen reagiert das Tastzentrum auf andere stärker als auf die eigene Hand.",
+  "heard": "Beim Menschen reagiert das Tastzentrum auf andere stärker als auf die eigene Hand."
+ },
+ {
+  "scene": "t1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Willst du es testen?",
+  "heard": "Willst du es testen?"
+ },
+ {
+  "scene": "t1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Lass jemanden über deine Handfläche streichen.",
+  "heard": "Lass jemanden über deine Handfläche streichen."
+ },
+ {
+  "scene": "t1-3",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Dann mach dieselbe Bewegung selbst.",
+  "heard": "dann macht dieselbe Bewegung selbst."
+ },
+ {
+  "scene": "s4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dein Gehirn sieht dich kommen.",
+  "heard": "Dein Gehirn sieht Dich kommen."
+ },
+ {
+  "scene": "s4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Aber nicht die anderen.",
+  "heard": "Aber nicht die anderen."
+ },
+ {
+  "scene": "o1-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Nächste Frage: Warum gähnst du, wenn jemand anders gähnt?",
+  "heard": "Nächste Frage, warum gehst du, wenn jemand anders gähnt?"
+ }
+]

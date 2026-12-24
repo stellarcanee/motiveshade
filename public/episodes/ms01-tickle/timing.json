@@ -1,0 +1,121 @@
+{
+  "total": 118.709,
+  "scenes": {
+    "s1-1": {
+      "start": 0.0,
+      "duration": 2.848
+    },
+    "s1-2": {
+      "start": 2.848,
+      "duration": 1.099
+    },
+    "s1-3": {
+      "start": 3.947,
+      "duration": 2.955
+    },
+    "s1-4": {
+      "start": 6.901,
+      "duration": 4.383
+    },
+    "s1-5": {
+      "start": 11.285,
+      "duration": 2.781
+    },
+    "s2-1": {
+      "start": 14.066,
+      "duration": 4.383
+    },
+    "s2-2": {
+      "start": 18.449,
+      "duration": 4.683
+    },
+    "s2-3": {
+      "start": 23.132,
+      "duration": 3.617
+    },
+    "s3-1": {
+      "start": 26.748,
+      "duration": 5.117
+    },
+    "s3-2": {
+      "start": 31.865,
+      "duration": 3.864
+    },
+    "s3-3": {
+      "start": 35.729,
+      "duration": 4.939
+    },
+    "q1-1": {
+      "start": 40.668,
+      "duration": 2.283
+    },
+    "q1-2": {
+      "start": 42.951,
+      "duration": 7.641
+    },
+    "q1-3": {
+      "start": 50.592,
+      "duration": 6.069
+    },
+    "c1-1": {
+      "start": 56.661,
+      "duration": 5.131
+    },
+    "c1-2": {
+      "start": 61.792,
+      "duration": 5.408
+    },
+    "c1-3": {
+      "start": 67.2,
+      "duration": 4.95
+    },
+    "f1-1": {
+      "start": 72.15,
+      "duration": 3.67
+    },
+    "b1-1": {
+      "start": 75.82,
+      "duration": 4.346
+    },
+    "b1-2": {
+      "start": 80.165,
+      "duration": 6.301
+    },
+    "m1-1": {
+      "start": 86.466,
+      "duration": 2.827
+    },
+    "m1-2": {
+      "start": 89.293,
+      "duration": 3.812
+    },
+    "n1-1": {
+      "start": 93.105,
+      "duration": 6.56
+    },
+    "t1-1": {
+      "start": 99.665,
+      "duration": 3.55
+    },
+    "t1-2": {
+      "start": 103.215,
+      "duration": 3.463
+    },
+    "t1-3": {
+      "start": 106.678,
+      "duration": 2.457
+    },
+    "s4-1": {
+      "start": 109.135,
+      "duration": 2.928
+    },
+    "s4-2": {
+      "start": 112.063,
+      "duration": 2.177
+    },
+    "o1-1": {
+      "start": 114.239,
+      "duration": 4.469
+    }
+  }
+}
