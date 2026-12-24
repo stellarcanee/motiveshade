@@ -7,15 +7,15 @@ on:
     types: [created]
   workflow_dispatch:   # bekçi buradan sürdürür
     inputs:
-      no: {description: "Issue numarası", required: true}
+      sayfa: {description: "Issue numarası", required: true}
       komut: {description: "yaz, devam, ses ya da video", required: true}
 concurrency:
-  group: bolum-${{ github.event.issue.number || inputs.no }}
+  group: bolum-${{ github.event.issue.number || inputs.sayfa }}
 permissions:
   contents: read
 env:
   ANA: ${{ github.event.repository.default_branch }}
-  NO: ${{ github.event.issue.number || inputs.no }}
+  NO: ${{ github.event.issue.number || inputs.sayfa }}
   GH_TOKEN: ${{ github.token }}
 jobs:
   karar:

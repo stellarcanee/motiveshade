@@ -12,7 +12,7 @@ for i in issues:   # a writing run that vanished without a trace
     if "yaziliyor" in label(i) and hours(i["updated_at"]) > 7:
         gh("issue", "edit", str(i["number"]), "-R", REPO, "--remove-label", "yaziliyor", "--add-label", "bekliyor-devam"); i["labels"] = [{"name": "bekliyor-devam"}]
 def start(no, cmd, text):
-    gh("issue", "comment", str(no), "-R", REPO, "-b", text); gh("workflow", "run", "bolum.yml", "-R", REPO, "-f", f"no={no}", "-f", f"komut={cmd}"); print(no, cmd)
+    gh("issue", "comment", str(no), "-R", REPO, "-b", text); gh("workflow", "run", "bolum.yml", "-R", REPO, "-f", f"sayfa={no}", "-f", f"komut={cmd}"); print(no, cmd)
 for i in issues:
     for cmd in ("devam", "ses", "video"):
         if f"bekliyor-{cmd}" not in label(i): continue
