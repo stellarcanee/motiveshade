@@ -484,13 +484,13 @@
 "shorts": [
 {"id":"a","title":{"en":"The doorway trick your memory plays","de":"Der Türen-Trick deines Gedächtnisses"},"scenes":["a1","a3","b2","b3"],
 "description":{"en":"Moti only needs a bucket, then walks through one door. Here is one likely reason it vanished.","de":"Moti braucht nur einen Eimer und geht durch eine Tür. Das ist ein möglicher Grund, warum er ihn vergisst."},
-"thumb":{"scene":"a3","at":0.55,"text":{"en":"WHAT WAS IT?","de":"WAS WAR ES?"}}},
+"thumb":{"y": 0.115, "down": 150, "scene":"a3","at":0.55,"text":{"en":"WHAT WAS IT?","de":"WAS WAR ES?"}}},
 {"id":"b","title":{"en":"Do doorways really erase memory?","de":"Löschen Türen wirklich Erinnerungen?"},"scenes":["d2","d3","d4"],
 "description":{"en":"A later study mostly found no doorway effect at all, with one telling exception. Try it yourself.","de":"Eine spätere Studie fand meist gar keinen Türeffekt, mit einer verräterischen Ausnahme. Probier es aus."},
 "thumb":{"scene":"d2","at":0.2,"text":{"en":"TRY THIS","de":"TEST DICH"}}},
 {"id":"c","title":{"en":"Why am I holding a bucket?","de":"Warum habe ich einen Eimer in der Hand?"},"scenes":["e1","e3","e4","e6"],
 "description":{"en":"One thought, one door, one victory. Almost. Until a drop on the nose explains everything.","de":"Ein Gedanke, eine Tür, ein Sieg. Fast. Bis ein Tropfen auf der Nase alles erklärt."},
-"thumb":{"scene":"e4","at":0.55,"text":{"en":"WHY THIS?","de":"WOZU DAS?"}}}
+"thumb":{"y": 0.115, "down": 150, "scene":"e4","at":0.55,"text":{"en":"WHY THIS?","de":"WOZU DAS?"}}}
 ],
 "thumb": {"text":{"en":"WHAT WAS IT?","de":"WAS WAR ES?"},"side":"left","y":0.24,"time":1.2,"scene":{"set":"livingroom","cast":[{"who":"moti","x":1130,"acts":[{"pose":"shrug","hold":"banana","look":0.7}]}],"shadow":{"x":1340,"acts":[{"pose":"plug"}]},"things":[{"n":"castle","x":1520,"size":300},{"n":"droplet","x":1520,"y":450,"size":200,"mid":true}],"camera":[{"at":[1050,640],"zoom":1.3}]}},
 "youtube": {
