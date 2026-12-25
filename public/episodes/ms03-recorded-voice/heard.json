@@ -1,0 +1,1640 @@
+[
+ {
+  "scene": "o1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Say your name into your phone. Now play it back.",
+  "heard": "Say your name into your phone. Now play it back."
+ },
+ {
+  "scene": "o1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti just did.",
+  "heard": "Moti just did."
+ },
+ {
+  "scene": "o1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Who on earth is that thin little stranger?",
+  "heard": "Who on earth is that thin little stranger?"
+ },
+ {
+  "scene": "o1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow waves at the phone.",
+  "heard": "His shadow waves at the phone."
+ },
+ {
+  "scene": "o1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It knows that voice very well.",
+  "heard": "It knows that voice very well."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Is that really how you sound to everyone else?",
+  "heard": "Is that really how you sound to everyone else?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Much closer to it than the voice in your head.",
+  "heard": "much closer to it than the voice in your head."
+ },
+ {
+  "scene": "rd-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When you talk, sound leaves your mouth and travels through the air.",
+  "heard": "When you talk, sound leaves your mouth and travels through the air."
+ },
+ {
+  "scene": "rd-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Some of it curls around to your own ears. That is road one.",
+  "heard": "some of it curls around to your own ears. That is Zord 1."
+ },
+ {
+  "scene": "rd-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But your voice also shakes you, from the inside.",
+  "heard": "but your voice also shakes you from the inside."
+ },
+ {
+  "scene": "rd-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The shaking runs through your skull to your inner ear. Road two.",
+  "heard": "The shaking runs through your skull to your inner ear. Road 2"
+ },
+ {
+  "scene": "rd-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A recording only catches the air. One whole road is missing.",
+  "heard": "A recording only catches the air. One whole road is missing."
+ },
+ {
+  "scene": "a0-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So, in a way, you own two voices.",
+  "heard": "So, in a way, you own two voices."
+ },
+ {
+  "scene": "a1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One is private. Only you have ever heard it, live, from inside.",
+  "heard": "One is private, only you have ever heard it live from inside."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The other is public. Your friends have known it for years.",
+  "heard": "The other is public. Your friends have known it for years."
+ },
+ {
+  "scene": "k0-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Think of everyone who knows you. Family, friends, maybe a dog.",
+  "heard": "Think of everyone who knows you, family, friends, maybe a dog."
+ },
+ {
+  "scene": "k0-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Not one of them has ever heard the voice inside your head.",
+  "heard": "Not one of them has ever heard the voice inside your head."
+ },
+ {
+  "scene": "a2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The usual explanation: bone adds lower, deeper tones.",
+  "heard": "The usual explanation, bone adds lower deeper tones."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Take them away, and you sound thinner than you expect.",
+  "heard": "Take them away and you sound thinner than you expect."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Swedish engineers measured both roads with ten different speech sounds.",
+  "heard": "Swedish engineers measured both roads with 10 different speech sounds."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "A big ear muff helped them keep the air sound out.",
+  "heard": "A big ear muff help them keep the air sound out."
+ },
+ {
+  "scene": "a5-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "The balance shifted a little from one speech sound to the next.",
+  "heard": "The balance shifted a little from one speed sound to the next."
+ },
+ {
+  "scene": "a5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Sounds made in a similar way gave similar results.",
+  "heard": "Sounds made in a similar way gave similar results"
+ },
+ {
+  "scene": "a4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Between one and two thousand vibrations a second, bone often won.",
+  "heard": "Between one and two thousand vibrations a second, bone often won."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "That is not a low rumble. It is right in the middle of the range.",
+  "heard": "That is not a low rumble, it is right in the middle of the range."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So the hidden road carries more than just bass.",
+  "heard": "so the hidden road carries more than just bass."
+ },
+ {
+  "scene": "q2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Can you catch the hidden road on its own?",
+  "heard": "Can you catch the hidden road on its own?"
+ },
+ {
+  "scene": "q2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your body gives you a simple way to try.",
+  "heard": "Your body gives you a simple way to try."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Try it now. Hum a note, and keep humming.",
+  "heard": "Try it now, hmm, a note and keep humming."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now press both ears closed with your hands.",
+  "heard": "Now, press both ears closed with your hands."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The hum jumps up, big and boomy, right inside your head.",
+  "heard": "The hum jumps up big and boomy right inside your head"
+ },
+ {
+  "scene": "e1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Let go, and it shrinks again.",
+  "heard": "Let go, and it shrinks again."
+ },
+ {
+  "scene": "e1-5",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Moti's shadow is doing it too. Of course.",
+  "heard": "MotiShadow is doing it too, of course."
+ },
+ {
+  "scene": "e2-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "It has a name: the occlusion effect. Your bones shake your ear canal.",
+  "heard": "It has a named occlusion effect. Your bones shake your ear canal."
+ },
+ {
+  "scene": "e2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now close that canal at the outer end.",
+  "heard": "Now, close that canal at the outer end."
+ },
+ {
+  "scene": "e2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The same shaking builds up more pressure, mostly in low sounds.",
+  "heard": "The same shaking builds up more pressure, mostly in low sounds."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Researchers tried shallow earplugs, deep earplugs and an ear muff.",
+  "heard": "researchers tried shallow earplugs, deep earplugs and an ear muff."
+ },
+ {
+  "scene": "e3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Every single one still gave that boost to bone sound.",
+  "heard": "Every single one still gave that boost to bone sound."
+ },
+ {
+  "scene": "e3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So the bone road was there all along. The air was covering it.",
+  "heard": "So, the bone road was there all along, the air was covering it."
+ },
+ {
+  "scene": "g1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "For people who wear hearing aids, this is a real nuisance.",
+  "heard": "for people who wear hearing aids, this is a real nuisance."
+ },
+ {
+  "scene": "g1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A device that seals the ear can make their own voice boom.",
+  "heard": "A device that seals the ear can make their own voice boom."
+ },
+ {
+  "scene": "g1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So many designs leave a small opening that eases the pressure.",
+  "heard": "So many designs leave a small opening that eases the pressure."
+ },
+ {
+  "scene": "q3-1",
+  "lang": "en",
+  "score": 0.95,
+  "script": "It gets stranger. Your ear may change while you talk.",
+  "heard": "He gets stranger. Your ear may change while you talk."
+ },
+ {
+  "scene": "q3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And your brain seems to join in.",
+  "heard": "and your brain seems to join in."
+ },
+ {
+  "scene": "k1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Deep inside your ear sits a tiny muscle.",
+  "heard": "Deep inside your ears, it's a tiny muscle."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When it pulls, less of the sound gets through.",
+  "heard": "When it pulls, less of the sound gets through."
+ },
+ {
+  "scene": "k1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In one study, it switched on when people used their own voice.",
+  "heard": "In one study, it switched on when people used their own voice."
+ },
+ {
+  "scene": "k1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It often started before any sound had come out.",
+  "heard": "It often started before any sound had come out."
+ },
+ {
+  "scene": "k1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The idea: your own voice should not drown out the world.",
+  "heard": "The idea, your own voice should not drown out the world."
+ },
+ {
+  "scene": "k1-6",
+  "lang": "en",
+  "score": 0.95,
+  "script": "The people tested had a hole in one eardrum, which made it visible.",
+  "heard": "The people tested had a hole in Moneodrum, which made it visible."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And your brain turns itself down too.",
+  "heard": "and your brain turns itself down too."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Sensors around the head tracked the hearing areas while people spoke.",
+  "heard": "Sensors around the head tracked the hearing areas while people spoke."
+ },
+ {
+  "scene": "b1-3",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Then the same people listened to a playback of themselves.",
+  "heard": "then the same people listen to a playback of themselves."
+ },
+ {
+  "scene": "b2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "While speaking, the brain reacted less. It saw its own words coming.",
+  "heard": "While speaking, the brain reacted less, it saw its own words coming."
+ },
+ {
+  "scene": "b2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "To the playback, the very same speech, it reacted more.",
+  "heard": "to the playback, the very same speech, it reacted more."
+ },
+ {
+  "scene": "b2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "That may add to the strangeness, though nobody has proven that link.",
+  "heard": "That may add to the strangeness, though nobody has proven that link."
+ },
+ {
+  "scene": "b3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The quieting was strongest for simple, easy sounds.",
+  "heard": "The quieting was strongest for simple easy sounds."
+ },
+ {
+  "scene": "b3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With fast and tricky speech, it grew weaker.",
+  "heard": "with fast and tricky speech it grew weaker."
+ },
+ {
+  "scene": "q4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So why not fix the recording until it sounds like you?",
+  "heard": "So why not fix the recording until it sounds like you?"
+ },
+ {
+  "scene": "q4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Turn a few knobs, and done. Right?",
+  "heard": "turn a few knobs, and done, right?"
+ },
+ {
+  "scene": "f1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Researchers in Japan tried it. They reshaped the tones of recordings.",
+  "heard": "Researchers in Japan tried it. They reshaped the tones of recordings."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then students picked the version that sounded most like them.",
+  "heard": "then students picked the version that sounded most like them."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Of ten students, eight chose an edited voice.",
+  "heard": "of 10 students, 8 chosen edited voice."
+ },
+ {
+  "scene": "f2-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Only two picked the plain recording, untouched.",
+  "heard": "Only two. Pick the plain recording. Untouched."
+ },
+ {
+  "scene": "f7-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But they did not agree on the edit. No filter worked for everyone.",
+  "heard": "but they did not agree on the edit. No filter worked for everyone."
+ },
+ {
+  "scene": "f7-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Even tuning it by themselves won only twice.",
+  "heard": "Even tuning it by themselves one only twice"
+ },
+ {
+  "scene": "f5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Two days later, they rated the voices much the same way.",
+  "heard": "Two days later, they rated the voices much the same way."
+ },
+ {
+  "scene": "f5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So it was no lucky guess. Each person had their own match.",
+  "heard": "So it was no lucky guess, each person had their own match."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Another team left the sound alone and played voices to people.",
+  "heard": "Another team left the sound alone and played voices to people."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then they added the missing piece: vibration through the bone.",
+  "heard": "Then they added the missing piece, vibration through the bone."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Telling your own voice from a stranger's got easier.",
+  "heard": "Telling your own voice from a stranger's got easier."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "For telling other people apart, the buzz added nothing.",
+  "heard": "For telling other people apart, the buzz added nothing."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So to you, your voice is not only a sound. It comes with a feeling.",
+  "heard": "So to you, your voice is not only a sound, it comes with a feeling."
+ },
+ {
+  "scene": "q5-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Here is an awkward question. Would you even recognise yourself?",
+  "heard": "Here is an awkward question. Would you even recognize yourself?"
+ },
+ {
+  "scene": "q5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It sounds silly. The answer is not.",
+  "heard": "It sounds silly. The answer is not."
+ },
+ {
+  "scene": "l1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In one test, people heard words from themselves, friends and strangers.",
+  "heard": "In one test, people heard words from themselves, friends and strangers."
+ },
+ {
+  "scene": "l1-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Asked whether two clips had the same speaker, they did well.",
+  "heard": "Asked whether two clips at the same speaker, they did well."
+ },
+ {
+  "scene": "l1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Asked whether it was them, they were worse than at spotting others.",
+  "heard": "asked whether it was them. They were worse than at spotting others."
+ },
+ {
+  "scene": "l4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Another study found something odd about these mix-ups.",
+  "heard": "Another study found something odd about these mixups."
+ },
+ {
+  "scene": "l4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your own voice gets confused more with voices you know well.",
+  "heard": "Your own voice gets confused, more with voices you know well."
+ },
+ {
+  "scene": "l4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "More than with strangers, even when those sound just as close.",
+  "heard": "more than with strangers, even when those sound just as close."
+ },
+ {
+  "scene": "l2-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Yet another test stripped voices down to their highest parts.",
+  "heard": "yet another test strip voices down to their highest parts."
+ },
+ {
+  "scene": "l2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Listeners then spotted themselves better than a fellow student.",
+  "heard": "listeners then spotted themselves better than a fellow student."
+ },
+ {
+  "scene": "l3-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Old experiments also measured tiny changes in the skin.",
+  "heard": "Old experiments also measure tiny changes in the skin."
+ },
+ {
+  "scene": "l3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Sometimes the skin and the spoken answer told different stories.",
+  "heard": "Sometimes, the skin and the spoken answer told different stories."
+ },
+ {
+  "scene": "l3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But other researchers saw it with other voices too, so it is disputed.",
+  "heard": "but other researchers saw it with other voices too so it is disputed"
+ },
+ {
+  "scene": "q6-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One last question. Do you really dislike that voice?",
+  "heard": "One last question, do you really dislike that voice?"
+ },
+ {
+  "scene": "q6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One experiment found a sneaky way to ask.",
+  "heard": "One experiment found a sneaky way to ask."
+ },
+ {
+  "scene": "h1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Eighty people rated how attractive some recorded voices sounded.",
+  "heard": "80 people rated how attractive some recorded voices sounded."
+ },
+ {
+  "scene": "h1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Secretly, their own voices were mixed into the pile.",
+  "heard": "Secretly, their own voices were mixed into the pile."
+ },
+ {
+  "scene": "h1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Most of them apparently did not notice.",
+  "heard": "Most of them apparently did not notice."
+ },
+ {
+  "scene": "h1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And one kind of voice got surprisingly generous marks.",
+  "heard": "and one kind of voice got surprisingly generous marks."
+ },
+ {
+  "scene": "h1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It was their own.",
+  "heard": "It was their own."
+ },
+ {
+  "scene": "h2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "They scored their voice higher than other listeners scored it.",
+  "heard": "They scored their voice higher than other listeners scored it."
+ },
+ {
+  "scene": "h2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And higher than they scored other people's voices.",
+  "heard": "and higher than they scored other people's voices."
+ },
+ {
+  "scene": "h2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So you may well like your voice, until you learn it is yours.",
+  "heard": "So you may well like your voice, until you learn it is yours."
+ },
+ {
+  "scene": "h3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Why? One idea: we warm to things we know well.",
+  "heard": "Why? One idea, we warm to things we know well."
+ },
+ {
+  "scene": "h3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The authors add another: we tend to favour what is ours.",
+  "heard": "The authors add another, we tend to favour what is ours."
+ },
+ {
+  "scene": "m0-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Your face plays a similar trick.",
+  "heard": "Your face plays a similar trick."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "People preferred a mirrored photo of their own face.",
+  "heard": "People preferred a mirrored photo of their own face."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Their friends preferred the normal one. Each liked what they knew.",
+  "heard": "Their friends preferred the normal one, each liked what they knew."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Want to test yourself? Record one ordinary sentence.",
+  "heard": "Want to test yourself? Record one ordinary sentence."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Listen a few times today, and again tomorrow.",
+  "heard": "Listen a few times today and again tomorrow."
+ },
+ {
+  "scene": "p1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Each time, notice the rhythm, the words, the little laugh.",
+  "heard": "Each time, notice the rhythm, the words, the little laugh."
+ },
+ {
+  "scene": "p4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Nobody can promise that. It may just start to feel like you.",
+  "heard": "Nobody can promise that. It may just start to feel like you."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "You hear yourself through air and through bone.",
+  "heard": "You hear yourself through air and through bone."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The recording keeps only the air, so it surprises you.",
+  "heard": "The recording keeps only the air, so it surprises you."
+ },
+ {
+  "scene": "p2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Everyone else has been hearing that road the whole time.",
+  "heard": "Everyone else has been hearing that road the whole time."
+ },
+ {
+  "scene": "m3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now think about that shadow again.",
+  "heard": "Now think about that shadow again,"
+ },
+ {
+  "scene": "m2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It has always stood outside Moti. It never had his skull.",
+  "heard": "It has always stood outside Moti. It never had his skull."
+ },
+ {
+  "scene": "m2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "All it ever got was the air. So it knew that voice first.",
+  "heard": "All it ever got was the air, so it knew that voice first."
+ },
+ {
+  "scene": "z1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So Moti records one more message.",
+  "heard": "So, Moti records one more message."
+ },
+ {
+  "scene": "z1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He presses play, and this time he keeps listening.",
+  "heard": "He presses play and this time he keeps listening."
+ },
+ {
+  "scene": "z1-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "His shadow waves. That is the Moti it has always known.",
+  "heard": "is shadow waves. That is the MOTI it has always known."
+ },
+ {
+  "scene": "z1-4",
+  "lang": "en",
+  "score": 0.93,
+  "script": "This time, Moti waves back.",
+  "heard": "This time, Modi Wave is back."
+ },
+ {
+  "scene": "z1-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Hello, me.",
+  "heard": "Hello... me?"
+ },
+ {
+  "scene": "u1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Next question: why does one silly song get stuck in your head?",
+  "heard": "Next question, why does one silly song get stuck in your head?"
+ },
+ {
+  "scene": "o1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sag deinen Namen ins Handy. Jetzt spiel ihn ab.",
+  "heard": "Sag deinen Namen ins Handy. Jetzt spiel' ihn ab."
+ },
+ {
+  "scene": "o1-2",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Moti hat es gerade getan.",
+  "heard": "Moji hat es gerade getan."
+ },
+ {
+  "scene": "o1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wer um Himmels willen ist diese dünne fremde Stimme?",
+  "heard": "Wer um Himmels Willen ist diese dünne fremde Stimme."
+ },
+ {
+  "scene": "o1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten winkt dem Handy zu.",
+  "heard": "Sein Schatten winkt dem Handy zu."
+ },
+ {
+  "scene": "o1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er kennt diese Stimme sehr gut.",
+  "heard": "Er kennt diese Stimme sehr gut."
+ },
+ {
+  "scene": "q1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Klingst du für alle anderen wirklich so?",
+  "heard": "Klingst du für alle anderen wirklich so?"
+ },
+ {
+  "scene": "q1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Viel eher so als wie die Stimme in deinem Kopf.",
+  "heard": "Viel eher so, als wie die Stimme in deinem Kopf."
+ },
+ {
+  "scene": "rd-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beim Sprechen geht der Schall aus dem Mund durch die Luft.",
+  "heard": "Beim Sprechen geht der Schall aus dem Mund durch die Luft."
+ },
+ {
+  "scene": "rd-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Teil gelangt zu deinen Ohren. Das ist Weg eins.",
+  "heard": "Ein Teil gelangt zu deinen Ohren. Das ist weg eins."
+ },
+ {
+  "scene": "rd-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Aber deine Stimme bringt auch dich selbst zum Zittern.",
+  "heard": "Aber deine Stimme bringt auch dich selbst zum Zittern."
+ },
+ {
+  "scene": "rd-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Zittern läuft durch den Schädel ins Innenohr. Weg zwei.",
+  "heard": "Das Zittern läuft durch den Schädel ins Innenohr. Weg zwei."
+ },
+ {
+  "scene": "rd-5",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Eine Aufnahme fängt nur die Luft ein. Ein ganzer Weg fehlt.",
+  "heard": "Eine Aufnahme fängt nur die Luft ein. Ein ganzer wegfährt."
+ },
+ {
+  "scene": "a0-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Du hast also gewissermaßen zwei Stimmen.",
+  "heard": "Du hast also gewissermaßen zwei Stimmen."
+ },
+ {
+  "scene": "a1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine ist privat. Nur du hörst sie, live und von innen.",
+  "heard": "Eine ist privat, nur du hörst sie live und von innen."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die andere ist öffentlich. Deine Freunde kennen sie seit Jahren.",
+  "heard": "Die andere ist öffentlich. Deine Freunde kennen sie seit Jahren."
+ },
+ {
+  "scene": "k0-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Denk an alle, die dich kennen: Familie, Freunde, vielleicht ein Hund.",
+  "heard": "Denk an alle, die dich kennen, Familie, Freunde, vielleicht ein Hund."
+ },
+ {
+  "scene": "k0-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Niemand davon hat je die Stimme in deinem Kopf gehört.",
+  "heard": "Niemand davon hat je die Stimme in deinem Kopf gehört."
+ },
+ {
+  "scene": "a2-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Die übliche Erklärung: Der Knochen gibt tiefere Töne dazu.",
+  "heard": "Die übliche Erklärung der Knochen gibt tiefe Töne dazu."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Fallen sie weg, klingst du dünner als erwartet.",
+  "heard": "Fallen Sie weg, klingst du dünner als erwartet."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In Schweden wurden beide Wege mit zehn Sprachlauten gemessen.",
+  "heard": "In Schweden wurden beide Wege mit zehn Sprachlauten gemessen."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein großer Ohrschützer half, den Luftschall fernzuhalten.",
+  "heard": "ein großer Ohrschützer half, den Luftschall fernzuhalten."
+ },
+ {
+  "scene": "a5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Verhältnis änderte sich von Laut zu Laut ein wenig.",
+  "heard": "Das Verhältnis änderte sich von laut zu laut ein wenig."
+ },
+ {
+  "scene": "a5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ähnlich gebildete Laute lieferten ähnliche Ergebnisse.",
+  "heard": "Ähnlich gebildete Laute lieferten ähnliche Ergebnisse."
+ },
+ {
+  "scene": "a4-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Bei ein- bis zweitausend Schwingungen pro Sekunde lag oft der Knochen vorn.",
+  "heard": "Bei 1 bis 2000 Schwingungen pro Sekunde lag oft der Knochen vorn."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das ist kein tiefes Brummen, sondern mitten im Bereich.",
+  "heard": "Das ist kein tiefes Brummen, sondern mitten im Bereich."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der versteckte Weg liefert also mehr als nur Bass.",
+  "heard": "Der versteckte weg liefert also mehr als nur Bass."
+ },
+ {
+  "scene": "q2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Kann man den versteckten Weg allein erwischen?",
+  "heard": "Kann man den Versteckten weg allein erwischen?"
+ },
+ {
+  "scene": "q2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dein Körper gibt dir dafür einen einfachen Trick.",
+  "heard": "Dein Körper gibt dir dafür einen einfachen Trick."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Probier es. Summ einen Ton und hör nicht auf.",
+  "heard": "Probier es. Summe einen Ton und hör nicht auf."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Jetzt halt dir mit den Händen beide Ohren zu.",
+  "heard": "Jetzt halt dir mit den Händen beide Ohren zu."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Das Summen wird plötzlich groß und dröhnt im Kopf.",
+  "heard": "Das Summen wird plötzlich groß und dröhnend im Kopf."
+ },
+ {
+  "scene": "e1-4",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Lass los, und es wird wieder klein.",
+  "heard": "Lasst los! Und es wird wieder klein."
+ },
+ {
+  "scene": "e1-5",
+  "lang": "de",
+  "score": 0.94,
+  "script": "Motis Schatten macht natürlich auch mit.",
+  "heard": "Modisch Schatten macht natürlich auch mit."
+ },
+ {
+  "scene": "e2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das heißt Okklusionseffekt. Dein Knochen rüttelt am Gehörgang.",
+  "heard": "Das heißt Okklusionseffekt. Dein Knochen rüttelt am Gehörgang."
+ },
+ {
+  "scene": "e2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nun verschließ den Gang außen.",
+  "heard": "Nun verschließ den Gang außen."
+ },
+ {
+  "scene": "e2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dasselbe Rütteln erzeugt mehr Druck, vor allem bei tiefen Tönen.",
+  "heard": "Das selbe Rütteln erzeugt mehr Druck, vor allem bei tiefen Tönen."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Getestet wurden flache und tiefe Stöpsel und ein Ohrschützer.",
+  "heard": "Getestet wurden flache und tiefe Stöpsel und ein Ohrschützer."
+ },
+ {
+  "scene": "e3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Bei jedem wurde der Knochenschall trotzdem lauter.",
+  "heard": "Bei jedem wurde der Knochenschall trotzdem lauter."
+ },
+ {
+  "scene": "e3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Knochenweg war immer da. Die Luft hat ihn überdeckt.",
+  "heard": "Der Knochenweg war immer da. Die Luft hat ihn überdeckt."
+ },
+ {
+  "scene": "g1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Für Menschen mit Hörgerät ist das ein echtes Ärgernis.",
+  "heard": "Für Menschen mit Hörgerät ist das ein echtes Ärgernis."
+ },
+ {
+  "scene": "g1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sitzt das Gerät dicht, kann die eigene Stimme dröhnen.",
+  "heard": "sitzt das Gerät dicht, kann die eigene Stimme dröhnen."
+ },
+ {
+  "scene": "g1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Darum haben viele eine kleine Öffnung gegen den Druck.",
+  "heard": "Darum haben viele eine kleine Öffnung gegen den Druck."
+ },
+ {
+  "scene": "q3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es wird noch seltsamer: Dein Ohr ändert sich beim Sprechen.",
+  "heard": "Es wird noch seltsamer. Dein Ohr ändert sich beim Sprechen."
+ },
+ {
+  "scene": "q3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und auch dein Gehirn scheint mitzumachen.",
+  "heard": "Und auch dein Gehirn scheint mitzumachen."
+ },
+ {
+  "scene": "k1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Tief in deinem Ohr sitzt ein winziger Muskel.",
+  "heard": "Tief in deinem Ohr sitzt ein winziger Muskel."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Zieht er sich an, kommt weniger Schall durch.",
+  "heard": "zieht er sich an, kommt weniger Schal durch."
+ },
+ {
+  "scene": "k1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In einer Studie wurde er aktiv, sobald man selbst die Stimme nutzte.",
+  "heard": "In einer Studie wurde er aktiv, sobald man selbst die Stimme nutzte."
+ },
+ {
+  "scene": "k1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Oft sogar, bevor überhaupt ein Ton zu hören war.",
+  "heard": "oft sogar bevor überhaupt ein Ton zu hören war."
+ },
+ {
+  "scene": "k1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Idee: Deine eigene Stimme soll nicht alles übertönen.",
+  "heard": "Die Idee. Deine eigene Stimme soll nicht alles übertönen."
+ },
+ {
+  "scene": "k1-6",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Getestet wurde bei Menschen mit Loch im Trommelfell, so war er messbar.",
+  "heard": "getestet wurde bei Menschen mit Loch im Trommelfell. So war ermessbar."
+ },
+ {
+  "scene": "b1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und auch dein Gehirn dreht leiser.",
+  "heard": "Und auch dein Gehirn dreht leiser."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sensoren am Kopf verfolgten die Hörregionen beim Sprechen.",
+  "heard": "Sensoren am Kopf verfolgten die Hörregionen beim Sprechen."
+ },
+ {
+  "scene": "b1-3",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Dann hörten dieselben Leute sich selbst vom Band.",
+  "heard": "Denn hörten die selben Leute sich selbst vom Band."
+ },
+ {
+  "scene": "b2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beim Sprechen reagierte es schwächer. Es sah die Worte kommen.",
+  "heard": "Beim Sprechen reagierte es schwächer. Es sah die Worte kommen."
+ },
+ {
+  "scene": "b2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beim Abspielen derselben Sätze reagierte es stärker.",
+  "heard": "Beim Abspielen derselben Sätze reagierte es stärker."
+ },
+ {
+  "scene": "b2-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Das könnte das Fremde verstärken, bewiesen ist das aber nicht.",
+  "heard": "Das könnte das Fremde verstärken. Bewesen ist das aber nicht."
+ },
+ {
+  "scene": "b3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Am stärksten war die Dämpfung bei einfachen Lauten.",
+  "heard": "Am stärksten war die Dämpfung bei einfachen Lauten."
+ },
+ {
+  "scene": "b3-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Bei schnellem, schwierigem Sprechen wurde sie schwächer.",
+  "heard": "Bei schnellem, schwierigen Sprechen wurde sie schwächer."
+ },
+ {
+  "scene": "q4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum nicht die Aufnahme bearbeiten, bis sie nach dir klingt?",
+  "heard": "Warum nicht die Aufnahme bearbeiten, bis sie nach dir klingt?"
+ },
+ {
+  "scene": "q4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein paar Regler drehen, fertig. Oder?",
+  "heard": "Ein paar Regler drehen. Fertig. Oder?"
+ },
+ {
+  "scene": "f1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In Japan wurde das versucht: Man formte den Klang von Aufnahmen um.",
+  "heard": "In Japan wurde das versucht, man formte den Klang von Aufnahmen um."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Dann wählten Studierende die Version, die am meisten nach ihnen klang.",
+  "heard": "Dann wählten Studierende die Versionen, die am meisten nach ihnen klang."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Von zehn wählten acht eine bearbeitete Stimme.",
+  "heard": "Von zehn wählten acht eine bearbeitete Stimme."
+ },
+ {
+  "scene": "f2-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Nur zwei nahmen die unveränderte Aufnahme.",
+  "heard": "Nur zwei Namen die unveränderte Aufnahme."
+ },
+ {
+  "scene": "f7-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Einig waren sie nicht. Kein Filter passte für alle.",
+  "heard": "Einig waren sie nicht. Kein Filter passte für alle."
+ },
+ {
+  "scene": "f7-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Selbst eingestellt gewann die Stimme nur zweimal.",
+  "heard": "Selbst eingestellt. Gewann die Stimme nur zweimal."
+ },
+ {
+  "scene": "f5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Zwei Tage später urteilten sie fast genauso.",
+  "heard": "Zwei Tage später urteilten sie fast genauso."
+ },
+ {
+  "scene": "f5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Also kein Zufallstreffer. Jeder hatte seine eigene Version.",
+  "heard": "Also kein Zufallstreffer. Jeder hatte seine eigene Version."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein anderes Team spielte Leuten Stimmen vor.",
+  "heard": "Ein anderes Team spielte Leuten Stimmen vor."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann kam das fehlende Stück dazu: Schwingung über den Knochen.",
+  "heard": "Dann kam das fehlende Stück dazu, Schwingung über den Knochen."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Die eigene Stimme von fremden zu unterscheiden fiel leichter.",
+  "heard": "Die eigene Stimme von Fremden zu unterscheiden, viel leichter."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beim Unterscheiden anderer half die Vibration nicht.",
+  "heard": "Beim Unterscheiden anderer half die Vibration nicht."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Deine Stimme ist für dich nicht nur Klang. Du spürst sie auch.",
+  "heard": "Deine Stimme ist für dich nicht nur Klang, du spürst sie auch."
+ },
+ {
+  "scene": "q5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine unangenehme Frage: Würdest du dich überhaupt erkennen?",
+  "heard": "Eine unangenehme Frage. Würdest du dich überhaupt erkennen?"
+ },
+ {
+  "scene": "q5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Klingt albern. Die Antwort ist es nicht.",
+  "heard": "Klingt albern. Die Antwort ist es nicht."
+ },
+ {
+  "scene": "l1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Im Test hörte man Wörter von sich, Bekannten und Fremden.",
+  "heard": "Im Test hörte man Wörter von sich, Bekannten und Fremden."
+ },
+ {
+  "scene": "l1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "War es zweimal dieselbe Person? Das ging recht gut.",
+  "heard": "war es zweimal dieselbe Person. Das ging recht gut."
+ },
+ {
+  "scene": "l1-3",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Bei der Frage „Bist das du?“ waren sie schlechter als bei anderen.",
+  "heard": "Bei der Frage, bist das du, waren sie schlechter als bei anderem."
+ },
+ {
+  "scene": "l4-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Eine andere Studie fand etwas Seltsames bei Verwechslungen.",
+  "heard": "Eine andere Studie fand etwas seltsames bei Verwechslung."
+ },
+ {
+  "scene": "l4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die eigene Stimme wird eher mit vertrauten verwechselt.",
+  "heard": "Die eigene Stimme wird eher mit Vertrauten verwechselt."
+ },
+ {
+  "scene": "l4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Häufiger als mit fremden, die ebenso ähnlich klingen.",
+  "heard": "Häufiger als mit Fremden, die ebenso ähnlich klingen."
+ },
+ {
+  "scene": "l2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein anderer Test ließ von Stimmen nur die Höhen übrig.",
+  "heard": "Ein anderer Test ließ von Stimmen nur die Höhen übrig."
+ },
+ {
+  "scene": "l2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Trotzdem erkannte man sich selbst besser als andere.",
+  "heard": "Trotzdem erkannte man sich selbst besser als andere."
+ },
+ {
+  "scene": "l3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Alte Versuche maßen auch kleine Veränderungen der Haut.",
+  "heard": "Alte Versuche maßen auch kleine Veränderungen der Haut."
+ },
+ {
+  "scene": "l3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Manchmal erzählten Haut und Antwort zwei Geschichten.",
+  "heard": "Manchmal erzählten Haut und Antwort zwei Geschichten."
+ },
+ {
+  "scene": "l3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Andere sahen das auch bei fremden Stimmen, es ist also umstritten.",
+  "heard": "Andere sahen das auch bei fremden Stimmen, es ist also umstritten."
+ },
+ {
+  "scene": "q6-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine letzte Frage: Magst du diese Stimme wirklich nicht?",
+  "heard": "Eine letzte Frage, magst du diese Stimme wirklich nicht?"
+ },
+ {
+  "scene": "q6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Experiment fragte auf ziemlich listige Art.",
+  "heard": "Ein Experiment fragte auf ziemlich listige Art."
+ },
+ {
+  "scene": "h1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Achtzig Leute bewerteten, wie anziehend Stimmen klingen.",
+  "heard": "80 Leute bewerteten, wie anziehend Stimmen klingen."
+ },
+ {
+  "scene": "h1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Heimlich waren ihre eigenen Stimmen daruntergemischt.",
+  "heard": "Heimlich waren ihre eigenen Stimmen darunter gemischt."
+ },
+ {
+  "scene": "h1-3",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Die meisten merkten es offenbar nicht.",
+  "heard": "Die meisten merkten das offenbar nicht."
+ },
+ {
+  "scene": "h1-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und eine Stimme bekam auffallend gute Noten.",
+  "heard": "und eine Stimme bekam auffallend gute Noten."
+ },
+ {
+  "scene": "h1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es war die eigene.",
+  "heard": "Es war die eigene."
+ },
+ {
+  "scene": "h2-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Sie bewerteten ihre Stimme höher, als andere es taten.",
+  "heard": "Sie bewerteten ihre Stimme höher, als andere es hatten."
+ },
+ {
+  "scene": "h2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und höher als die Stimmen der anderen.",
+  "heard": "und höher als die Stimmen der anderen."
+ },
+ {
+  "scene": "h2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Vielleicht magst du deine Stimme, bis du weißt, dass sie deine ist.",
+  "heard": "Vielleicht magst du deine Stimme, bis du weißt, dass sie deine ist."
+ },
+ {
+  "scene": "h3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum? Eine Idee: Wir mögen, was wir gut kennen.",
+  "heard": "Warum? Eine Idee. Wir mögen, was wir gut kennen."
+ },
+ {
+  "scene": "h3-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Dazu kommt wohl: Wir bevorzugen, was zu uns gehört.",
+  "heard": "Dazu kommt wohl, dir bevorzugen, was zu uns gehört."
+ },
+ {
+  "scene": "m0-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dein Gesicht spielt ein ähnliches Spiel.",
+  "heard": "Dein Gesicht spielt ein ähnliches Spiel."
+ },
+ {
+  "scene": "m1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Man mochte das eigene Gesicht lieber gespiegelt.",
+  "heard": "Man mochte das eigene Gesicht lieber gespiegelt."
+ },
+ {
+  "scene": "m1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Freunde mochten das normale. Jeder mag, was er kennt.",
+  "heard": "Freunde mochten das Normale. Jeder mag, was er kennt."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Willst du es testen? Nimm einen ganz normalen Satz auf.",
+  "heard": "Willst du es testen? Nimm einen ganz normalen Satz auf."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Hör ihn heute ein paarmal an und morgen noch mal.",
+  "heard": "Hör ihn heute ein paar Mal an und morgen nochmal."
+ },
+ {
+  "scene": "p1-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Achte jedes Mal auf Tempo, Wörter und dein kleines Lachen.",
+  "heard": "Achte jedes Mal auf Tempo, Wörter und ein kleines Lachen."
+ },
+ {
+  "scene": "p4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Versprechen kann das niemand. Vielleicht klingt sie bald nach dir.",
+  "heard": "Versprechen kann das niemand. Vielleicht klingt sie bald nach dir."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Du hörst dich über Luft und Knochen.",
+  "heard": "Du hörst dich über Luft und Knochen."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Aufnahme behält nur die Luft, darum überrascht sie dich.",
+  "heard": "Die Aufnahme behält nur die Luft, darum überrascht sie dich."
+ },
+ {
+  "scene": "p2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Alle anderen hören diesen Weg schon die ganze Zeit.",
+  "heard": "Alle anderen hören diesen Weg schon die ganze Zeit."
+ },
+ {
+  "scene": "m3-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Denk noch mal an den Schatten.",
+  "heard": "Denkt nochmal an den Schatten."
+ },
+ {
+  "scene": "m2-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Er stand immer außerhalb. Motis Schädel hatte er nie.",
+  "heard": "Er stand immer außerhalb. Mote Schädel hatte er nie."
+ },
+ {
+  "scene": "m2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er bekam immer nur die Luft. Er kannte die Stimme längst.",
+  "heard": "Er bekam immer nur die Luft. Er kannte die Stimme längst."
+ },
+ {
+  "scene": "z1-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Also nimmt Moti noch eine Nachricht auf.",
+  "heard": "Also nimmt Mutti noch eine Nachricht auf."
+ },
+ {
+  "scene": "z1-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Er drückt auf Play, und diesmal hört er weiter zu.",
+  "heard": "Ihr drückt auf Play und diesmal hört er weiter zu."
+ },
+ {
+  "scene": "z1-3",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Der Schatten winkt. So kennt er Moti schon immer.",
+  "heard": "der Schatten winkt. So kennt ihr Motiv schon immer."
+ },
+ {
+  "scene": "z1-4",
+  "lang": "de",
+  "score": 0.93,
+  "script": "Diesmal winkt Moti zurück.",
+  "heard": "Diesmal winkt Mutti zurück."
+ },
+ {
+  "scene": "z1-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Hallo, ich.",
+  "heard": "Hallo, ich..."
+ },
+ {
+  "scene": "u1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Nächste Frage: Warum bleibt ein alberner Song im Kopf hängen?",
+  "heard": "Nächste Frage. Warum bleibt dein alberner Song im Kopf hängen?"
+ }
+]
