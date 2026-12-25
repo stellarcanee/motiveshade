@@ -1,0 +1,1752 @@
+[
+ {
+  "scene": "a1-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Plip. A drop from the ceiling, right next to Moti's cardboard castle.",
+  "heard": "Plipp, a drop from the ceiling, right next to Morty's cardboard castle."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Three weeks of gluing. And cardboard castles cannot swim.",
+  "heard": "three weeks of bluing and cardboard castles cannot swim."
+ },
+ {
+  "scene": "a1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Mia comes at six to take a photo. He needs the bucket. Now.",
+  "heard": "Mia comes at 6 to take a photo. He needs the bucket. Now!"
+ },
+ {
+  "scene": "a2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The bucket is in the kitchen. One door, eight steps. Easy.",
+  "heard": "The bucket is in the kitchen. One door, eight steps. Easy."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He marches to the door like a hero.",
+  "heard": "He marches to the door like a hero."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Through the door, into the kitchen. And he stops.",
+  "heard": "through the door into the kitchen and he stops."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "What was it again? Something round? Something yellow?",
+  "heard": "What was it again? Something round, something yellow."
+ },
+ {
+  "scene": "a3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He grabs the most important looking thing in the room.",
+  "heard": "He grabs the most important looking thing in the room."
+ },
+ {
+  "scene": "a4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He comes back, very proud, with a banana.",
+  "heard": "He comes back, very proud, with a banana."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "en",
+  "score": 0.95,
+  "script": "The ceiling says plip.",
+  "heard": "The ceiling says, uh, Plipp."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow holds its head.",
+  "heard": "His shadow holds its head."
+ },
+ {
+  "scene": "a5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The shadow still knows what he went for.",
+  "heard": "The shadow still knows what he went for."
+ },
+ {
+  "scene": "a5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It cannot talk. So it draws something big and round in the air.",
+  "heard": "It cannot talk, so it draws something big and round in the air."
+ },
+ {
+  "scene": "a5-3",
+  "lang": "en",
+  "score": 0.96,
+  "script": "A hat! says Moti, and off he goes.",
+  "heard": "A hat, says Moji, and off he goes."
+ },
+ {
+  "scene": "a6-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Through the next door. And gone again.",
+  "heard": "through the next door and gone again."
+ },
+ {
+  "scene": "a6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He looks at the bed, the ceiling, his own feet.",
+  "heard": "He looks at the bed, the ceiling, his own feet."
+ },
+ {
+  "scene": "a6-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He grabs a top hat with socks inside. That must be it.",
+  "heard": "He grabs a top hat with socks inside. That must be it."
+ },
+ {
+  "scene": "a7-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now he has a banana, a hat, two socks and no bucket.",
+  "heard": "Now he has a banana, a hat, two socks and no bucket."
+ },
+ {
+  "scene": "a7-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His brain is fine. Yesterday it named eleven dinosaurs.",
+  "heard": "His brain is fine. Yesterday it named 11 dinosaurs."
+ },
+ {
+  "scene": "a7-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So what happens between one room and the next?",
+  "heard": "So what happens between one room and the next?"
+ },
+ {
+  "scene": "b1-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Psychologists have followed people like Moti from room to room.",
+  "heard": "Psychologists have followed people like Modi from room to room."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Volunteers picked up small things and carried them from table to table.",
+  "heard": "Volunteers picked up small things and carried them from table to table."
+ },
+ {
+  "scene": "b1-3",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Sometimes a doorway stood in the way. Sometimes it did not.",
+  "heard": "Sometimes a door was stood in the way, sometimes it did not."
+ },
+ {
+  "scene": "b2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Both walks were exactly the same length.",
+  "heard": "Both walks were exactly the same length."
+ },
+ {
+  "scene": "b2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then came a question: what are you carrying?",
+  "heard": "Then came a question, what are you carrying?"
+ },
+ {
+  "scene": "b2-3",
+  "lang": "en",
+  "score": 0.95,
+  "script": "The thing was hidden in a box, so nobody could peek.",
+  "heard": "The thing was hidden in the box, so nobody could peek."
+ },
+ {
+  "scene": "b2-4",
+  "lang": "en",
+  "score": 0.95,
+  "script": "Those who had passed a doorway made more mistakes.",
+  "heard": "Those who had passed the doorway made more mistakes."
+ },
+ {
+  "scene": "b3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One likely reason: your mind does not keep one long film.",
+  "heard": "One likely reason your mind does not keep one long film."
+ },
+ {
+  "scene": "b3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It works more like a desk, with one sheet for each scene.",
+  "heard": "It works more like a desk, with one sheet for each scene."
+ },
+ {
+  "scene": "b3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A doorway says: new scene. Clear the desk.",
+  "heard": "A doorway says, new scene, clear the desk."
+ },
+ {
+  "scene": "b3-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The old sheet is not destroyed. It is just harder to reach.",
+  "heard": "The old sheet is not destroyed, it is just harder to reach."
+ },
+ {
+  "scene": "b3-5",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Researchers call that doorway an event boundary.",
+  "heard": "Researchers call that doorway and event boundary."
+ },
+ {
+  "scene": "b4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So it is the door's fault!",
+  "heard": "So it is the door's fault."
+ },
+ {
+  "scene": "b4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti gives the door a very long, very angry look.",
+  "heard": "Moti gives the door a very long, very angry look."
+ },
+ {
+  "scene": "b4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plip, says the ceiling. Now there are two drips.",
+  "heard": "Plip, says the ceiling. Now there are two drips."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan one: go back to where it all started. Everybody knows that works.",
+  "heard": "Plan 1. Go back to where it all started. Everybody knows that works."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He stands exactly where he stood and waits for the thought.",
+  "heard": "He stands exactly where he stood and waits for the thought."
+ },
+ {
+  "scene": "c2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The lab tried that too. People walked out and back into the first room.",
+  "heard": "The lab tried that too, people walked out and back into the first room."
+ },
+ {
+  "scene": "c2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Their memory did not bounce back.",
+  "heard": "Their memory did not bounce back."
+ },
+ {
+  "scene": "c3-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Luckily, Moti sees the drip. Water! Of course! He runs.",
+  "heard": "Luckily, Morty sees the drip. Water, of course. He runs."
+ },
+ {
+  "scene": "c3-2",
+  "lang": "en",
+  "score": 0.94,
+  "script": "Through the door. Water, water, water… what about water?",
+  "heard": "to the door. Water, water, water. What about water?"
+ },
+ {
+  "scene": "c4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Water needs a teapot. Obviously.",
+  "heard": "Water needs a teapot, obviously."
+ },
+ {
+  "scene": "c4-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "He fills it to the very top, to be extra helpful.",
+  "heard": "He filled it to the very top to be extra helpful."
+ },
+ {
+  "scene": "c4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And carries more water to the flood.",
+  "heard": "and carries more water to the flood."
+ },
+ {
+  "scene": "c5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan two: do not walk at all. Just walk there in your head.",
+  "heard": "Plan 2. Do not walk at all, just walk there in your head."
+ },
+ {
+  "scene": "c5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He closes his eyes. Sofa, door, kitchen.",
+  "heard": "He closes his eyes. Sofa, door, kitchen."
+ },
+ {
+  "scene": "c5-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "At the door in his head, the bucket drops out.",
+  "heard": "At the door in his head, the bucket drops out."
+ },
+ {
+  "scene": "c6-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Yes, that happens. In one study, people only imagined walking somewhere.",
+  "heard": "Yes, that happened. In one study, people only imagined walking somewhere."
+ },
+ {
+  "scene": "c6-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "An imagined doorway on the way was enough to make them forget more.",
+  "heard": "and imagine doorway on the way was enough to make them forget more."
+ },
+ {
+  "scene": "c7-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now he cannot even trust the doors he made up.",
+  "heard": "Now he cannot even trust the doors he made up."
+ },
+ {
+  "scene": "c7-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He opens his eyes. He is holding a teddy bear.",
+  "heard": "He opens his eyes. He is holding a teddy bear."
+ },
+ {
+  "scene": "c7-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Nobody knows how.",
+  "heard": "Nobody knows how."
+ },
+ {
+  "scene": "c8-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan three is brave. No door, no problem.",
+  "heard": "Plan 3 is brave, no door, no problem."
+ },
+ {
+  "scene": "c8-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He lifts the kitchen door off its hinges and carries it outside.",
+  "heard": "He lifts the kitchen door off its hinges and carries it outside."
+ },
+ {
+  "scene": "c9-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Outside he meets Mia. It is only five o'clock.",
+  "heard": "Outside he meets Mia. It's only five o 'clock."
+ },
+ {
+  "scene": "c9-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Why are you carrying a door? she asks.",
+  "heard": "Why are you carrying a door? she asks."
+ },
+ {
+  "scene": "c9-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Great question, says Moti. He has no idea.",
+  "heard": "Great question says Moti. He has no idea."
+ },
+ {
+  "scene": "c10-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Back home, he walks into the kitchen. No door this time.",
+  "heard": "Back home, he walks into the kitchen. No door this time."
+ },
+ {
+  "scene": "c10-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And still forgets. Out comes a cactus.",
+  "heard": "and still forgets. Out comes a cactus."
+ },
+ {
+  "scene": "c11-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Banana, hat, socks, teapot, teddy, cactus. The puddle is now a pond.",
+  "heard": "Banana, hat, socks, teapot, teddy, cactus. The puddle is now a pond."
+ },
+ {
+  "scene": "c11-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The castle stands on its last dry corner.",
+  "heard": "The castle stands on its last dry corner."
+ },
+ {
+  "scene": "c11-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The shadow mops with the teddy bear. It has stopped being patient.",
+  "heard": "The shadow mops with the teddy bear. It has stopped being patient."
+ },
+ {
+  "scene": "d1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then a surprise from another team of scientists.",
+  "heard": "then a surprise from another team of scientists."
+ },
+ {
+  "scene": "d1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "They tried the doorway again, in virtual reality and in real hallways.",
+  "heard": "They tried the doorway again in virtual reality and in real hallways."
+ },
+ {
+  "scene": "d1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And mostly, the doorway did nothing at all.",
+  "heard": "and mostly the doorway did nothing at all."
+ },
+ {
+  "scene": "d2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Try it yourself. Pick one thing you can see and keep it in mind.",
+  "heard": "Try it yourself. Pick one thing you can see and keep it in mind."
+ },
+ {
+  "scene": "d2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now picture walking through a door with it. Still there? Probably.",
+  "heard": "Now, picture walking through a door with it, still there, probably."
+ },
+ {
+  "scene": "d2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti tries it. Banana. Door. Banana! It works!",
+  "heard": "Moti tries it, banana, door, banana, it works!"
+ },
+ {
+  "scene": "d3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In that study there was one exception.",
+  "heard": "In that study, there was one exception."
+ },
+ {
+  "scene": "d3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "People counted backwards while they walked.",
+  "heard": "People counted backwards while they walked"
+ },
+ {
+  "scene": "d3-3",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Now their heads were busy.",
+  "heard": "No, their heads were busy."
+ },
+ {
+  "scene": "d3-4",
+  "lang": "en",
+  "score": 0.98,
+  "script": "And after the doorway, they mixed things up more often.",
+  "heard": "and after the doorway they mix things up more often."
+ },
+ {
+  "scene": "d4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So maybe the door is just the last little push.",
+  "heard": "So maybe the door is just the last little push."
+ },
+ {
+  "scene": "d4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And look what is going on in Moti's head today.",
+  "heard": "and look what is going on in Moti's head today."
+ },
+ {
+  "scene": "d4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Six o'clock! Mia! Glue! Puddle! And under it all, one small bucket.",
+  "heard": "Six o 'clock Mia glue puddle and under it all one small bucket"
+ },
+ {
+  "scene": "e1-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "So Moti makes a new plan: carry only one thought.",
+  "heard": "So Morty makes a new plan, carry only one thought."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "No castle. No Mia. No clock. Only the bucket.",
+  "heard": "no castle, no Mia, no clock, only the bucket."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sings it on his way. Bucket, bucket, bucket.",
+  "heard": "He sings it on his way, bucket, bucket, bucket."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Past the empty spot, into the kitchen. Bucket!",
+  "heard": "past the empty spot into the kitchen. Bucket."
+ },
+ {
+  "scene": "e3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He still knows! He picks it up like a golden cup.",
+  "heard": "He still knows. He picks it up like a golden cup."
+ },
+ {
+  "scene": "e3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The first correct thing of the whole day.",
+  "heard": "the first correct thing of the whole day."
+ },
+ {
+  "scene": "e4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He walks back. He looks at the thing in his hand.",
+  "heard": "He walks back. He looks at the thing in his hand."
+ },
+ {
+  "scene": "e4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Why am I holding a bucket?",
+  "heard": "Why am I holding a bucket?"
+ },
+ {
+  "scene": "e4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow falls over. Flat.",
+  "heard": "His shadow falls over, flat."
+ },
+ {
+  "scene": "e6-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then a drop lands on his nose. Oh. That is why.",
+  "heard": "Then a drop lands on his nose, oh, that is why."
+ },
+ {
+  "scene": "e6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He slides the bucket under the drip. Plonk. Perfect aim.",
+  "heard": "He slides the bucket under the drip. Plonk. Perfect aim."
+ },
+ {
+  "scene": "e6-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The castle is saved. Moti takes a bow.",
+  "heard": "The castle is saved, Moti takes a bow."
+ },
+ {
+  "scene": "e7-1",
+  "lang": "en",
+  "score": 0.8,
+  "script": "Then: plip. Plip, plip, plip. The ceiling has been busy.",
+  "heard": "Then blip blip blip blip the ceiling has been busy"
+ },
+ {
+  "scene": "e7-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Five new drips. One bucket.",
+  "heard": "Five new drips. One bucket."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He looks for anything that holds water, and finds his pile.",
+  "heard": "He looks for anything that holds water and finds his pile."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And oddly, he knows which thing came from which trip.",
+  "heard": "and oddly he knows which thing came from which trip."
+ },
+ {
+  "scene": "f1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Banana: first trip. Hat: the bedroom. Cactus: after the door left.",
+  "heard": "Banana, first trip. Hat, the bedroom. Cactus, after the door left."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Doors can even help your memory.",
+  "heard": "DOS can even help your memory."
+ },
+ {
+  "scene": "f2-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "In another experiment, people learned a list of words.",
+  "heard": "In another experiment, people learn a list of words."
+ },
+ {
+  "scene": "f2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Some walked through a doorway halfway. Others stayed in one room.",
+  "heard": "Some walked through a doorway halfway. Others stayed in one room."
+ },
+ {
+  "scene": "f2-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The doorway group remembered more.",
+  "heard": "The doorway group remembered more."
+ },
+ {
+  "scene": "f2-5",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Two rooms, two drawers. Less mess in each.",
+  "heard": "two rooms, two drawers, less mess in each."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So the door is not a thief. It is a very strict librarian.",
+  "heard": "So the door is not a thief It is a very strict librarian"
+ },
+ {
+  "scene": "f3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The teapot catches drip number two.",
+  "heard": "The teapot catches drip number two."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The top hat takes number three.",
+  "heard": "The top hat takes number three."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The socks soak up number four.",
+  "heard": "The socks soak up number four."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The cactus drinks number five. It is thrilled.",
+  "heard": "The Cactus Drinks Number 5 It is Thrilled"
+ },
+ {
+  "scene": "f4-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Plip, plonk, plop, ping. The living room is an orchestra.",
+  "heard": "PLIP PLONK PLOMP PING The living room is an orchestra"
+ },
+ {
+  "scene": "g1-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Then one last drip appears, right above the castle.",
+  "heard": "Then one last trip appears, right above the castle."
+ },
+ {
+  "scene": "g1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti has run out of wrong things.",
+  "heard": "Moti has run out of wrong things."
+ },
+ {
+  "scene": "g1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow lifts its chin. Watch a professional.",
+  "heard": "His shadow lifts its chin. Watch a professional."
+ },
+ {
+  "scene": "g2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It marches to the kitchen. Calm. Focused. One single thought.",
+  "heard": "It marches to the kitchen, calm, focused, one single thought."
+ },
+ {
+  "scene": "g2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It walks right past where the door used to be.",
+  "heard": "It walks right past where the door used to be."
+ },
+ {
+  "scene": "g3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And stops.",
+  "heard": "and stops."
+ },
+ {
+  "scene": "g3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It looks at the window. At the ceiling. At its own hands.",
+  "heard": "It looks at the window, at the ceiling, at its own hands."
+ },
+ {
+  "scene": "g3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then it picks the most important looking thing it can find.",
+  "heard": "then it picks the most important looking thing it can find."
+ },
+ {
+  "scene": "g4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It comes back, very proud, with a duck.",
+  "heard": "It comes back very proud, with a duck."
+ },
+ {
+  "scene": "g4-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Moti laughs so hard that he has to sit down in the puddle.",
+  "heard": "Moti laughs so hard that he has to sit down on the puddle."
+ },
+ {
+  "scene": "g4-3",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Then it sets the duck on top of the castle. Drips roll right off a duck.",
+  "heard": "Then it sets the duck on top of the castle. Gips roll right off a duck."
+ },
+ {
+  "scene": "g5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now it is Moti who has to explain without words.",
+  "heard": "Now it is Moti who has to explain without words."
+ },
+ {
+  "scene": "g5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He draws something big and round in the air.",
+  "heard": "He draws something big and round in the air."
+ },
+ {
+  "scene": "g5-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A hat! thinks the shadow, and off it goes.",
+  "heard": "A hat thinks the shadow and off it goes."
+ },
+ {
+  "scene": "g6-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Six o'clock. Mia arrives with her camera.",
+  "heard": "Six o 'clock, Mia arrives with her camera."
+ },
+ {
+  "scene": "g6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "She sees a cactus, a teapot, a pond, a duck on a castle and no kitchen door.",
+  "heard": "She sees a cactus, a teapot, a pond, a duck on a castle and no kitchen door."
+ },
+ {
+  "scene": "g6-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti waits for her to scream.",
+  "heard": "Moti waits for her to scream."
+ },
+ {
+  "scene": "g6b-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "This, she says, is the best picture I will ever take.",
+  "heard": "This, she says, is the best picture I will ever take."
+ },
+ {
+  "scene": "g7-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And the shadow? Much later, it finally comes back.",
+  "heard": "and the shadow, much later it finally comes back."
+ },
+ {
+  "scene": "g7-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Carrying the kitchen door.",
+  "heard": "Carrying the kitchen door."
+ },
+ {
+  "scene": "out-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So if a doorway steals your plan, relax. Your head just turned a page.",
+  "heard": "So if a doorway steals your plan, relax, your head just turned a page."
+ },
+ {
+  "scene": "out-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Try carrying one thought. And tell us: what did you bring back instead?",
+  "heard": "Try carrying one thought, and tell us, what did you bring back instead?"
+ },
+ {
+  "scene": "a1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Plip. Ein Tropfen von der Decke, direkt neben Motis Pappburg.",
+  "heard": "Plipp. Ein Tropfen von der Decke direkt neben Moti's Pappburg."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Drei Wochen geklebt. Und Pappburgen können nicht schwimmen.",
+  "heard": "Drei Wochen geklebt und Pappburgen können nicht schwimmen."
+ },
+ {
+  "scene": "a1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Um sechs kommt Mia zum Fotografieren. Er braucht den Eimer. Sofort.",
+  "heard": "Um sechs kommt Mia zum Fotografieren, er braucht den Eimer. Sofort!"
+ },
+ {
+  "scene": "a2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Eimer ist in der Küche. Eine Tür, acht Schritte. Leicht.",
+  "heard": "Der Eimer ist in der Küche. Eine Tür. Acht Schritte. Leicht."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er marschiert zur Tür wie ein Held.",
+  "heard": "Er marschiert zur Tür wie ein Held."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Durch die Tür, in die Küche. Und er bleibt stehen.",
+  "heard": "durch die Tür in die Küche oder bleibt stehen."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Was war es noch mal? Etwas Rundes? Etwas Gelbes?",
+  "heard": "Was war es nochmal? Etwas Rundes? Etwas Gelbes?"
+ },
+ {
+  "scene": "a3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er greift nach dem wichtigsten Ding im ganzen Raum.",
+  "heard": "Er greift nach dem wichtigsten Ding im ganzen Raum."
+ },
+ {
+  "scene": "a4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er kommt zurück, sehr stolz, mit einer Banane.",
+  "heard": "Er kommt zurück, sehr stolz mit einer Banane."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Die Decke sagt: Plip.",
+  "heard": "Die Decke sagt Plipp."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten fasst sich an den Kopf.",
+  "heard": "Sein Schatten fasst sich an den Kopf."
+ },
+ {
+  "scene": "a5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Schatten weiß noch, was er holen wollte.",
+  "heard": "Der Schatten weiß noch, was er holen wollte."
+ },
+ {
+  "scene": "a5-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Reden kann er nicht. Also malt er etwas Großes, Rundes in die Luft.",
+  "heard": "Reden kann er nicht, also malt er etwas großes Grundes in die Luft."
+ },
+ {
+  "scene": "a5-3",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Ein Hut!, ruft Moti, und weg ist er.",
+  "heard": "Ein Hut, ruft Motti, und weg ist er."
+ },
+ {
+  "scene": "a6-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Durch die nächste Tür. Und alles weg.",
+  "heard": "durch die nächste Tür. Und alles weg."
+ },
+ {
+  "scene": "a6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er schaut aufs Bett, an die Decke, auf seine Füße.",
+  "heard": "Er schaut aufs Bett, an die Decke, auf seine Füße."
+ },
+ {
+  "scene": "a6-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er schnappt sich einen Zylinder voller Socken. Das muss es sein.",
+  "heard": "Er schnappt sich einen Zylinder voller Socken. Das muss es sein."
+ },
+ {
+  "scene": "a7-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Jetzt hat er eine Banane, einen Hut, zwei Socken und keinen Eimer.",
+  "heard": "Jetzt hatte eine Banane, einen Hutsch, zwei Socken und keinen Eimer."
+ },
+ {
+  "scene": "a7-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Kopf ist völlig okay. Gestern kannte er noch elf Dinosaurier.",
+  "heard": "Sein Kopf ist völlig okay. Gestern kannte er noch elf Dinosaurier."
+ },
+ {
+  "scene": "a7-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Was passiert also zwischen einem Zimmer und dem nächsten?",
+  "heard": "Was passiert also zwischen einem Zimmer und dem nächsten?"
+ },
+ {
+  "scene": "b1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Die Psychologie hat Leute wie Moti von Raum zu Raum verfolgt.",
+  "heard": "Die Psychologie hat Leute wie Motiv von Raum zu Raum verfolgt."
+ },
+ {
+  "scene": "b1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Versuchspersonen trugen kleine Dinge von Tisch zu Tisch.",
+  "heard": "Versuchspersonen trugen kleine Dinge von Tisch zu Tisch."
+ },
+ {
+  "scene": "b1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Manchmal lag eine Tür dazwischen. Manchmal nicht.",
+  "heard": "Manchmal lag eine Tür dazwischen. Manchmal nicht."
+ },
+ {
+  "scene": "b2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Beide Wege waren genau gleich lang.",
+  "heard": "Beide Wege waren genau gleich lang."
+ },
+ {
+  "scene": "b2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann kam die Frage: Was trägst du gerade?",
+  "heard": "Dann kam die Frage, was trägst du gerade?"
+ },
+ {
+  "scene": "b2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Ding steckte in einer Kiste. Spicken ging nicht.",
+  "heard": "Das Ding steckte in einer Kiste. Spicken ging nicht."
+ },
+ {
+  "scene": "b2-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wer durch eine Tür gegangen war, machte mehr Fehler.",
+  "heard": "Wer durch eine Tür gegangen war, machte mehr Fehler."
+ },
+ {
+  "scene": "b3-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Eine wahrscheinliche Erklärung: Dein Kopf dreht keinen Endlosfilm.",
+  "heard": "Eine wahrscheinliche Erklärung, dein Kopf dreht keinen Endlossfilm."
+ },
+ {
+  "scene": "b3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er arbeitet eher wie ein Schreibtisch: ein Blatt pro Szene.",
+  "heard": "Er arbeitet eher wie ein Schreibtisch. Ein Blatt pro Szene."
+ },
+ {
+  "scene": "b3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine Tür sagt: neue Szene. Tisch frei!",
+  "heard": "Eine Tür sagt, neue Szene. Tisch frei."
+ },
+ {
+  "scene": "b3-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das alte Blatt ist nicht weg. Man kommt nur schwerer dran.",
+  "heard": "Das alte Blatt ist nicht weg, man kommt nur schwerer dran."
+ },
+ {
+  "scene": "b3-5",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Forschung nennt das eine Ereignisgrenze.",
+  "heard": "Die Forschung nennt das eine Ereignisgrenze."
+ },
+ {
+  "scene": "b4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Also ist die Tür schuld!",
+  "heard": "Also ist die Tür schuld."
+ },
+ {
+  "scene": "b4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti schaut die Tür sehr lange und sehr böse an.",
+  "heard": "Moti schaut die Tür sehr lange und sehr böse an."
+ },
+ {
+  "scene": "b4-3",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Plip, sagt die Decke. Jetzt tropft es doppelt.",
+  "heard": "Plipp, sagt die Decke, jetzt topft es doppelt."
+ },
+ {
+  "scene": "c1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Plan eins: zurück zum Anfang. Klappt immer, sagt jeder.",
+  "heard": "Plan eins, zurück zum Anfang. Klappt immer, sagt jeder."
+ },
+ {
+  "scene": "c1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er stellt sich genau an die alte Stelle und wartet.",
+  "heard": "Er stellt sich genau an die alte Stelle und wartet."
+ },
+ {
+  "scene": "c2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Auch das wurde getestet: raus und zurück in den ersten Raum.",
+  "heard": "Auch das wurde getestet, raus und zurück in den ersten Raum."
+ },
+ {
+  "scene": "c2-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Die Erinnerung kam nicht zurückgehüpft.",
+  "heard": "Die Erinnerung kam nicht zurückgehöpft."
+ },
+ {
+  "scene": "c3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Zum Glück sieht Moti den Tropfen. Wasser! Na klar! Er rennt.",
+  "heard": "Zum Glück sieht Moti den Tropfen. Wasser, na klar, er rennt."
+ },
+ {
+  "scene": "c3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Durch die Tür. Wasser, Wasser, Wasser… was war mit Wasser?",
+  "heard": "durch die Tür. Wasser, Wasser, Wasser, was war mit Wasser?"
+ },
+ {
+  "scene": "c4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Zu Wasser gehört eine Teekanne. Logisch.",
+  "heard": "Zu Wasser gehört eine Teekanne logisch"
+ },
+ {
+  "scene": "c4-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Er füllt sie randvoll, um besonders hilfreich zu sein.",
+  "heard": "Erfüllt sie handvoll, um besonders hilfreich zu sein."
+ },
+ {
+  "scene": "c4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und trägt noch mehr Wasser zur Überschwemmung.",
+  "heard": "und trägt noch mehr Wasser zur Überschwemmung,"
+ },
+ {
+  "scene": "c5-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Plan zwei: gar nicht gehen. Nur im Kopf hinlaufen.",
+  "heard": "Plan 2. Gar nicht gehen. Nur am Kopf hinlaufen."
+ },
+ {
+  "scene": "c5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er macht die Augen zu. Sofa, Tür, Küche.",
+  "heard": "Er macht die Augen zu. Sofa, Tür, Küche."
+ },
+ {
+  "scene": "c5-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "An der Tür in seinem Kopf fällt der Eimer raus.",
+  "heard": "An der Tür in seinem Kopf fällt der Eimer raus."
+ },
+ {
+  "scene": "c6-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ja, das gibt es. In einer Studie gingen Leute nur in Gedanken.",
+  "heard": "Ja, das gibt es. In einer Studie gingen Leute nur in Gedanken."
+ },
+ {
+  "scene": "c6-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Schon eine gedachte Tür unterwegs ließ sie mehr vergessen.",
+  "heard": "Schon eine gedachte Tür unterwegs, die sie mehr vergessen."
+ },
+ {
+  "scene": "c7-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Jetzt kann er nicht mal ausgedachten Türen trauen.",
+  "heard": "Jetzt kann er nicht mal ausgedachten Türen taunen."
+ },
+ {
+  "scene": "c7-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er macht die Augen auf. Er hält einen Teddy.",
+  "heard": "Er macht die Augen auf, er hält einen Teddy."
+ },
+ {
+  "scene": "c7-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Niemand weiß, wie.",
+  "heard": "Niemand weiß wie..."
+ },
+ {
+  "scene": "c8-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Plan drei ist mutig: Keine Tür, kein Problem.",
+  "heard": "Plan 3 ist mutig. Keine Tür. Kein Problem."
+ },
+ {
+  "scene": "c8-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er hängt die Küchentür aus und trägt sie nach draußen.",
+  "heard": "Er hängt die Küchentür aus und trägt sie nach draußen."
+ },
+ {
+  "scene": "c9-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Draußen trifft er Mia. Es ist erst fünf.",
+  "heard": "Draußen trifft er mir. Es ist erst fünf."
+ },
+ {
+  "scene": "c9-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum trägst du eine Tür?, fragt sie.",
+  "heard": "Warum trägst du eine Tür? Fragt sie."
+ },
+ {
+  "scene": "c9-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Gute Frage, sagt Moti. Er hat keine Ahnung.",
+  "heard": "Gute Frage, sagt Mutti. Er hat keine Ahnung."
+ },
+ {
+  "scene": "c10-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Zu Hause geht er in die Küche. Diesmal ohne Tür.",
+  "heard": "zu Hause geht er in die Küche, diesmal ohne Türen."
+ },
+ {
+  "scene": "c10-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und vergisst trotzdem. Heraus kommt er mit einem Kaktus.",
+  "heard": "und vergisst trotzdem. Heraus kommt er mit einem Kaktus."
+ },
+ {
+  "scene": "c11-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Banane, Hut, Socken, Kanne, Teddy, Kaktus. Die Pfütze ist ein Teich.",
+  "heard": "Banane, Hut, Socken, Kanne, Teddy, Kaktus, die Pfütze ist ein Teich."
+ },
+ {
+  "scene": "c11-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Burg steht auf ihrem letzten trockenen Zipfel.",
+  "heard": "Die Burg steht auf ihrem letzten trockenen Zipfel."
+ },
+ {
+  "scene": "c11-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Schatten wischt mit dem Teddy. Die Geduld ist vorbei.",
+  "heard": "Der Schatten wischt mit dem Teddy. Die Geduld ist vorbei."
+ },
+ {
+  "scene": "d1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann kommt eine Überraschung von einem anderen Forschungsteam.",
+  "heard": "Dann kommt eine Überraschung von einem anderen Forschungsteam."
+ },
+ {
+  "scene": "d1-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Sie testeten die Tür erneut: virtuell und in echten Fluren.",
+  "heard": "Sie testeten die Tür erneut virtuell und in echten Fruoren."
+ },
+ {
+  "scene": "d1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und meistens machte die Tür: gar nichts.",
+  "heard": "Und meistens machte die Tür gar nichts."
+ },
+ {
+  "scene": "d2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Probier es selbst: Such dir etwas aus, das du gerade siehst.",
+  "heard": "Probier es selbst, such dir etwas aus, das du gerade siehst."
+ },
+ {
+  "scene": "d2-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Geh damit in Gedanken durch eine Tür. Noch da? Vermutlich.",
+  "heard": "Geh da mit den Gedanken durch eine Tür. Noch da? Vermutlich."
+ },
+ {
+  "scene": "d2-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Moti probiert es. Banane. Tür. Banane! Es klappt!",
+  "heard": "Mutti probiert es. Banane, Tür, Banane. Es klappt."
+ },
+ {
+  "scene": "d3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Eine Ausnahme gab es in dieser Studie.",
+  "heard": "Eine Ausnahme gab es in dieser Studie."
+ },
+ {
+  "scene": "d3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Leute zählten beim Gehen rückwärts.",
+  "heard": "Die Leute zählten beim Gehen rückwärts."
+ },
+ {
+  "scene": "d3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Jetzt war im Kopf richtig was los.",
+  "heard": "Jetzt war im Kopf richtig was los."
+ },
+ {
+  "scene": "d3-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und nach der Tür verwechselten sie öfter etwas.",
+  "heard": "und nach der Tür verwechselten sie öfter etwas."
+ },
+ {
+  "scene": "d4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Vielleicht ist die Tür nur der letzte kleine Schubs.",
+  "heard": "Vielleicht ist die Tür nur der letzte kleine Schubs."
+ },
+ {
+  "scene": "d4-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Und schau, was heute in Motis Kopf los ist.",
+  "heard": "Und schau, was heute in Motes' Kopf los ist."
+ },
+ {
+  "scene": "d4-3",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Sechs Uhr! Mia! Kleber! Pfütze! Und ganz unten ein kleiner Eimer.",
+  "heard": "6 Uhr, Meer, Kleber, Pfütze und ganz unten ein kleiner Eimer."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Also ein neuer Plan: nur einen einzigen Gedanken mitnehmen.",
+  "heard": "Also ein neuer Plan, nur einen einzigen Gedanken mitnehmen."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Keine Burg. Keine Mia. Keine Uhr. Nur der Eimer.",
+  "heard": "Keine Burg, keine Mia, keine Uhr, nur der Eimer."
+ },
+ {
+  "scene": "e1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er singt es unterwegs: Eimer, Eimer, Eimer.",
+  "heard": "Er singt es unterwegs, Eimer, Eimer, Eimer."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Vorbei an der leeren Stelle, in die Küche. Eimer!",
+  "heard": "Vorbei an der leeren Stelle, in die Küche, Eimer."
+ },
+ {
+  "scene": "e3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er weiß es noch! Er hebt ihn wie einen Pokal.",
+  "heard": "Er weiß es noch, er hebt ihn wie einen Pokal."
+ },
+ {
+  "scene": "e3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das erste richtige Ding des ganzen Tages.",
+  "heard": "Das erste richtige Ding des ganzen Tages."
+ },
+ {
+  "scene": "e4-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Er geht zurück. Er schaut auf das Ding in seiner Hand.",
+  "heard": "Er geht zurück. Er schaut auf das Ding in seine Hand."
+ },
+ {
+  "scene": "e4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Warum habe ich einen Eimer?",
+  "heard": "Warum habe ich einen Eimer?"
+ },
+ {
+  "scene": "e4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten kippt um. Einfach flach.",
+  "heard": "Sein Schatten kippt um. Einfach flach."
+ },
+ {
+  "scene": "e6-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Da landet ein Tropfen auf seiner Nase. Ach so. Darum.",
+  "heard": "Da landet ein Topfen aus seiner Nase. Ach so. Darum."
+ },
+ {
+  "scene": "e6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er schiebt den Eimer unter den Tropfen. Plonk. Volltreffer.",
+  "heard": "er schiebt den Eimer unter den Tropfen. Plonk! Volltreffer!"
+ },
+ {
+  "scene": "e6-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Die Burg ist gerettet. Moti verbeugt sich.",
+  "heard": "Die Burg ist gerettet, Motiv verbeugt sich."
+ },
+ {
+  "scene": "e7-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Dann: Plip. Plip, plip, plip. Die Decke war fleißig.",
+  "heard": "Dann plipp, plipp, plipp, plipp. Die Decke war fleißig."
+ },
+ {
+  "scene": "e7-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Fünf neue Tropfstellen. Ein Eimer.",
+  "heard": "5 neue Topstellen. Ein Eimer."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er sucht Gefäße und findet: seinen Haufen.",
+  "heard": "Er sucht Gefäße und findet seinen Haufen."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und seltsam: Er weiß, welches Ding von welchem Gang stammt.",
+  "heard": "und seltsam. Er weiß welches Ding von welchem Gang stammt."
+ },
+ {
+  "scene": "f1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Banane: Gang eins. Hut: Schlafzimmer. Kaktus: als die Tür weg war.",
+  "heard": "Banane Gang 1 Hut Schlafzimmer Kaktus als die Tür weg war"
+ },
+ {
+  "scene": "f2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Türen können dem Gedächtnis sogar helfen.",
+  "heard": "Türen können dem Gedächtnis sogar helfen."
+ },
+ {
+  "scene": "f2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In einem anderen Versuch lernten Leute eine Wortliste.",
+  "heard": "In einem anderen Versuch lernten Leute eine Wortliste."
+ },
+ {
+  "scene": "f2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Manche gingen mittendrin durch eine Tür. Andere blieben im Raum.",
+  "heard": "Manche gingen mittendrin durch eine Tür, andere blieben im Raum."
+ },
+ {
+  "scene": "f2-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Tür-Gruppe wusste mehr.",
+  "heard": "Die Türgruppe wusste mehr."
+ },
+ {
+  "scene": "f2-5",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Zwei Räume, zwei Schubladen. Weniger Durcheinander.",
+  "heard": "Zwei Bäume, zwei Schubladen. Weniger durcheinander."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Tür ist also kein Dieb. Sie ist eine strenge Bibliothekarin.",
+  "heard": "Die Tür ist also kein Dieb, sie ist eine strenge Bibliothekarin."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Die Teekanne fängt Tropfen Nummer zwei.",
+  "heard": "Die Teekanne fängt Topf Nummer 2."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Zylinder übernimmt Nummer drei.",
+  "heard": "Der Zylinder übernimmt Nummer 3."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Die Socken saugen Nummer vier auf.",
+  "heard": "Die Socken sauge Nummer 4 auf."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Kaktus trinkt Nummer fünf. Er ist begeistert.",
+  "heard": "Der Kaktus trinkt Nummer 5. Er ist begeistert."
+ },
+ {
+  "scene": "f4-3",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Plip, plonk, plopp, ping. Das Wohnzimmer ist ein Orchester.",
+  "heard": "blip plonk plop ping. Das Wohnzimmer ist ein Orchester."
+ },
+ {
+  "scene": "g1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann ein letzter Tropfen, genau über der Burg.",
+  "heard": "Dann ein letzter Tropfen, genau über der Burg."
+ },
+ {
+  "scene": "g1-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Moti sind die falschen Sachen ausgegangen.",
+  "heard": "Motiv sind die falschen Sachen ausgegangen."
+ },
+ {
+  "scene": "g1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten hebt das Kinn. Jetzt kommt der Profi.",
+  "heard": "Sein Schatten hebt das Kinn. Jetzt kommt der Profi."
+ },
+ {
+  "scene": "g2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er marschiert zur Küche. Ruhig. Konzentriert. Ein Gedanke.",
+  "heard": "Er marschiert zur Küche, ruhig, konzentriert, ein Gedanke."
+ },
+ {
+  "scene": "g2-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Er geht genau dort vorbei, wo früher die Tür war.",
+  "heard": "Ihr geht genau dort vorbei, wo früher die Tür war."
+ },
+ {
+  "scene": "g3-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Und bleibt stehen.",
+  "heard": "und bleib stehen."
+ },
+ {
+  "scene": "g3-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Er schaut zum Fenster. Zur Decke. Auf seine eigenen Hände.",
+  "heard": "Er schaut zum Fenster, zu dicke, auf seine eigenen Hände."
+ },
+ {
+  "scene": "g3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann nimmt er das wichtigste Ding, das er finden kann.",
+  "heard": "Dann nimmt er das wichtigste Ding, das er finden kann."
+ },
+ {
+  "scene": "g4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er kommt zurück, sehr stolz, mit einer Ente.",
+  "heard": "Er kommt zurück, sehr stolz, mit einer Ente."
+ },
+ {
+  "scene": "g4-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Moti lacht so sehr, dass er sich in die Pfütze setzt.",
+  "heard": "Moti lacht so sehr, dass er sich in die Prütze setzt."
+ },
+ {
+  "scene": "g4-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Dann setzt er die Ente oben auf die Burg. An Enten perlt alles ab.",
+  "heard": "Dann setzt er die Ente oben auf die Burg. An Enten pährt alles ab."
+ },
+ {
+  "scene": "g5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Jetzt muss Moti es ohne Worte erklären.",
+  "heard": "Jetzt muss Moti es ohne Worte erklären."
+ },
+ {
+  "scene": "g5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er malt etwas Großes, Rundes in die Luft.",
+  "heard": "Er malt etwas Großes, Rundes in die Luft."
+ },
+ {
+  "scene": "g5-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Hut!, denkt der Schatten, und weg ist er.",
+  "heard": "Ein Hut, denkt der Schatten, und weg ist er."
+ },
+ {
+  "scene": "g6-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sechs Uhr. Mia kommt mit ihrer Kamera.",
+  "heard": "6 Uhr, Mia kommt mit ihrer Kamera,"
+ },
+ {
+  "scene": "g6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sie sieht Kaktus, Kanne, Teich, eine Ente auf der Burg und keine Küchentür.",
+  "heard": "Sie sieht Kaktus, Kanne, Teich, eine Ente auf der Burg und keine Küchentür."
+ },
+ {
+  "scene": "g6-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti wartet auf den Schrei.",
+  "heard": "Moti wartet auf den Schrei."
+ },
+ {
+  "scene": "g6b-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das, sagt sie, wird mein bestes Foto aller Zeiten.",
+  "heard": "Das, sagt sie, wird mein bestes Foto aller Zeiten."
+ },
+ {
+  "scene": "g7-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und der Schatten? Viel später kommt er endlich zurück.",
+  "heard": "Und der Schatten, viel später kommt er endlich zurück."
+ },
+ {
+  "scene": "g7-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Mit der Küchentür.",
+  "heard": "mit der Küchentür."
+ },
+ {
+  "scene": "out-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Klaut dir eine Tür den Plan: keine Panik. Dein Kopf blättert nur um.",
+  "heard": "Klaut ihr eine Tür den Plan? Keine Panik, dein Kopf blättert nur um."
+ },
+ {
+  "scene": "out-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nimm nur einen Gedanken mit. Und was hast du schon falsch geholt?",
+  "heard": "Nimm nur einen Gedanken mit. Und was hast du schon falsch geholt?"
+ }
+]
