@@ -30,14 +30,17 @@ Hataları sen takip etmezsin:
 Hazır yazılmış bir bölümü üretmek için başlığa klasör adını yaz: `Bölüm: ms01-tickle`.
 
 ## İndirilen dosyalar
+Her yükleme için ayrı klasör vardır: `1-uzun-video`, `2-short-a`, `3-short-b`, `4-short-c`. Her birinin içinde:
+
 | Dosya | Ne işe yarar |
 |---|---|
-| `…-long-en.mp4`, `…-short-a-en.mp4` | YouTube'a yüklenecek videolar |
-| `…-almanca-ses.m4a` | Studio → Diller → Almanca → Dublaj |
-| `…-de.mp4` | Tamamen Almanca sürüm |
-| `….srt` | Alt yazılar, iki dilde |
-| `kapak-en.png`, `kapak-de.png` | Kapak |
-| `youtube-metinleri.md` | Başlık, açıklama, kaynaklar, etiketler |
+| `video-en.mp4` | YouTube'a yüklenecek video |
+| `kapak-ingilizce.png`, `kapak-almanca.png` | Kapak (uzun 1280×720, Short 1080×1920) |
+| `metinler.txt` | Kopyalanacak başlık, açıklama, etiketler, sabit yorum; ardından Almancaları |
+| `almanca-ses.m4a` | Studio → Diller → Almanca → Dublaj |
+| `altyazi-ingilizce.srt`, `altyazi-almanca.srt` | Alt yazılar |
+
+`9-ayri-almanca-kanal`: ekran yazıları da Almanca olan videolar. Yalnızca ayrı bir Almanca kanal açarsan gerekir.
 
 ## Bir kez yapılan ayarlar
 Settings → Secrets and variables → Actions

@@ -1,378 +1,2111 @@
 {
  "id": "ms02-yawning",
  "episode": 2,
- "title": {"en": "Why Is Yawning Contagious?", "de": "Warum ist Gähnen ansteckend?"},
+ "title": {
+  "en": "Why Is Yawning Contagious?",
+  "de": "Warum ist Gähnen ansteckend?"
+ },
  "fps": 30,
  "pronounce": {},
  "pronounceDe": {},
  "shorts": [
-  {"id": "a", "title": {"en": "Why is yawning contagious?", "de": "Warum ist Gähnen ansteckend?"}, "scenes": ["o1", "q1", "r1", "b1", "h1"]},
-  {"id": "b", "title": {"en": "You don't yawn for oxygen", "de": "Gähnen bringt keinen Sauerstoff"}, "scenes": ["q2", "y1", "x1", "c1"]},
-  {"id": "c", "title": {"en": "Lions yawn, then get up together", "de": "Löwen gähnen und stehen gemeinsam auf"}, "scenes": ["l1", "l2", "l3"]}
+  {
+   "id": "a",
+   "title": {
+    "en": "Why is yawning contagious?",
+    "de": "Warum ist Gähnen ansteckend?"
+   },
+   "scenes": [
+    "o1",
+    "q1",
+    "r1",
+    "b1",
+    "h1"
+   ],
+   "description": {
+    "en": "The rule is simple: do not yawn. Moti lasts a few seconds, then his shadow starts.",
+    "de": "Die Regel ist einfach: nicht gähnen. Moti hält ein paar Sekunden durch, dann fängt sein Schatten an."
+   },
+   "thumb": {
+    "scene": "o1",
+    "at": 0.7,
+    "text": {
+     "en": "DON'T YAWN",
+     "de": "NICHT GÄHNEN"
+    }
+   }
+  },
+  {
+   "id": "b",
+   "title": {
+    "en": "You don't yawn for oxygen",
+    "de": "Gähnen bringt keinen Sauerstoff"
+   },
+   "scenes": [
+    "q2",
+    "y1",
+    "x1",
+    "c1"
+   ],
+   "description": {
+    "en": "Yawning brings in more oxygen, people say. Researchers tested it.",
+    "de": "Gähnen bringt mehr Sauerstoff, heißt es. Forschende haben es getestet."
+   },
+   "thumb": {
+    "scene": "y1",
+    "at": 0.3,
+    "text": {
+     "en": "NOT FOR OXYGEN",
+     "de": "NICHT FÜR SAUERSTOFF"
+    },
+    "y": 0.12
+   }
+  },
+  {
+   "id": "c",
+   "title": {
+    "en": "Lions yawn, then get up together",
+    "de": "Löwen gähnen und stehen gemeinsam auf"
+   },
+   "scenes": [
+    "l1",
+    "l2",
+    "l3"
+   ],
+   "description": {
+    "en": "One lion yawns, a second one copies it. What they do next is the surprising part.",
+    "de": "Ein Löwe gähnt, ein zweiter macht es nach. Überraschend ist, was sie danach tun."
+   },
+   "thumb": {
+    "scene": "l1",
+    "at": 0.5,
+    "text": {
+     "en": "AND THEN?",
+     "de": "UND DANN?"
+    },
+    "y": 0.12
+   }
+  }
  ],
  "scenes": [
-  {"id": "o1", "type": "custom", "component": "yawn-open", "seconds": 15.5, "music": "play",
-   "sfx": [{"at": 0.4, "s": "thud"}, {"at": 6.0, "s": "whoosh"}, {"at": 8.6, "s": "down"}, {"at": 11.8, "s": "up"}, {"at": 13.2, "s": "ding"}],
+  {
+   "id": "o1",
+   "type": "custom",
+   "component": "yawn-open",
+   "seconds": 15.5,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.4,
+     "s": "thud"
+    },
+    {
+     "at": 6.0,
+     "s": "whoosh"
+    },
+    {
+     "at": 8.6,
+     "s": "down"
+    },
+    {
+     "at": 11.8,
+     "s": "up"
+    },
+    {
+     "at": 13.2,
+     "s": "ding"
+    }
+   ],
    "lines": [
-    {"en": "Rule for this video: don't yawn.", "de": "Eine Regel für dieses Video: Nicht gähnen.", "tr": "Bu videonun tek kuralı var: Esnemek yok.", "at": 0.3},
-    {"en": "Moti is sure he can do it.", "de": "Moti ist sicher, dass er das schafft.", "tr": "Moti bunu başaracağından emin.", "at": 3.2},
-    {"en": "His shadow has other plans.", "de": "Sein Schatten hat andere Pläne.", "tr": "Gölgesinin ise başka planları var.", "at": 5.8},
-    {"en": "Mouth wide, eyes shut, arms up.", "de": "Mund weit auf, Augen zu, Arme hoch.", "tr": "Ağız kocaman, gözler kapalı, kollar havada.", "at": 8.4},
-    {"en": "And there it goes. Moti caught it.", "de": "Und schon ist es passiert. Angesteckt.", "tr": "Ve oldu. Moti'ye de bulaştı.", "at": 11.5}
-   ]},
-  {"id": "q1", "type": "question", "bg": "plum", "music": "think", "pose": "think",
-   "text": {"en": "Why is yawning contagious?", "de": "Warum ist Gähnen ansteckend?"},
+    {
+     "en": "Rule for this video: don't yawn.",
+     "de": "Eine Regel für dieses Video: Nicht gähnen.",
+     "tr": "Bu videonun tek kuralı var: Esnemek yok.",
+     "at": 0.3
+    },
+    {
+     "en": "Moti is sure he can do it.",
+     "de": "Moti ist sicher, dass er das schafft.",
+     "tr": "Moti bunu başaracağından emin.",
+     "at": 3.2
+    },
+    {
+     "en": "His shadow has other plans.",
+     "de": "Sein Schatten hat andere Pläne.",
+     "tr": "Gölgesinin ise başka planları var.",
+     "at": 5.8
+    },
+    {
+     "en": "Mouth wide, eyes shut, arms up.",
+     "de": "Mund weit auf, Augen zu, Arme hoch.",
+     "tr": "Ağız kocaman, gözler kapalı, kollar havada.",
+     "at": 8.4
+    },
+    {
+     "en": "And there it goes. Moti caught it.",
+     "de": "Und schon ist es passiert. Angesteckt.",
+     "tr": "Ve oldu. Moti'ye de bulaştı.",
+     "at": 11.5
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "type": "question",
+   "bg": "plum",
+   "music": "think",
+   "pose": "think",
+   "text": {
+    "en": "Why is yawning contagious?",
+    "de": "Warum ist Gähnen ansteckend?"
+   },
    "lines": [
-    {"en": "How can someone else's yawn take over your face?", "de": "Wie kann ein fremdes Gähnen dein Gesicht übernehmen?", "tr": "Başkasının esnemesi nasıl oluyor da senin yüzünü ele geçiriyor?"},
-    {"en": "Did you just yawn? Or are you fighting one right now?", "de": "Hast du gerade gegähnt? Oder kämpfst du noch dagegen?", "tr": "Sen de esnedin mi? Yoksa şu an kendini mi tutuyorsun?"}
-   ]},
-  {"id": "v1", "type": "bars", "bg": "sand", "music": "play", "unit": "%", "max": 100,
-   "title": {"en": "WHO YAWNED IN FIVE MINUTES?", "de": "WER GÄHNTE IN FÜNF MINUTEN?"},
+    {
+     "en": "How can someone else's yawn take over your face?",
+     "de": "Wie kann ein fremdes Gähnen dein Gesicht übernehmen?",
+     "tr": "Başkasının esnemesi nasıl oluyor da senin yüzünü ele geçiriyor?"
+    },
+    {
+     "en": "Did you just yawn? Or are you fighting one right now?",
+     "de": "Hast du gerade gegähnt? Oder kämpfst du noch dagegen?",
+     "tr": "Sen de esnedin mi? Yoksa şu an kendini mi tutuyorsun?"
+    }
+   ]
+  },
+  {
+   "id": "v1",
+   "type": "bars",
+   "bg": "sand",
+   "music": "play",
+   "unit": "%",
+   "max": 100,
+   "title": {
+    "en": "WHO YAWNED IN FIVE MINUTES?",
+    "de": "WER GÄHNTE IN FÜNF MINUTEN?"
+   },
    "source": "Provine, American Scientist 2005",
    "items": [
-    {"icon": "yawn", "name": {"en": "Watching yawns", "de": "Gähnen gesehen"}, "value": 55, "on": 1, "hot": true},
-    {"icon": "laugh", "name": {"en": "Watching smiles", "de": "Lächeln gesehen"}, "value": 21, "on": 2}
+    {
+     "icon": "yawn",
+     "name": {
+      "en": "Watching yawns",
+      "de": "Gähnen gesehen"
+     },
+     "value": 55,
+     "on": 1,
+     "hot": true
+    },
+    {
+     "icon": "laugh",
+     "name": {
+      "en": "Watching smiles",
+      "de": "Lächeln gesehen"
+     },
+     "value": 21,
+     "on": 2
+    }
    ],
    "lines": [
-    {"en": "That it spreads is easy to test.", "de": "Dass es ansteckt, lässt sich leicht testen.", "tr": "Bulaştığını test etmek kolay."},
-    {"en": "People watched a man yawn for five minutes. Fifty-five percent yawned.", "de": "Leute sahen fünf Minuten lang einen Mann gähnen. Fünfundfünfzig Prozent gähnten mit.", "tr": "İnsanlar beş dakika boyunca esneyen bir adamı izledi. Yüzde 55'i esnedi."},
-    {"en": "When the man only smiled, it was twenty-one percent.", "de": "Lächelte der Mann nur, waren es einundzwanzig Prozent.", "tr": "Adam yalnızca gülümsediğinde bu oran yüzde 21'di."}
-   ]},
-  {"id": "r1", "type": "custom", "component": "yawn-resist", "seconds": 21, "music": "think",
-   "sfx": [{"at": 0.5, "s": "whoosh"}, {"at": 5.6, "s": "tick"}, {"at": 8.0, "s": "tick"}, {"at": 11.5, "s": "up"}, {"at": 16.2, "s": "pop"}],
+    {
+     "en": "That it spreads is easy to test.",
+     "de": "Dass es ansteckt, lässt sich leicht testen.",
+     "tr": "Bulaştığını test etmek kolay."
+    },
+    {
+     "en": "People watched a man yawn for five minutes. Fifty-five percent yawned.",
+     "de": "Leute sahen fünf Minuten lang einen Mann gähnen. Fünfundfünfzig Prozent gähnten mit.",
+     "tr": "İnsanlar beş dakika boyunca esneyen bir adamı izledi. Yüzde 55'i esnedi."
+    },
+    {
+     "en": "When the man only smiled, it was twenty-one percent.",
+     "de": "Lächelte der Mann nur, waren es einundzwanzig Prozent.",
+     "tr": "Adam yalnızca gülümsediğinde bu oran yüzde 21'di."
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "type": "custom",
+   "component": "yawn-resist",
+   "seconds": 21,
+   "music": "think",
+   "sfx": [
+    {
+     "at": 0.5,
+     "s": "whoosh"
+    },
+    {
+     "at": 5.6,
+     "s": "tick"
+    },
+    {
+     "at": 8.0,
+     "s": "tick"
+    },
+    {
+     "at": 11.5,
+     "s": "up"
+    },
+    {
+     "at": 16.2,
+     "s": "pop"
+    }
+   ],
    "lines": [
-    {"en": "In Nottingham, thirty-six adults watched videos of people yawning.", "de": "In Nottingham sahen sechsunddreißig Erwachsene Videos von Gähnenden.", "tr": "Nottingham'da 36 yetişkin, esneyen insanların videolarını izledi.", "at": 0.3},
-    {"en": "Sometimes they were told: go ahead. Sometimes: hold it in.", "de": "Mal hieß es: Nur zu. Mal: Halt es zurück.", "tr": "Bazen onlara “serbestsin”, bazen de “kendini tut” dendi.", "at": 5.4},
-    {"en": "Holding back did something odd. The urge to yawn grew.", "de": "Das Zurückhalten tat etwas Seltsames: Der Drang wuchs.", "tr": "Tutmak tuhaf bir şey yaptı: Esneme isteği arttı.", "at": 10.6},
-    {"en": "Some yawns came out squashed, but people stayed just as catchable.", "de": "Manche Gähner wurden erstickt, anfällig blieben die Leute genauso.", "tr": "Bazı esnemeler bastırılmış çıktı ama insanlar aynı kolaylıkla kapmaya devam etti.", "at": 15.6}
-   ]},
-  {"id": "b1", "type": "brain", "bg": "teal", "region": "move", "music": "think", "on": 0, "add": 0.6,
-   "label": {"en": "MOVEMENT AREA", "de": "BEWEGUNGSZENTRUM"}, "source": "Brown et al., Current Biology 2017",
+    {
+     "en": "In Nottingham, thirty-six adults watched videos of people yawning.",
+     "de": "In Nottingham sahen sechsunddreißig Erwachsene Videos von Gähnenden.",
+     "tr": "Nottingham'da 36 yetişkin, esneyen insanların videolarını izledi.",
+     "at": 0.3
+    },
+    {
+     "en": "Sometimes they were told: go ahead. Sometimes: hold it in.",
+     "de": "Mal hieß es: Nur zu. Mal: Halt es zurück.",
+     "tr": "Bazen onlara “serbestsin”, bazen de “kendini tut” dendi.",
+     "at": 5.4
+    },
+    {
+     "en": "Holding back did something odd. The urge to yawn grew.",
+     "de": "Das Zurückhalten tat etwas Seltsames: Der Drang wuchs.",
+     "tr": "Tutmak tuhaf bir şey yaptı: Esneme isteği arttı.",
+     "at": 10.6
+    },
+    {
+     "en": "Some yawns came out squashed, but people stayed just as catchable.",
+     "de": "Manche Gähner wurden erstickt, anfällig blieben die Leute genauso.",
+     "tr": "Bazı esnemeler bastırılmış çıktı ama insanlar aynı kolaylıkla kapmaya devam etti.",
+     "at": 15.6
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "brain",
+   "bg": "teal",
+   "region": "move",
+   "music": "think",
+   "on": 0,
+   "add": 0.6,
+   "label": {
+    "en": "MOVEMENT AREA",
+    "de": "BEWEGUNGSZENTRUM"
+   },
+   "source": "Brown et al., Current Biology 2017",
    "lines": [
-    {"en": "Then they measured the brain area that drives your muscles.", "de": "Dann maßen sie das Hirnareal, das deine Muskeln steuert.", "tr": "Sonra beynin kaslarını yöneten bölgesini ölçtüler."},
-    {"en": "The more excitable it was, the more a person tended to catch yawns.", "de": "Je erregbarer es war, desto eher steckte sich jemand an.", "tr": "Bu bölge ne kadar kolay uyarılıyorsa, kişi esnemeyi o kadar kolay kapıyordu."}
-   ]},
-  {"id": "h1", "type": "chain", "bg": "navy", "music": "play",
-   "title": {"en": "THE COPY REFLEX", "de": "DER NACHMACH-REFLEX"},
+    {
+     "en": "Then they measured the brain area that drives your muscles.",
+     "de": "Dann maßen sie das Hirnareal, das deine Muskeln steuert.",
+     "tr": "Sonra beynin kaslarını yöneten bölgesini ölçtüler."
+    },
+    {
+     "en": "The more excitable it was, the more a person tended to catch yawns.",
+     "de": "Je erregbarer es war, desto eher steckte sich jemand an.",
+     "tr": "Bu bölge ne kadar kolay uyarılıyorsa, kişi esnemeyi o kadar kolay kapıyordu."
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "type": "chain",
+   "bg": "navy",
+   "music": "play",
+   "title": {
+    "en": "THE COPY REFLEX",
+    "de": "DER NACHMACH-REFLEX"
+   },
    "items": [
-    {"icon": "eye", "name": {"en": "You see a yawn", "de": "Du siehst ein Gähnen"}, "on": 0},
-    {"icon": "brain", "name": {"en": "Movement area", "de": "Bewegungszentrum"}, "on": 1},
-    {"icon": "yawn", "name": {"en": "Your yawn", "de": "Du gähnst"}, "on": 2}
+    {
+     "icon": "eye",
+     "name": {
+      "en": "You see a yawn",
+      "de": "Du siehst ein Gähnen"
+     },
+     "on": 0
+    },
+    {
+     "icon": "brain",
+     "name": {
+      "en": "Movement area",
+      "de": "Bewegungszentrum"
+     },
+     "on": 1
+    },
+    {
+     "icon": "yawn",
+     "name": {
+      "en": "Your yawn",
+      "de": "Du gähnst"
+     },
+     "on": 2
+    }
    ],
    "lines": [
-    {"en": "So here is one likely answer. You see a yawn.", "de": "Eine wahrscheinliche Antwort: Du siehst ein Gähnen.", "tr": "Muhtemel cevap şu: Bir esneme görüyorsun."},
-    {"en": "That nudges your movement system to make the same one.", "de": "Das stupst dein Bewegungssystem an, dasselbe zu tun.", "tr": "Bu, hareket sistemini aynısını yapmaya dürtüyor."},
-    {"en": "Nobody decides to copy. It happens almost like a reflex.", "de": "Niemand beschließt das. Es passiert fast wie ein Reflex.", "tr": "Kimse taklit etmeye karar vermiyor. Neredeyse refleks gibi oluyor."}
-   ]},
-  {"id": "m1", "type": "moti", "set": "lab", "shadow": "eyes", "music": "tense",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 1, "pose": "yawn"}, {"on": 2, "pose": "think"}],
-   "show": [{"on": 0, "icon": "bolt", "label": {"en": "gentle current", "de": "sanfter Strom"}}, {"on": 2, "icon": "question", "label": {"en": "what for?", "de": "wozu?"}}],
+    {
+     "en": "So here is one likely answer. You see a yawn.",
+     "de": "Eine wahrscheinliche Antwort: Du siehst ein Gähnen.",
+     "tr": "Muhtemel cevap şu: Bir esneme görüyorsun."
+    },
+    {
+     "en": "That nudges your movement system to make the same one.",
+     "de": "Das stupst dein Bewegungssystem an, dasselbe zu tun.",
+     "tr": "Bu, hareket sistemini aynısını yapmaya dürtüyor."
+    },
+    {
+     "en": "Nobody decides to copy. It happens almost like a reflex.",
+     "de": "Niemand beschließt das. Es passiert fast wie ein Reflex.",
+     "tr": "Kimse taklit etmeye karar vermiyor. Neredeyse refleks gibi oluyor."
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "moti",
+   "set": "lab",
+   "shadow": "eyes",
+   "music": "tense",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 1,
+     "pose": "yawn"
+    },
+    {
+     "on": 2,
+     "pose": "think"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "bolt",
+     "label": {
+      "en": "gentle current",
+      "de": "sanfter Strom"
+     }
+    },
+    {
+     "on": 2,
+     "icon": "question",
+     "label": {
+      "en": "what for?",
+      "de": "wozu?"
+     }
+    }
+   ],
    "lines": [
-    {"en": "They even turned that area up with a gentle electric current.", "de": "Sie drehten das Areal sogar mit sanftem Strom auf.", "tr": "Hatta o bölgeyi hafif bir elektrik akımıyla daha da uyarılır hâle getirdiler."},
-    {"en": "And the urge to yawn rose with it.", "de": "Und der Gähndrang stieg mit.", "tr": "Esneme isteği de onunla birlikte yükseldi."},
-    {"en": "That shows how it can happen. But what is it good for?", "de": "Das zeigt, wie es geht. Aber wozu ist es gut?", "tr": "Bu “nasıl” olduğunu gösteriyor. Peki ne işe yarıyor?"}
-   ]},
-  {"id": "k1", "type": "focus", "bg": "navy", "music": "play", "hot": 1, "add": 0.4,
-   "icons": ["eye", "ear", "book", "brain", "person", "phone"], "highlight": "yawn",
-   "label": {"en": "WHAT CAN SET IT OFF?", "de": "WAS LÖST ES AUS?"},
+    {
+     "en": "They even turned that area up with a gentle electric current.",
+     "de": "Sie drehten das Areal sogar mit sanftem Strom auf.",
+     "tr": "Hatta o bölgeyi hafif bir elektrik akımıyla daha da uyarılır hâle getirdiler."
+    },
+    {
+     "en": "And the urge to yawn rose with it.",
+     "de": "Und der Gähndrang stieg mit.",
+     "tr": "Esneme isteği de onunla birlikte yükseldi."
+    },
+    {
+     "en": "That shows how it can happen. But what is it good for?",
+     "de": "Das zeigt, wie es geht. Aber wozu ist es gut?",
+     "tr": "Bu “nasıl” olduğunu gösteriyor. Peki ne işe yarıyor?"
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "type": "focus",
+   "bg": "navy",
+   "music": "play",
+   "hot": 1,
+   "add": 0.4,
+   "icons": [
+    "eye",
+    "ear",
+    "book",
+    "brain",
+    "person",
+    "phone"
+   ],
+   "highlight": "yawn",
+   "label": {
+    "en": "WHAT CAN SET IT OFF?",
+    "de": "WAS LÖST ES AUS?"
+   },
    "lines": [
-    {"en": "First, what can set it off? More than you might think.", "de": "Erst mal: Was löst es aus? Mehr, als du denkst.", "tr": "Önce şuna bakalım: Onu ne tetikler? Sandığından fazlası."},
-    {"en": "Seeing it, hearing it, reading about it, even thinking about it.", "de": "Sehen, hören, darüber lesen, sogar daran denken.", "tr": "Görmek, duymak, hakkında okumak, hatta sadece düşünmek."}
-   ]},
-  {"id": "v2", "type": "bars", "bg": "sand", "music": "play", "unit": "%", "max": 100,
-   "title": {"en": "YAWNED WHILE READING", "de": "BEIM LESEN GEGÄHNT"},
+    {
+     "en": "First, what can set it off? More than you might think.",
+     "de": "Erst mal: Was löst es aus? Mehr, als du denkst.",
+     "tr": "Önce şuna bakalım: Onu ne tetikler? Sandığından fazlası."
+    },
+    {
+     "en": "Seeing it, hearing it, reading about it, even thinking about it.",
+     "de": "Sehen, hören, darüber lesen, sogar daran denken.",
+     "tr": "Görmek, duymak, hakkında okumak, hatta sadece düşünmek."
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "type": "bars",
+   "bg": "sand",
+   "music": "play",
+   "unit": "%",
+   "max": 100,
+   "title": {
+    "en": "YAWNED WHILE READING",
+    "de": "BEIM LESEN GEGÄHNT"
+   },
    "source": "Provine, American Scientist 2005",
    "items": [
-    {"icon": "yawn", "name": {"en": "A text on yawning", "de": "Text übers Gähnen"}, "value": 30, "on": 1, "hot": true},
-    {"icon": "book", "name": {"en": "A text on hiccups", "de": "Text über Schluckauf"}, "value": 11, "on": 2}
+    {
+     "icon": "yawn",
+     "name": {
+      "en": "A text on yawning",
+      "de": "Text übers Gähnen"
+     },
+     "value": 30,
+     "on": 1,
+     "hot": true
+    },
+    {
+     "icon": "book",
+     "name": {
+      "en": "A text on hiccups",
+      "de": "Text über Schluckauf"
+     },
+     "value": 11,
+     "on": 2
+    }
    ],
    "lines": [
-    {"en": "In another test, people simply read for five minutes.", "de": "In einem anderen Test lasen Leute einfach fünf Minuten.", "tr": "Başka bir testte insanlar sadece beş dakika okudu."},
-    {"en": "With a text about yawning, thirty percent reported a yawn.", "de": "Beim Text übers Gähnen meldeten dreißig Prozent ein Gähnen.", "tr": "Esnemeyle ilgili yazı okuyanların yüzde 30'u esnediğini söyledi."},
-    {"en": "With a text about hiccups, only eleven percent.", "de": "Beim Text über Schluckauf nur elf Prozent.", "tr": "Hıçkırık yazısı okuyanlarda ise yalnızca yüzde 11'i."}
-   ]},
-  {"id": "m2", "type": "moti", "set": "night", "shadow": "copy", "music": "warm",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 2, "pose": "yawn"}],
-   "show": [{"on": 0, "icon": "ear", "label": {"en": "heard only", "de": "nur gehört"}}, {"on": 2, "icon": "heart", "label": {"en": "close people", "de": "Nahestehende"}}],
-   "lines": [
-    {"en": "Your ears alone can catch it.", "de": "Sogar deine Ohren allein fangen es ein.", "tr": "Yalnızca kulakların bile kapabilir."},
-    {"en": "Researchers tracked yawns that people could hear but not see.", "de": "Forschende verfolgten Gähner, die man hörte, aber nicht sah.", "tr": "Araştırmacılar, görülmeyip yalnızca duyulan esnemeleri takip etti."},
-    {"en": "Those spread too, most between friends and family.", "de": "Auch die steckten an, am meisten unter Freunden und Familie.", "tr": "Onlar da bulaştı; en çok da arkadaşlar ve aile arasında."}
-   ]},
-  {"id": "w1", "type": "custom", "component": "yawn-faces", "seconds": 23, "music": "play",
-   "sfx": [{"at": 0.4, "s": "whoosh"}, {"at": 5.0, "s": "pop"}, {"at": 7.8, "s": "tick"}, {"at": 10.4, "s": "ding"}, {"at": 13.2, "s": "tick"}, {"at": 15.6, "s": "down"}, {"at": 18.8, "s": "pop"}],
-   "lines": [
-    {"en": "So which part of a yawning face does the job?", "de": "Welcher Teil eines gähnenden Gesichts steckt eigentlich an?", "tr": "Peki esneyen yüzün hangi kısmı bu işi yapıyor?", "at": 0.3},
-    {"en": "The huge open mouth, surely.", "de": "Sicher der riesige offene Mund.", "tr": "Tabii ki kocaman açılan ağız, değil mi?", "at": 4.6},
-    {"en": "A researcher hid the mouth. People yawned just as much.", "de": "Ein Forscher verdeckte den Mund. Die Leute gähnten genauso oft.", "tr": "Bir araştırmacı ağzı gizledi. İnsanlar yine aynı oranda esnedi.", "at": 7.4},
-    {"en": "Then he showed the mouth alone. It did no better than a smile.", "de": "Dann zeigte er nur den Mund. Er wirkte nicht besser als ein Lächeln.", "tr": "Sonra yalnızca ağzı gösterdi. Bir gülümsemeden daha etkili değildi.", "at": 12.6},
-    {"en": "So a hand over your mouth is polite, but it won't stop the spread.", "de": "Die Hand vor dem Mund ist höflich, stoppt die Ansteckung aber nicht.", "tr": "Yani ağzını elinle kapatmak kibar bir hareket ama bulaşmayı durdurmaz.", "at": 18.0}
-   ]},
-  {"id": "m3", "type": "moti", "set": "room", "shadow": "eyes", "music": "play",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 1, "pose": "surprised"}, {"on": 2, "pose": "shrug"}],
-   "show": [{"on": 0, "icon": "rotate", "label": {"en": "upside down", "de": "kopfüber"}}, {"on": 1, "icon": "photo", "label": {"en": "a still photo", "de": "ein Foto"}}],
-   "lines": [
-    {"en": "A yawn video works upside down or sideways too.", "de": "Ein Gähnvideo wirkt auch kopfüber oder seitwärts.", "tr": "Esneme videosu baş aşağı ya da yan çevrilince de etkili."},
-    {"en": "Even a frozen picture of someone in mid-yawn does it.", "de": "Sogar ein Standbild mitten im Gähnen reicht.", "tr": "Esnemenin ortasında dondurulmuş tek bir kare bile yetiyor."},
-    {"en": "Your yawn detector is not fussy.", "de": "Dein Gähn-Detektor ist nicht wählerisch.", "tr": "İçindeki esneme dedektörü hiç seçici değil."}
-   ]},
-  {"id": "p1", "type": "compare", "bg": "teal", "music": "tense",
-   "title": {"en": "WHAT SWITCHES IT OFF?", "de": "WAS SCHALTET ES AB?"},
-   "items": [
-    {"icon": "person", "name": {"en": "Unwatched", "de": "Unbeobachtet"}, "sub": {"en": "no one looking", "de": "keiner schaut"}, "on": 0, "mark": "check", "markText": {"en": "yawns flow", "de": "es wird gegähnt"}},
-    {"icon": "eye", "name": {"en": "Watched", "de": "Beobachtet"}, "sub": {"en": "cameras on", "de": "Kameras an"}, "on": 0, "add": 1.2, "mark": "cross", "markText": {"en": "hardly a yawn", "de": "kaum Gähnen"}}
+    {
+     "en": "In another test, people simply read for five minutes.",
+     "de": "In einem anderen Test lasen Leute einfach fünf Minuten.",
+     "tr": "Başka bir testte insanlar sadece beş dakika okudu."
+    },
+    {
+     "en": "With a text about yawning, thirty percent reported a yawn.",
+     "de": "Beim Text übers Gähnen meldeten dreißig Prozent ein Gähnen.",
+     "tr": "Esnemeyle ilgili yazı okuyanların yüzde 30'u esnediğini söyledi."
+    },
+    {
+     "en": "With a text about hiccups, only eleven percent.",
+     "de": "Beim Text über Schluckauf nur elf Prozent.",
+     "tr": "Hıçkırık yazısı okuyanlarda ise yalnızca yüzde 11'i."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "type": "moti",
+   "set": "night",
+   "shadow": "copy",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 2,
+     "pose": "yawn"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "ear",
+     "label": {
+      "en": "heard only",
+      "de": "nur gehört"
+     }
+    },
+    {
+     "on": 2,
+     "icon": "heart",
+     "label": {
+      "en": "close people",
+      "de": "Nahestehende"
+     }
+    }
    ],
    "lines": [
-    {"en": "One thing can switch it off: the feeling of being watched.", "de": "Eines kann es abschalten: das Gefühl, beobachtet zu werden.", "tr": "Bir şey bunu kapatabiliyor: izlendiğini hissetmek."},
-    {"en": "A television crew once filmed students in a yawning demonstration.", "de": "Ein Fernsehteam filmte einmal Studierende bei einem Gähnversuch.", "tr": "Bir keresinde bir televizyon ekibi, esneme deneyindeki öğrencileri filme aldı."},
-    {"en": "With the cameras rolling, the yawns almost vanished.", "de": "Sobald die Kameras liefen, verschwand das Gähnen fast.", "tr": "Kameralar çalışırken esnemeler neredeyse yok oldu."},
-    {"en": "Even eager volunteers stopped, without meaning to.", "de": "Selbst eifrige Freiwillige hörten auf, ganz ohne Absicht.", "tr": "Hevesli gönüllüler bile, hiç istemeden esnemeyi kesti."}
-   ]},
-  {"id": "k2", "type": "focus", "bg": "teal", "music": "play", "hot": 2, "add": 0.3,
-   "icons": ["dog", "lion", "bird", "ape", "rat", "person"], "highlight": "fish",
-   "label": {"en": "AN OLD MOVE", "de": "EINE ALTE BEWEGUNG"},
+    {
+     "en": "Your ears alone can catch it.",
+     "de": "Sogar deine Ohren allein fangen es ein.",
+     "tr": "Yalnızca kulakların bile kapabilir."
+    },
+    {
+     "en": "Researchers tracked yawns that people could hear but not see.",
+     "de": "Forschende verfolgten Gähner, die man hörte, aber nicht sah.",
+     "tr": "Araştırmacılar, görülmeyip yalnızca duyulan esnemeleri takip etti."
+    },
+    {
+     "en": "Those spread too, most between friends and family.",
+     "de": "Auch die steckten an, am meisten unter Freunden und Familie.",
+     "tr": "Onlar da bulaştı; en çok da arkadaşlar ve aile arasında."
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "custom",
+   "component": "yawn-faces",
+   "seconds": 23,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.4,
+     "s": "whoosh"
+    },
+    {
+     "at": 5.0,
+     "s": "pop"
+    },
+    {
+     "at": 7.8,
+     "s": "tick"
+    },
+    {
+     "at": 10.4,
+     "s": "ding"
+    },
+    {
+     "at": 13.2,
+     "s": "tick"
+    },
+    {
+     "at": 15.6,
+     "s": "down"
+    },
+    {
+     "at": 18.8,
+     "s": "pop"
+    }
+   ],
    "lines": [
-    {"en": "Here's how old this move is.", "de": "So alt ist diese Bewegung:", "tr": "Bu hareketin ne kadar eski olduğuna bak."},
-    {"en": "Mammals yawn. Birds yawn.", "de": "Säugetiere gähnen. Vögel gähnen.", "tr": "Memeliler esniyor. Kuşlar esniyor."},
-    {"en": "Even fish, turtles and crocodiles do it.", "de": "Sogar Fische, Schildkröten und Krokodile tun es.", "tr": "Balıklar, kaplumbağalar ve timsahlar bile."}
-   ]},
-  {"id": "q2", "type": "question", "bg": "navy", "music": "think", "pose": "shrug",
-   "text": {"en": "Why yawn at all?", "de": "Wozu überhaupt gähnen?"},
+    {
+     "en": "So which part of a yawning face does the job?",
+     "de": "Welcher Teil eines gähnenden Gesichts steckt eigentlich an?",
+     "tr": "Peki esneyen yüzün hangi kısmı bu işi yapıyor?",
+     "at": 0.3
+    },
+    {
+     "en": "The huge open mouth, surely.",
+     "de": "Sicher der riesige offene Mund.",
+     "tr": "Tabii ki kocaman açılan ağız, değil mi?",
+     "at": 4.6
+    },
+    {
+     "en": "A researcher hid the mouth. People yawned just as much.",
+     "de": "Ein Forscher verdeckte den Mund. Die Leute gähnten genauso oft.",
+     "tr": "Bir araştırmacı ağzı gizledi. İnsanlar yine aynı oranda esnedi.",
+     "at": 7.4
+    },
+    {
+     "en": "Then he showed the mouth alone. It did no better than a smile.",
+     "de": "Dann zeigte er nur den Mund. Er wirkte nicht besser als ein Lächeln.",
+     "tr": "Sonra yalnızca ağzı gösterdi. Bir gülümsemeden daha etkili değildi.",
+     "at": 12.6
+    },
+    {
+     "en": "So a hand over your mouth is polite, but it won't stop the spread.",
+     "de": "Die Hand vor dem Mund ist höflich, stoppt die Ansteckung aber nicht.",
+     "tr": "Yani ağzını elinle kapatmak kibar bir hareket ama bulaşmayı durdurmaz.",
+     "at": 18.0
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 1,
+     "pose": "surprised"
+    },
+    {
+     "on": 2,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "rotate",
+     "label": {
+      "en": "upside down",
+      "de": "kopfüber"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "photo",
+     "label": {
+      "en": "a still photo",
+      "de": "ein Foto"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Why does anyone yawn in the first place?", "de": "Warum gähnt man überhaupt?", "tr": "Peki insan en başta neden esner?"}
-   ]},
-  {"id": "y1", "type": "custom", "component": "yawn-six", "seconds": 17.5, "music": "play",
-   "sfx": [{"at": 0.6, "s": "tick"}, {"at": 4.4, "s": "up"}, {"at": 9.4, "s": "whoosh"}, {"at": 14.0, "s": "pop"}],
-   "lines": [
-    {"en": "One yawn lasts about six seconds.", "de": "Ein Gähnen dauert etwa sechs Sekunden.", "tr": "Bir esneme yaklaşık altı saniye sürer.", "at": 0.4},
-    {"en": "Once it gets going, it runs to the end. There are no half yawns.", "de": "Einmal begonnen, läuft es durch. Halbe Gähner gibt es nicht.", "tr": "Bir başladı mı sonuna kadar gider. Yarım esneme diye bir şey yok.", "at": 4.0},
-    {"en": "Jaws wide, a long breath in, a shorter breath out.", "de": "Kiefer weit auf, lang einatmen, kürzer ausatmen.", "tr": "Ağız kocaman açılır, uzun bir nefes alınır, daha kısa bir nefes verilir.", "at": 9.2},
-    {"en": "So it must be about getting more oxygen, right?", "de": "Also geht es um mehr Sauerstoff, oder?", "tr": "Demek ki mesele daha fazla oksijen almak, değil mi?", "at": 13.6}
-   ]},
-  {"id": "x1", "type": "compare", "bg": "navy", "music": "tense",
-   "title": {"en": "THE OXYGEN TEST", "de": "DER SAUERSTOFF-TEST"},
+    {
+     "en": "A yawn video works upside down or sideways too.",
+     "de": "Ein Gähnvideo wirkt auch kopfüber oder seitwärts.",
+     "tr": "Esneme videosu baş aşağı ya da yan çevrilince de etkili."
+    },
+    {
+     "en": "Even a frozen picture of someone in mid-yawn does it.",
+     "de": "Sogar ein Standbild mitten im Gähnen reicht.",
+     "tr": "Esnemenin ortasında dondurulmuş tek bir kare bile yetiyor."
+    },
+    {
+     "en": "Your yawn detector is not fussy.",
+     "de": "Dein Gähn-Detektor ist nicht wählerisch.",
+     "tr": "İçindeki esneme dedektörü hiç seçici değil."
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "compare",
+   "bg": "teal",
+   "music": "tense",
+   "title": {
+    "en": "WHAT SWITCHES IT OFF?",
+    "de": "WAS SCHALTET ES AB?"
+   },
    "items": [
-    {"icon": "wind", "name": {"en": "Pure oxygen", "de": "Reiner Sauerstoff"}, "sub": {"en": "to breathe", "de": "zum Atmen"}, "on": 0, "mark": "cross", "markText": {"en": "same yawning", "de": "gleich viel Gähnen"}},
-    {"icon": "flask", "name": {"en": "Extra CO₂", "de": "Mehr CO₂"}, "sub": {"en": "carbon dioxide", "de": "Kohlendioxid"}, "on": 1, "mark": "cross", "markText": {"en": "same yawning", "de": "gleich viel Gähnen"}}
+    {
+     "icon": "person",
+     "name": {
+      "en": "Unwatched",
+      "de": "Unbeobachtet"
+     },
+     "sub": {
+      "en": "no one looking",
+      "de": "keiner schaut"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "yawns flow",
+      "de": "es wird gegähnt"
+     }
+    },
+    {
+     "icon": "eye",
+     "name": {
+      "en": "Watched",
+      "de": "Beobachtet"
+     },
+     "sub": {
+      "en": "cameras on",
+      "de": "Kameras an"
+     },
+     "on": 0,
+     "add": 1.2,
+     "mark": "cross",
+     "markText": {
+      "en": "hardly a yawn",
+      "de": "kaum Gähnen"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "One thing can switch it off: the feeling of being watched.",
+     "de": "Eines kann es abschalten: das Gefühl, beobachtet zu werden.",
+     "tr": "Bir şey bunu kapatabiliyor: izlendiğini hissetmek."
+    },
+    {
+     "en": "A television crew once filmed students in a yawning demonstration.",
+     "de": "Ein Fernsehteam filmte einmal Studierende bei einem Gähnversuch.",
+     "tr": "Bir keresinde bir televizyon ekibi, esneme deneyindeki öğrencileri filme aldı."
+    },
+    {
+     "en": "With the cameras rolling, the yawns almost vanished.",
+     "de": "Sobald die Kameras liefen, verschwand das Gähnen fast.",
+     "tr": "Kameralar çalışırken esnemeler neredeyse yok oldu."
+    },
+    {
+     "en": "Even eager volunteers stopped, without meaning to.",
+     "de": "Selbst eifrige Freiwillige hörten auf, ganz ohne Absicht.",
+     "tr": "Hevesli gönüllüler bile, hiç istemeden esnemeyi kesti."
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "type": "focus",
+   "bg": "teal",
+   "music": "play",
+   "hot": 2,
+   "add": 0.3,
+   "icons": [
+    "dog",
+    "lion",
+    "bird",
+    "ape",
+    "rat",
+    "person"
+   ],
+   "highlight": "fish",
+   "label": {
+    "en": "AN OLD MOVE",
+    "de": "EINE ALTE BEWEGUNG"
+   },
+   "lines": [
+    {
+     "en": "Here's how old this move is.",
+     "de": "So alt ist diese Bewegung:",
+     "tr": "Bu hareketin ne kadar eski olduğuna bak."
+    },
+    {
+     "en": "Mammals yawn. Birds yawn.",
+     "de": "Säugetiere gähnen. Vögel gähnen.",
+     "tr": "Memeliler esniyor. Kuşlar esniyor."
+    },
+    {
+     "en": "Even fish, turtles and crocodiles do it.",
+     "de": "Sogar Fische, Schildkröten und Krokodile tun es.",
+     "tr": "Balıklar, kaplumbağalar ve timsahlar bile."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "question",
+   "bg": "navy",
+   "music": "think",
+   "pose": "shrug",
+   "text": {
+    "en": "Why yawn at all?",
+    "de": "Wozu überhaupt gähnen?"
+   },
+   "lines": [
+    {
+     "en": "Why does anyone yawn in the first place?",
+     "de": "Warum gähnt man überhaupt?",
+     "tr": "Peki insan en başta neden esner?"
+    }
+   ]
+  },
+  {
+   "id": "y1",
+   "type": "custom",
+   "component": "yawn-six",
+   "seconds": 17.5,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "tick"
+    },
+    {
+     "at": 4.4,
+     "s": "up"
+    },
+    {
+     "at": 9.4,
+     "s": "whoosh"
+    },
+    {
+     "at": 14.0,
+     "s": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "en": "One yawn lasts about six seconds.",
+     "de": "Ein Gähnen dauert etwa sechs Sekunden.",
+     "tr": "Bir esneme yaklaşık altı saniye sürer.",
+     "at": 0.4
+    },
+    {
+     "en": "Once it gets going, it runs to the end. There are no half yawns.",
+     "de": "Einmal begonnen, läuft es durch. Halbe Gähner gibt es nicht.",
+     "tr": "Bir başladı mı sonuna kadar gider. Yarım esneme diye bir şey yok.",
+     "at": 4.0
+    },
+    {
+     "en": "Jaws wide, a long breath in, a shorter breath out.",
+     "de": "Kiefer weit auf, lang einatmen, kürzer ausatmen.",
+     "tr": "Ağız kocaman açılır, uzun bir nefes alınır, daha kısa bir nefes verilir.",
+     "at": 9.2
+    },
+    {
+     "en": "So it must be about getting more oxygen, right?",
+     "de": "Also geht es um mehr Sauerstoff, oder?",
+     "tr": "Demek ki mesele daha fazla oksijen almak, değil mi?",
+     "at": 13.6
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "type": "compare",
+   "bg": "navy",
+   "music": "tense",
+   "title": {
+    "en": "THE OXYGEN TEST",
+    "de": "DER SAUERSTOFF-TEST"
+   },
+   "items": [
+    {
+     "icon": "wind",
+     "name": {
+      "en": "Pure oxygen",
+      "de": "Reiner Sauerstoff"
+     },
+     "sub": {
+      "en": "to breathe",
+      "de": "zum Atmen"
+     },
+     "on": 0,
+     "mark": "cross",
+     "markText": {
+      "en": "same yawning",
+      "de": "gleich viel Gähnen"
+     }
+    },
+    {
+     "icon": "flask",
+     "name": {
+      "en": "Extra CO₂",
+      "de": "Mehr CO₂"
+     },
+     "sub": {
+      "en": "carbon dioxide",
+      "de": "Kohlendioxid"
+     },
+     "on": 1,
+     "mark": "cross",
+     "markText": {
+      "en": "same yawning",
+      "de": "gleich viel Gähnen"
+     }
+    }
    ],
    "source": "Provine et al., 1987",
    "lines": [
-    {"en": "That was tested. People who breathed pure oxygen yawned as usual.", "de": "Das wurde getestet. Mit reinem Sauerstoff gähnte man wie sonst.", "tr": "Bu test edildi. Saf oksijen soluyanlar yine her zamanki kadar esnedi."},
-    {"en": "Extra carbon dioxide made no difference either.", "de": "Auch mehr Kohlendioxid änderte nichts.", "tr": "Fazladan karbondioksit de bir fark yaratmadı."},
-    {"en": "Exercise that doubled their breathing didn't change it.", "de": "Sport, der die Atmung verdoppelte, änderte auch nichts.", "tr": "Nefes hızını ikiye katlayan egzersiz de sonucu değiştirmedi."}
-   ]},
-  {"id": "m4", "type": "moti", "set": "room", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "think"}, {"on": 1, "pose": "unimpressed"}, {"on": 2, "pose": "sleepy"}],
-   "show": [{"on": 1, "icon": "tv", "label": {"en": "boredom", "de": "Langeweile"}}, {"on": 2, "icon": "bed", "label": {"en": "sleepiness", "de": "Müdigkeit"}}],
-   "lines": [
-    {"en": "So what does go along with yawning?", "de": "Was geht denn wirklich mit Gähnen einher?", "tr": "Peki esnemeyle gerçekte ne birlikte geliyor?"},
-    {"en": "Boredom. A dull test screen got far more yawns than music videos.", "de": "Langeweile. Vor einem Testbild gähnte man viel öfter als bei Musikvideos.", "tr": "Can sıkıntısı. Sıkıcı bir test ekranı, müzik videolarından çok daha fazla esnetti."},
-    {"en": "And sleepiness, mostly just after waking and before bed.", "de": "Und Müdigkeit, vor allem nach dem Aufwachen und vor dem Schlafen.", "tr": "Bir de uyku: En çok uyandıktan hemen sonra ve yatmadan önce."}
-   ]},
-  {"id": "m7", "type": "moti", "set": "lab", "shadow": "eyes", "music": "play",
-   "acts": [{"on": 0, "pose": "wave"}, {"on": 1, "pose": "scared"}, {"on": 2, "pose": "yawn"}],
-   "show": [{"on": 0, "icon": "bed", "label": {"en": "wake up: stretch", "de": "aufwachen: strecken"}}, {"on": 1, "icon": "wind", "label": {"en": "first jump", "de": "erster Sprung"}}],
-   "lines": [
-    {"en": "After waking, yawns often come with a stretch. Before bed, mostly alone.", "de": "Nach dem Aufwachen mit Strecken, vor dem Schlafen meist ohne.", "tr": "Uyandıktan sonra esnemeye çoğu kez gerinme eşlik eder. Yatmadan önce genelde tek gelir."},
-    {"en": "There are also stories of yawns right before a first parachute jump.", "de": "Es gibt auch Berichte vom Gähnen kurz vor dem ersten Fallschirmsprung.", "tr": "İlk paraşüt atlayışından hemen önce esneyenler de anlatılıyor."},
-    {"en": "Those are only stories, but it is hardly a boring moment.", "de": "Nur Anekdoten, aber langweilig ist dieser Moment wohl kaum.", "tr": "Bunlar sadece anlatılanlar ama o an pek de sıkıcı olmasa gerek."}
-   ]},
-  {"id": "c1", "type": "custom", "component": "yawn-cool", "seconds": 24.5, "music": "think",
-   "sfx": [{"at": 0.6, "s": "up"}, {"at": 5.0, "s": "whoosh"}, {"at": 10.0, "s": "pop"}, {"at": 15.2, "s": "down"}, {"at": 17.6, "s": "up"}, {"at": 20.6, "s": "tick"}],
-   "lines": [
-    {"en": "One idea: a yawn helps cool a warm brain.", "de": "Eine Idee: Gähnen hilft, ein warmes Gehirn zu kühlen.", "tr": "Bir fikre göre esnemek, ısınan beyni serinletmeye yardım ediyor.", "at": 0.3},
-    {"en": "Fresh air, a big jaw stretch, and blood moving through the head.", "de": "Frische Luft, ein gedehnter Kiefer und Blut, das durch den Kopf strömt.", "tr": "Taze hava, gerilen çene ve kafanın içinde hareketlenen kan.", "at": 4.6},
-    {"en": "In a small test, people watched yawns holding a cold pack to their forehead.", "de": "In einem kleinen Test hielten Leute beim Zusehen ein Kühlpack an die Stirn.", "tr": "Küçük bir testte insanlar alınlarına buz torbası tutarak esneme videosu izledi.", "at": 9.6},
-    {"en": "They mostly stopped catching them. With a warm pack, they didn't.", "de": "Sie steckten sich kaum noch an. Mit warmem Pack schon.", "tr": "Neredeyse hiç kapmadılar. Sıcak torbayla ise esnemeye devam ettiler.", "at": 15.0},
-    {"en": "Not everyone is convinced. Scientists still argue about this one.", "de": "Nicht alle sind überzeugt. Darüber wird noch gestritten.", "tr": "Herkes ikna olmuş değil. Bilim insanları bunu hâlâ tartışıyor.", "at": 20.2}
-   ]},
-  {"id": "f1", "type": "fact", "bg": "navy", "music": "think", "value": 101, "pose": "surprised",
-   "label": {"en": "kinds of mammals and birds, yawns timed", "de": "Säugetier- und Vogelarten, Gähnen gemessen"},
-   "source": "Massen et al., Communications Biology 2021",
-   "lines": [
-    {"en": "Researchers timed yawns in a hundred and one kinds of mammals and birds.", "de": "Gemessen wurden Gähner von hunderteins Säugetier- und Vogelarten.", "tr": "Araştırmacılar 101 memeli ve kuş türünde esneme süresini ölçtü."}
-   ]},
-  {"id": "v3", "type": "bars", "bg": "sand", "music": "play", "unit": "s", "max": 5, "decimals": 1,
-   "title": {"en": "HOW LONG IS A YAWN?", "de": "WIE LANG IST EIN GÄHNEN?"},
-   "source": "Massen et al., Communications Biology 2021",
-   "items": [
-    {"icon": "paw", "name": {"en": "Mammal, average brain", "de": "Säugetier, mittleres Hirn"}, "value": 3.4, "on": 1, "hot": true},
-    {"icon": "bird", "name": {"en": "Bird, average brain", "de": "Vogel, mittleres Hirn"}, "value": 1.5, "on": 1}
+    {
+     "en": "That was tested. People who breathed pure oxygen yawned as usual.",
+     "de": "Das wurde getestet. Mit reinem Sauerstoff gähnte man wie sonst.",
+     "tr": "Bu test edildi. Saf oksijen soluyanlar yine her zamanki kadar esnedi."
+    },
+    {
+     "en": "Extra carbon dioxide made no difference either.",
+     "de": "Auch mehr Kohlendioxid änderte nichts.",
+     "tr": "Fazladan karbondioksit de bir fark yaratmadı."
+    },
+    {
+     "en": "Exercise that doubled their breathing didn't change it.",
+     "de": "Sport, der die Atmung verdoppelte, änderte auch nichts.",
+     "tr": "Nefes hızını ikiye katlayan egzersiz de sonucu değiştirmedi."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "think"
+    },
+    {
+     "on": 1,
+     "pose": "unimpressed"
+    },
+    {
+     "on": 2,
+     "pose": "sleepy"
+    }
+   ],
+   "show": [
+    {
+     "on": 1,
+     "icon": "tv",
+     "label": {
+      "en": "boredom",
+      "de": "Langeweile"
+     }
+    },
+    {
+     "on": 2,
+     "icon": "bed",
+     "label": {
+      "en": "sleepiness",
+      "de": "Müdigkeit"
+     }
+    }
    ],
    "lines": [
-    {"en": "There is another clue. Animals with bigger brains yawn longer.", "de": "Noch ein Hinweis: Tiere mit größerem Gehirn gähnen länger.", "tr": "Bir ipucu daha var: Büyük beyinli hayvanlar daha uzun esniyor."},
-{"en": "An average mammal yawns over twice as long as an average bird.", "de": "Ein typischer Säuger gähnt mehr als doppelt so lang wie ein Vogel.", "tr": "Ortalama bir memeli, ortalama bir kuştan iki kattan uzun esniyor."}
-   ]},
-  {"id": "h2", "type": "chain", "bg": "teal", "music": "warm",
-   "title": {"en": "TWO DIFFERENT STARTS", "de": "ZWEI VERSCHIEDENE STARTS"},
+    {
+     "en": "So what does go along with yawning?",
+     "de": "Was geht denn wirklich mit Gähnen einher?",
+     "tr": "Peki esnemeyle gerçekte ne birlikte geliyor?"
+    },
+    {
+     "en": "Boredom. A dull test screen got far more yawns than music videos.",
+     "de": "Langeweile. Vor einem Testbild gähnte man viel öfter als bei Musikvideos.",
+     "tr": "Can sıkıntısı. Sıkıcı bir test ekranı, müzik videolarından çok daha fazla esnetti."
+    },
+    {
+     "en": "And sleepiness, mostly just after waking and before bed.",
+     "de": "Und Müdigkeit, vor allem nach dem Aufwachen und vor dem Schlafen.",
+     "tr": "Bir de uyku: En çok uyandıktan hemen sonra ve yatmadan önce."
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "type": "moti",
+   "set": "lab",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "wave"
+    },
+    {
+     "on": 1,
+     "pose": "scared"
+    },
+    {
+     "on": 2,
+     "pose": "yawn"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "bed",
+     "label": {
+      "en": "wake up: stretch",
+      "de": "aufwachen: strecken"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "wind",
+     "label": {
+      "en": "first jump",
+      "de": "erster Sprung"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "After waking, yawns often come with a stretch. Before bed, mostly alone.",
+     "de": "Nach dem Aufwachen mit Strecken, vor dem Schlafen meist ohne.",
+     "tr": "Uyandıktan sonra esnemeye çoğu kez gerinme eşlik eder. Yatmadan önce genelde tek gelir."
+    },
+    {
+     "en": "There are also stories of yawns right before a first parachute jump.",
+     "de": "Es gibt auch Berichte vom Gähnen kurz vor dem ersten Fallschirmsprung.",
+     "tr": "İlk paraşüt atlayışından hemen önce esneyenler de anlatılıyor."
+    },
+    {
+     "en": "Those are only stories, but it is hardly a boring moment.",
+     "de": "Nur Anekdoten, aber langweilig ist dieser Moment wohl kaum.",
+     "tr": "Bunlar sadece anlatılanlar ama o an pek de sıkıcı olmasa gerek."
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "custom",
+   "component": "yawn-cool",
+   "seconds": 24.5,
+   "music": "think",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "up"
+    },
+    {
+     "at": 5.0,
+     "s": "whoosh"
+    },
+    {
+     "at": 10.0,
+     "s": "pop"
+    },
+    {
+     "at": 15.2,
+     "s": "down"
+    },
+    {
+     "at": 17.6,
+     "s": "up"
+    },
+    {
+     "at": 20.6,
+     "s": "tick"
+    }
+   ],
+   "lines": [
+    {
+     "en": "One idea: a yawn helps cool a warm brain.",
+     "de": "Eine Idee: Gähnen hilft, ein warmes Gehirn zu kühlen.",
+     "tr": "Bir fikre göre esnemek, ısınan beyni serinletmeye yardım ediyor.",
+     "at": 0.3
+    },
+    {
+     "en": "Fresh air, a big jaw stretch, and blood moving through the head.",
+     "de": "Frische Luft, ein gedehnter Kiefer und Blut, das durch den Kopf strömt.",
+     "tr": "Taze hava, gerilen çene ve kafanın içinde hareketlenen kan.",
+     "at": 4.6
+    },
+    {
+     "en": "In a small test, people watched yawns holding a cold pack to their forehead.",
+     "de": "In einem kleinen Test hielten Leute beim Zusehen ein Kühlpack an die Stirn.",
+     "tr": "Küçük bir testte insanlar alınlarına buz torbası tutarak esneme videosu izledi.",
+     "at": 9.6
+    },
+    {
+     "en": "They mostly stopped catching them. With a warm pack, they didn't.",
+     "de": "Sie steckten sich kaum noch an. Mit warmem Pack schon.",
+     "tr": "Neredeyse hiç kapmadılar. Sıcak torbayla ise esnemeye devam ettiler.",
+     "at": 15.0
+    },
+    {
+     "en": "Not everyone is convinced. Scientists still argue about this one.",
+     "de": "Nicht alle sind überzeugt. Darüber wird noch gestritten.",
+     "tr": "Herkes ikna olmuş değil. Bilim insanları bunu hâlâ tartışıyor.",
+     "at": 20.2
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "fact",
+   "bg": "navy",
+   "music": "think",
+   "value": 101,
+   "pose": "surprised",
+   "label": {
+    "en": "kinds of mammals and birds, yawns timed",
+    "de": "Säugetier- und Vogelarten, Gähnen gemessen"
+   },
+   "source": "Massen et al., Communications Biology 2021",
+   "lines": [
+    {
+     "en": "Researchers timed yawns in a hundred and one kinds of mammals and birds.",
+     "de": "Gemessen wurden Gähner von hunderteins Säugetier- und Vogelarten.",
+     "tr": "Araştırmacılar 101 memeli ve kuş türünde esneme süresini ölçtü."
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "type": "bars",
+   "bg": "sand",
+   "music": "play",
+   "unit": "s",
+   "max": 5,
+   "decimals": 1,
+   "title": {
+    "en": "HOW LONG IS A YAWN?",
+    "de": "WIE LANG IST EIN GÄHNEN?"
+   },
+   "source": "Massen et al., Communications Biology 2021",
    "items": [
-    {"icon": "baby", "name": {"en": "In the womb: yawning", "de": "Im Bauch: Gähnen"}, "on": 0, "add": 2},
-    {"icon": "person", "name": {"en": "Around four: catching", "de": "Um vier: Anstecken"}, "on": 2}
+    {
+     "icon": "paw",
+     "name": {
+      "en": "Mammal, average brain",
+      "de": "Säugetier, mittleres Hirn"
+     },
+     "value": 3.4,
+     "on": 1,
+     "hot": true
+    },
+    {
+     "icon": "bird",
+     "name": {
+      "en": "Bird, average brain",
+      "de": "Vogel, mittleres Hirn"
+     },
+     "value": 1.5,
+     "on": 1
+    }
+   ],
+   "lines": [
+    {
+     "en": "There is another clue. Animals with bigger brains yawn longer.",
+     "de": "Noch ein Hinweis: Tiere mit größerem Gehirn gähnen länger.",
+     "tr": "Bir ipucu daha var: Büyük beyinli hayvanlar daha uzun esniyor."
+    },
+    {
+     "en": "An average mammal yawns over twice as long as an average bird.",
+     "de": "Ein typischer Säuger gähnt mehr als doppelt so lang wie ein Vogel.",
+     "tr": "Ortalama bir memeli, ortalama bir kuştan iki kattan uzun esniyor."
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "type": "chain",
+   "bg": "teal",
+   "music": "warm",
+   "title": {
+    "en": "TWO DIFFERENT STARTS",
+    "de": "ZWEI VERSCHIEDENE STARTS"
+   },
+   "items": [
+    {
+     "icon": "baby",
+     "name": {
+      "en": "In the womb: yawning",
+      "de": "Im Bauch: Gähnen"
+     },
+     "on": 0,
+     "add": 2
+    },
+    {
+     "icon": "person",
+     "name": {
+      "en": "Around four: catching",
+      "de": "Um vier: Anstecken"
+     },
+     "on": 2
+    }
    ],
    "source": "Provine 2005; Helt et al., 2010",
    "lines": [
-    {"en": "Here's something odd. Yawning and catching yawns don't start together.", "de": "Seltsam: Gähnen und Angestecktwerden beginnen nicht gleichzeitig.", "tr": "İşin tuhafı: Esnemek ile esneme kapmak aynı anda başlamıyor."},
-    {"en": "We yawn before birth, by about the end of the third month.", "de": "Gegähnt wird schon im Mutterleib, etwa ab dem dritten Monat.", "tr": "Daha doğmadan, yaklaşık üçüncü ayın sonunda esnemeye başlıyoruz."},
-    {"en": "But catching them jumps much later, at around age four.", "de": "Das Anstecken kommt viel später, mit etwa vier Jahren.", "tr": "Ama esneme kapmak çok sonra, dört yaş civarında belirgin biçimde artıyor."}
-   ]},
-  {"id": "f2", "type": "fact", "bg": "teal", "music": "play", "value": 328, "pose": "curious",
-   "label": {"en": "people, one yawning video", "de": "Menschen, ein Gähnvideo"},
+    {
+     "en": "Here's something odd. Yawning and catching yawns don't start together.",
+     "de": "Seltsam: Gähnen und Angestecktwerden beginnen nicht gleichzeitig.",
+     "tr": "İşin tuhafı: Esnemek ile esneme kapmak aynı anda başlamıyor."
+    },
+    {
+     "en": "We yawn before birth, by about the end of the third month.",
+     "de": "Gegähnt wird schon im Mutterleib, etwa ab dem dritten Monat.",
+     "tr": "Daha doğmadan, yaklaşık üçüncü ayın sonunda esnemeye başlıyoruz."
+    },
+    {
+     "en": "But catching them jumps much later, at around age four.",
+     "de": "Das Anstecken kommt viel später, mit etwa vier Jahren.",
+     "tr": "Ama esneme kapmak çok sonra, dört yaş civarında belirgin biçimde artıyor."
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "fact",
+   "bg": "teal",
+   "music": "play",
+   "value": 328,
+   "pose": "curious",
+   "label": {
+    "en": "people, one yawning video",
+    "de": "Menschen, ein Gähnvideo"
+   },
    "source": "Bartholomew & Cirulli, 2014",
    "lines": [
-    {"en": "One team showed a yawning video to three hundred and twenty-eight people.", "de": "Ein Team zeigte dreihundertachtundzwanzig Leuten ein Gähnvideo.", "tr": "Bir ekip 328 kişiye esneme videosu izletti."}
-   ]},
-  {"id": "n1", "type": "crowd", "bg": "navy", "music": "play", "total": 10, "value": 7, "on": 1, "pose": "yawn",
-   "label": {"en": "About 7 in 10 caught one", "de": "Etwa 7 von 10 gähnten mit"},
+    {
+     "en": "One team showed a yawning video to three hundred and twenty-eight people.",
+     "de": "Ein Team zeigte dreihundertachtundzwanzig Leuten ein Gähnvideo.",
+     "tr": "Bir ekip 328 kişiye esneme videosu izletti."
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "type": "crowd",
+   "bg": "navy",
+   "music": "play",
+   "total": 10,
+   "value": 7,
+   "on": 1,
+   "pose": "yawn",
+   "label": {
+    "en": "About 7 in 10 caught one",
+    "de": "Etwa 7 von 10 gähnten mit"
+   },
    "source": "Bartholomew & Cirulli, 2014",
    "lines": [
-    {"en": "Even grown-ups don't all catch them.", "de": "Und auch Erwachsene stecken sich nicht alle an.", "tr": "Yetişkinlerin de hepsi kapmıyor."},
-    {"en": "About seven in ten of them yawned at least once.", "de": "Etwa sieben von zehn gähnten mindestens einmal.", "tr": "Yaklaşık on kişiden yedisi en az bir kez esnedi."},
-    {"en": "And each person stayed remarkably similar from one test to the next.", "de": "Und jede Person blieb von Test zu Test erstaunlich gleich.", "tr": "Üstelik herkes bir testten diğerine şaşırtıcı ölçüde aynı kaldı."}
-   ]},
-  {"id": "q3", "type": "question", "bg": "plum", "music": "think", "pose": "curious",
-   "text": {"en": "Is it empathy?", "de": "Ist es Mitgefühl?"},
+    {
+     "en": "Even grown-ups don't all catch them.",
+     "de": "Und auch Erwachsene stecken sich nicht alle an.",
+     "tr": "Yetişkinlerin de hepsi kapmıyor."
+    },
+    {
+     "en": "About seven in ten of them yawned at least once.",
+     "de": "Etwa sieben von zehn gähnten mindestens einmal.",
+     "tr": "Yaklaşık on kişiden yedisi en az bir kez esnedi."
+    },
+    {
+     "en": "And each person stayed remarkably similar from one test to the next.",
+     "de": "Und jede Person blieb von Test zu Test erstaunlich gleich.",
+     "tr": "Üstelik herkes bir testten diğerine şaşırtıcı ölçüde aynı kaldı."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "question",
+   "bg": "plum",
+   "music": "think",
+   "pose": "curious",
+   "text": {
+    "en": "Is it empathy?",
+    "de": "Ist es Mitgefühl?"
+   },
    "lines": [
-    {"en": "A popular idea: people who catch yawns feel more for others.", "de": "Eine beliebte Idee: Wer mitgähnt, fühlt stärker mit anderen.", "tr": "Yaygın bir fikre göre, esneme kapanlar başkalarının duygularını daha çok hisseder."}
-   ]},
-  {"id": "h3", "type": "chain", "bg": "sand", "music": "warm",
-   "title": {"en": "WHO SPREADS IT BEST?", "de": "WER STECKT AM STÄRKSTEN AN?"},
+    {
+     "en": "A popular idea: people who catch yawns feel more for others.",
+     "de": "Eine beliebte Idee: Wer mitgähnt, fühlt stärker mit anderen.",
+     "tr": "Yaygın bir fikre göre, esneme kapanlar başkalarının duygularını daha çok hisseder."
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "type": "chain",
+   "bg": "sand",
+   "music": "warm",
+   "title": {
+    "en": "WHO SPREADS IT BEST?",
+    "de": "WER STECKT AM STÄRKSTEN AN?"
+   },
    "items": [
-    {"icon": "heart", "name": {"en": "Family", "de": "Familie"}, "on": 0, "add": 3},
-    {"icon": "laugh", "name": {"en": "Friends", "de": "Freunde"}, "on": 1, "add": 1.8},
-    {"icon": "hand", "name": {"en": "Acquaintances", "de": "Bekannte"}, "on": 2},
-    {"icon": "person", "name": {"en": "Strangers", "de": "Fremde"}, "on": 2, "add": 1.8}
+    {
+     "icon": "heart",
+     "name": {
+      "en": "Family",
+      "de": "Familie"
+     },
+     "on": 0,
+     "add": 3
+    },
+    {
+     "icon": "laugh",
+     "name": {
+      "en": "Friends",
+      "de": "Freunde"
+     },
+     "on": 1,
+     "add": 1.8
+    },
+    {
+     "icon": "hand",
+     "name": {
+      "en": "Acquaintances",
+      "de": "Bekannte"
+     },
+     "on": 2
+    },
+    {
+     "icon": "person",
+     "name": {
+      "en": "Strangers",
+      "de": "Fremde"
+     },
+     "on": 2,
+     "add": 1.8
+    }
    ],
    "source": "Norscia & Palagi, 2011",
    "lines": [
-    {"en": "Something does point that way. Two researchers watched real-life yawns for a year.", "de": "Dafür spricht etwas: Zwei Forscherinnen beobachteten ein Jahr lang Gähner im Alltag.", "tr": "Bunu destekleyen bir bulgu var: İki araştırmacı bir yıl boyunca günlük hayattaki esnemeleri izledi."},
-    {"en": "Yawns jumped most within families, then between friends.", "de": "Am stärksten sprang es in der Familie über, dann unter Freunden.", "tr": "Esneme en çok aile içinde, sonra arkadaşlar arasında bulaştı."},
-    {"en": "Then acquaintances. Strangers came last.", "de": "Dann unter Bekannten. Fremde kamen zuletzt.", "tr": "Sonra tanıdıklar geldi. Yabancılar en sondaydı."}
-   ]},
-  {"id": "p2", "type": "compare", "bg": "teal", "music": "tense",
-   "title": {"en": "WHAT PREDICTED IT?", "de": "WAS SAGTE ES VORAUS?"},
+    {
+     "en": "Something does point that way. Two researchers watched real-life yawns for a year.",
+     "de": "Dafür spricht etwas: Zwei Forscherinnen beobachteten ein Jahr lang Gähner im Alltag.",
+     "tr": "Bunu destekleyen bir bulgu var: İki araştırmacı bir yıl boyunca günlük hayattaki esnemeleri izledi."
+    },
+    {
+     "en": "Yawns jumped most within families, then between friends.",
+     "de": "Am stärksten sprang es in der Familie über, dann unter Freunden.",
+     "tr": "Esneme en çok aile içinde, sonra arkadaşlar arasında bulaştı."
+    },
+    {
+     "en": "Then acquaintances. Strangers came last.",
+     "de": "Dann unter Bekannten. Fremde kamen zuletzt.",
+     "tr": "Sonra tanıdıklar geldi. Yabancılar en sondaydı."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "compare",
+   "bg": "teal",
+   "music": "tense",
+   "title": {
+    "en": "WHAT PREDICTED IT?",
+    "de": "WAS SAGTE ES VORAUS?"
+   },
    "items": [
-    {"icon": "heart", "name": {"en": "Empathy score", "de": "Mitgefühl-Wert"}, "sub": {"en": "questionnaire", "de": "Fragebogen"}, "on": 0, "mark": "cross", "markText": {"en": "no clear link", "de": "kein Zusammenhang"}},
-    {"icon": "clock", "name": {"en": "Age", "de": "Alter"}, "sub": {"en": "in years", "de": "in Jahren"}, "on": 1, "mark": "check", "markText": {"en": "a little", "de": "ein wenig"}}
+    {
+     "icon": "heart",
+     "name": {
+      "en": "Empathy score",
+      "de": "Mitgefühl-Wert"
+     },
+     "sub": {
+      "en": "questionnaire",
+      "de": "Fragebogen"
+     },
+     "on": 0,
+     "mark": "cross",
+     "markText": {
+      "en": "no clear link",
+      "de": "kein Zusammenhang"
+     }
+    },
+    {
+     "icon": "clock",
+     "name": {
+      "en": "Age",
+      "de": "Alter"
+     },
+     "sub": {
+      "en": "in years",
+      "de": "in Jahren"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "a little",
+      "de": "ein wenig"
+     }
+    }
    ],
    "source": "Bartholomew & Cirulli, 2014",
    "lines": [
-    {"en": "But in the big video test, empathy scores didn't predict who yawned.", "de": "Im großen Videotest sagte der Mitgefühl-Wert aber nichts voraus.", "tr": "Ama büyük video testinde empati puanı kimin esneyeceğini göstermedi."},
-    {"en": "Age did a little. Older people tended to catch fewer.", "de": "Das Alter schon etwas: Ältere gähnten seltener mit.", "tr": "Yaşın biraz etkisi vardı: Yaş arttıkça insanlar daha az kapıyordu."}
-   ]},
-  {"id": "f3", "type": "fact", "bg": "plum", "music": "tense", "value": 8, "suffix": {"en": "%", "de": " %"}, "pose": "shrug",
-   "label": {"en": "of the difference explained by age", "de": "der Unterschiede erklärt das Alter"},
+    {
+     "en": "But in the big video test, empathy scores didn't predict who yawned.",
+     "de": "Im großen Videotest sagte der Mitgefühl-Wert aber nichts voraus.",
+     "tr": "Ama büyük video testinde empati puanı kimin esneyeceğini göstermedi."
+    },
+    {
+     "en": "Age did a little. Older people tended to catch fewer.",
+     "de": "Das Alter schon etwas: Ältere gähnten seltener mit.",
+     "tr": "Yaşın biraz etkisi vardı: Yaş arttıkça insanlar daha az kapıyordu."
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "fact",
+   "bg": "plum",
+   "music": "tense",
+   "value": 8,
+   "suffix": {
+    "en": "%",
+    "de": " %"
+   },
+   "pose": "shrug",
+   "label": {
+    "en": "of the difference explained by age",
+    "de": "der Unterschiede erklärt das Alter"
+   },
    "source": "Bartholomew & Cirulli, 2014",
    "lines": [
-    {"en": "And age explained only about eight percent of the difference.", "de": "Und das Alter erklärte nur etwa acht Prozent der Unterschiede.", "tr": "Ama yaş, insanlar arasındaki farkın yalnızca yüzde 8 kadarını açıklıyordu."},
-    {"en": "A later review agreed: the link to empathy isn't proven yet.", "de": "Auch eine Übersichtsarbeit fand: Der Zusammenhang ist noch nicht belegt.", "tr": "Sonraki bir derleme de şunu söyledi: Empati bağlantısı henüz kanıtlanmış değil."}
-   ]},
-  {"id": "m5", "type": "moti", "set": "room", "shadow": "eyes", "music": "play",
-   "acts": [{"on": 0, "pose": "surprised"}, {"on": 1, "pose": "wave"}, {"on": 2, "pose": "shrug"}],
-   "show": [{"on": 0, "icon": "ape", "label": {"en": "chimpanzees", "de": "Schimpansen"}}, {"on": 1, "icon": "dog", "label": {"en": "dogs", "de": "Hunde"}}],
+    {
+     "en": "And age explained only about eight percent of the difference.",
+     "de": "Und das Alter erklärte nur etwa acht Prozent der Unterschiede.",
+     "tr": "Ama yaş, insanlar arasındaki farkın yalnızca yüzde 8 kadarını açıklıyordu."
+    },
+    {
+     "en": "A later review agreed: the link to empathy isn't proven yet.",
+     "de": "Auch eine Übersichtsarbeit fand: Der Zusammenhang ist noch nicht belegt.",
+     "tr": "Sonraki bir derleme de şunu söyledi: Empati bağlantısı henüz kanıtlanmış değil."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "surprised"
+    },
+    {
+     "on": 1,
+     "pose": "wave"
+    },
+    {
+     "on": 2,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "ape",
+     "label": {
+      "en": "chimpanzees",
+      "de": "Schimpansen"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "dog",
+     "label": {
+      "en": "dogs",
+      "de": "Hunde"
+     }
+    }
+   ],
    "lines": [
-    {"en": "And it isn't only us. Chimpanzees yawned more at yawns from their own group.", "de": "Nicht nur wir: Schimpansen gähnten mehr, wenn die eigene Gruppe gähnte.", "tr": "Bu yalnız bize özgü değil. Şempanzeler, kendi gruplarından esneyenleri görünce daha çok esnedi."},
-    {"en": "Dogs catch yawns too, even from people.", "de": "Auch Hunde stecken sich an, sogar bei Menschen.", "tr": "Köpekler de esneme kapıyor, hem de insanlardan."},
-    {"en": "One study saw more for their owners. A larger reanalysis found no favourite.", "de": "Eine Studie sah mehr beim eigenen Menschen, eine größere Auswertung nicht.", "tr": "Bir çalışma sahiplerine daha çok esnediklerini buldu; daha büyük bir analiz ise fark bulmadı."}
-   ]},
-  {"id": "l1", "type": "custom", "component": "yawn-lions", "seconds": 20, "music": "warm",
-   "sfx": [{"at": 0.6, "s": "whoosh"}, {"at": 8.8, "s": "down"}, {"at": 10.8, "s": "down"}, {"at": 13.2, "s": "up"}, {"at": 16.0, "s": "up"}, {"at": 17.6, "s": "ding"}],
+    {
+     "en": "And it isn't only us. Chimpanzees yawned more at yawns from their own group.",
+     "de": "Nicht nur wir: Schimpansen gähnten mehr, wenn die eigene Gruppe gähnte.",
+     "tr": "Bu yalnız bize özgü değil. Şempanzeler, kendi gruplarından esneyenleri görünce daha çok esnedi."
+    },
+    {
+     "en": "Dogs catch yawns too, even from people.",
+     "de": "Auch Hunde stecken sich an, sogar bei Menschen.",
+     "tr": "Köpekler de esneme kapıyor, hem de insanlardan."
+    },
+    {
+     "en": "One study saw more for their owners. A larger reanalysis found no favourite.",
+     "de": "Eine Studie sah mehr beim eigenen Menschen, eine größere Auswertung nicht.",
+     "tr": "Bir çalışma sahiplerine daha çok esnediklerini buldu; daha büyük bir analiz ise fark bulmadı."
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "type": "custom",
+   "component": "yawn-lions",
+   "seconds": 20,
+   "music": "warm",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "whoosh"
+    },
+    {
+     "at": 8.8,
+     "s": "down"
+    },
+    {
+     "at": 10.8,
+     "s": "down"
+    },
+    {
+     "at": 13.2,
+     "s": "up"
+    },
+    {
+     "at": 16.0,
+     "s": "up"
+    },
+    {
+     "at": 17.6,
+     "s": "ding"
+    }
+   ],
    "lines": [
-    {"en": "What could a caught yawn be good for? Ask lions.", "de": "Wozu könnte ein angestecktes Gähnen gut sein? Frag die Löwen.", "tr": "Başkasından kapılan esneme ne işe yarayabilir? Aslanlara soralım.", "at": 0.3},
-    {"en": "In South Africa, researchers filmed two groups of wild lions.", "de": "In Südafrika filmten Forschende zwei Gruppen wilder Löwen.", "tr": "Güney Afrika'da araştırmacılar iki vahşi aslan grubunu filme aldı.", "at": 4.4},
-    {"en": "One lion yawns. Another sees it and yawns too.", "de": "Ein Löwe gähnt. Ein anderer sieht es und gähnt mit.", "tr": "Bir aslan esniyor. Diğeri bunu görüyor ve o da esniyor.", "at": 8.6},
-    {"en": "Then the first one stands up.", "de": "Dann steht der erste auf.", "tr": "Sonra ilk aslan ayağa kalkıyor.", "at": 13.0},
-    {"en": "And the second one gets up too and follows.", "de": "Und der zweite steht auch auf und geht hinterher.", "tr": "İkincisi de kalkıp peşinden gidiyor.", "at": 15.8}
-   ]},
-  {"id": "l2", "type": "bars", "bg": "sand", "music": "play", "unit": {"en": "in 10", "de": "von 10"}, "max": 10,
-   "title": {"en": "COPIED THE NEXT MOVE", "de": "NÄCHSTE BEWEGUNG KOPIERT"},
+    {
+     "en": "What could a caught yawn be good for? Ask lions.",
+     "de": "Wozu könnte ein angestecktes Gähnen gut sein? Frag die Löwen.",
+     "tr": "Başkasından kapılan esneme ne işe yarayabilir? Aslanlara soralım.",
+     "at": 0.3
+    },
+    {
+     "en": "In South Africa, researchers filmed two groups of wild lions.",
+     "de": "In Südafrika filmten Forschende zwei Gruppen wilder Löwen.",
+     "tr": "Güney Afrika'da araştırmacılar iki vahşi aslan grubunu filme aldı.",
+     "at": 4.4
+    },
+    {
+     "en": "One lion yawns. Another sees it and yawns too.",
+     "de": "Ein Löwe gähnt. Ein anderer sieht es und gähnt mit.",
+     "tr": "Bir aslan esniyor. Diğeri bunu görüyor ve o da esniyor.",
+     "at": 8.6
+    },
+    {
+     "en": "Then the first one stands up.",
+     "de": "Dann steht der erste auf.",
+     "tr": "Sonra ilk aslan ayağa kalkıyor.",
+     "at": 13.0
+    },
+    {
+     "en": "And the second one gets up too and follows.",
+     "de": "Und der zweite steht auch auf und geht hinterher.",
+     "tr": "İkincisi de kalkıp peşinden gidiyor.",
+     "at": 15.8
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "bars",
+   "bg": "sand",
+   "music": "play",
+   "unit": {
+    "en": "in 10",
+    "de": "von 10"
+   },
+   "max": 10,
+   "title": {
+    "en": "COPIED THE NEXT MOVE",
+    "de": "NÄCHSTE BEWEGUNG KOPIERT"
+   },
    "source": "Casetta et al., Animal Behaviour 2021",
    "items": [
-    {"icon": "lion", "name": {"en": "Caught the yawn", "de": "Mitgegähnt"}, "value": 7, "on": 0, "hot": true},
-    {"icon": "cross", "name": {"en": "No yawn at all", "de": "Gar kein Gähnen"}, "value": 4, "on": 1},
-    {"icon": "eye", "name": {"en": "Didn't catch it", "de": "Nicht mitgegähnt"}, "value": 1, "on": 2}
+    {
+     "icon": "lion",
+     "name": {
+      "en": "Caught the yawn",
+      "de": "Mitgegähnt"
+     },
+     "value": 7,
+     "on": 0,
+     "hot": true
+    },
+    {
+     "icon": "cross",
+     "name": {
+      "en": "No yawn at all",
+      "de": "Gar kein Gähnen"
+     },
+     "value": 4,
+     "on": 1
+    },
+    {
+     "icon": "eye",
+     "name": {
+      "en": "Didn't catch it",
+      "de": "Nicht mitgegähnt"
+     },
+     "value": 1,
+     "on": 2
+    }
    ],
    "lines": [
-    {"en": "Lions that caught the yawn copied the next move about seven times in ten.", "de": "Wer mitgähnte, machte die nächste Bewegung etwa siebenmal in zehn nach.", "tr": "Esnemeyi kapan aslanlar, sonraki hareketi on seferin yaklaşık yedisinde taklit etti."},
-    {"en": "Without any yawn, it was about four in ten.", "de": "Ganz ohne Gähnen etwa viermal in zehn.", "tr": "Ortada hiç esneme yokken bu, onda dört civarındaydı."},
-    {"en": "And if a yawn didn't spread, only about one in ten.", "de": "Und sprang das Gähnen nicht über, nur etwa einmal.", "tr": "Esneme bulaşmadığında ise yalnızca onda bir kadardı."},
-    {"en": "And most caught yawns came within the very first minute.", "de": "Und meist gähnten sie schon in der ersten Minute mit.", "tr": "Üstelik kapılan esnemelerin çoğu daha ilk dakikada geldi."}
-   ]},
-  {"id": "l3", "type": "moti", "set": "night", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "think"}, {"on": 1, "pose": "invite"}, {"on": 2, "pose": "shrug"}],
-   "show": [{"on": 1, "icon": "lion", "label": {"en": "move together", "de": "gemeinsam los"}}],
+    {
+     "en": "Lions that caught the yawn copied the next move about seven times in ten.",
+     "de": "Wer mitgähnte, machte die nächste Bewegung etwa siebenmal in zehn nach.",
+     "tr": "Esnemeyi kapan aslanlar, sonraki hareketi on seferin yaklaşık yedisinde taklit etti."
+    },
+    {
+     "en": "Without any yawn, it was about four in ten.",
+     "de": "Ganz ohne Gähnen etwa viermal in zehn.",
+     "tr": "Ortada hiç esneme yokken bu, onda dört civarındaydı."
+    },
+    {
+     "en": "And if a yawn didn't spread, only about one in ten.",
+     "de": "Und sprang das Gähnen nicht über, nur etwa einmal.",
+     "tr": "Esneme bulaşmadığında ise yalnızca onda bir kadardı."
+    },
+    {
+     "en": "And most caught yawns came within the very first minute.",
+     "de": "Und meist gähnten sie schon in der ersten Minute mit.",
+     "tr": "Üstelik kapılan esnemelerin çoğu daha ilk dakikada geldi."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "type": "moti",
+   "set": "night",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "think"
+    },
+    {
+     "on": 1,
+     "pose": "invite"
+    },
+    {
+     "on": 2,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 1,
+     "icon": "lion",
+     "label": {
+      "en": "move together",
+      "de": "gemeinsam los"
+     }
+    }
+   ],
    "lines": [
-    {"en": "So a yawn might work like a quiet message to the group.", "de": "Ein Gähnen wirkt vielleicht wie eine stille Nachricht an die Gruppe.", "tr": "Yani esneme, gruba gönderilen sessiz bir mesaj gibi çalışıyor olabilir."},
-    {"en": "Something is about to change. Let's do it together.", "de": "Gleich ändert sich was. Machen wir es zusammen.", "tr": "“Birazdan bir şeyler değişecek, birlikte yapalım.”"},
-    {"en": "For people, that part is still an open question.", "de": "Beim Menschen ist das noch eine offene Frage.", "tr": "İnsanlar için bu kısım hâlâ açık bir soru."}
-   ]},
-  {"id": "z1", "type": "custom", "component": "yawn-snake", "seconds": 19, "music": "tense",
-   "sfx": [{"at": 0.6, "s": "whoosh"}, {"at": 4.0, "s": "pop"}, {"at": 8.2, "s": "tick"}, {"at": 11.2, "s": "ding"}, {"at": 13.0, "s": "up"}],
+    {
+     "en": "So a yawn might work like a quiet message to the group.",
+     "de": "Ein Gähnen wirkt vielleicht wie eine stille Nachricht an die Gruppe.",
+     "tr": "Yani esneme, gruba gönderilen sessiz bir mesaj gibi çalışıyor olabilir."
+    },
+    {
+     "en": "Something is about to change. Let's do it together.",
+     "de": "Gleich ändert sich was. Machen wir es zusammen.",
+     "tr": "“Birazdan bir şeyler değişecek, birlikte yapalım.”"
+    },
+    {
+     "en": "For people, that part is still an open question.",
+     "de": "Beim Menschen ist das noch eine offene Frage.",
+     "tr": "İnsanlar için bu kısım hâlâ açık bir soru."
+    }
+   ]
+  },
+  {
+   "id": "z1",
+   "type": "custom",
+   "component": "yawn-snake",
+   "seconds": 19,
+   "music": "tense",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "whoosh"
+    },
+    {
+     "at": 4.0,
+     "s": "pop"
+    },
+    {
+     "at": 8.2,
+     "s": "tick"
+    },
+    {
+     "at": 11.2,
+     "s": "ding"
+    },
+    {
+     "at": 13.0,
+     "s": "up"
+    }
+   ],
    "lines": [
-    {"en": "There may be a second use: keeping watch.", "de": "Vielleicht hilft es noch bei etwas: beim Wachehalten.", "tr": "İkinci bir faydası daha olabilir: nöbet tutmak.", "at": 0.3},
-    {"en": "In one experiment, people searched pictures for snakes.", "de": "In einem Experiment suchten Menschen auf Bildern nach Schlangen.", "tr": "Bir deneyde insanlar resimlerde yılan aradı.", "at": 4.0},
-    {"en": "After watching others yawn, they found the snakes faster.", "de": "Nach Videos von Gähnenden fanden sie die Schlangen schneller.", "tr": "Başkalarının esnemesini izledikten sonra yılanları daha hızlı buldular.", "at": 8.2},
-    {"en": "A tired neighbour may be your cue to stay sharp.", "de": "Ist jemand neben dir müde, pass du besser auf.", "tr": "Yanındaki yorulduysa, bu senin için “uyanık kal” işareti olabilir.", "at": 13.0}
-   ]},
-  {"id": "m6", "type": "moti", "set": "room", "shadow": "eyes", "music": "play",
-   "acts": [{"on": 0, "pose": "invite"}, {"on": 1, "pose": "unimpressed"}, {"on": 2, "pose": "surprised"}],
-   "show": [{"on": 1, "icon": "teeth", "label": {"en": "teeth together", "de": "Zähne zusammen"}}],
+    {
+     "en": "There may be a second use: keeping watch.",
+     "de": "Vielleicht hilft es noch bei etwas: beim Wachehalten.",
+     "tr": "İkinci bir faydası daha olabilir: nöbet tutmak.",
+     "at": 0.3
+    },
+    {
+     "en": "In one experiment, people searched pictures for snakes.",
+     "de": "In einem Experiment suchten Menschen auf Bildern nach Schlangen.",
+     "tr": "Bir deneyde insanlar resimlerde yılan aradı.",
+     "at": 4.0
+    },
+    {
+     "en": "After watching others yawn, they found the snakes faster.",
+     "de": "Nach Videos von Gähnenden fanden sie die Schlangen schneller.",
+     "tr": "Başkalarının esnemesini izledikten sonra yılanları daha hızlı buldular.",
+     "at": 8.2
+    },
+    {
+     "en": "A tired neighbour may be your cue to stay sharp.",
+     "de": "Ist jemand neben dir müde, pass du besser auf.",
+     "tr": "Yanındaki yorulduysa, bu senin için “uyanık kal” işareti olabilir.",
+     "at": 13.0
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "invite"
+    },
+    {
+     "on": 1,
+     "pose": "unimpressed"
+    },
+    {
+     "on": 2,
+     "pose": "surprised"
+    }
+   ],
+   "show": [
+    {
+     "on": 1,
+     "icon": "teeth",
+     "label": {
+      "en": "teeth together",
+      "de": "Zähne zusammen"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Want to run your own yawn experiment?", "de": "Willst du selbst ein Gähn-Experiment machen?", "tr": "Kendi esneme deneyini yapmak ister misin?"},
-    {"en": "When one starts, clench your teeth and keep breathing.", "de": "Wenn eins kommt, beiß die Zähne zusammen und atme weiter.", "tr": "Esneme başlayınca dişlerini sık ve nefes almaya devam et."},
-    {"en": "It tends to feel stuck halfway, like it can't finish.", "de": "Es fühlt sich an, als bliebe es auf halbem Weg stecken.", "tr": "Sanki yarı yolda takılmış, bir türlü bitemiyormuş gibi gelir."}
-   ]},
-  {"id": "p3", "type": "compare", "bg": "plum", "music": "play",
-   "title": {"en": "NOW TRY YOUR NOSE", "de": "JETZT DIE NASE"},
+    {
+     "en": "Want to run your own yawn experiment?",
+     "de": "Willst du selbst ein Gähn-Experiment machen?",
+     "tr": "Kendi esneme deneyini yapmak ister misin?"
+    },
+    {
+     "en": "When one starts, clench your teeth and keep breathing.",
+     "de": "Wenn eins kommt, beiß die Zähne zusammen und atme weiter.",
+     "tr": "Esneme başlayınca dişlerini sık ve nefes almaya devam et."
+    },
+    {
+     "en": "It tends to feel stuck halfway, like it can't finish.",
+     "de": "Es fühlt sich an, als bliebe es auf halbem Weg stecken.",
+     "tr": "Sanki yarı yolda takılmış, bir türlü bitemiyormuş gibi gelir."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "compare",
+   "bg": "plum",
+   "music": "play",
+   "title": {
+    "en": "NOW TRY YOUR NOSE",
+    "de": "JETZT DIE NASE"
+   },
    "items": [
-    {"icon": "nose", "name": {"en": "Nose pinched", "de": "Nase zu"}, "sub": {"en": "mouth open", "de": "Mund offen"}, "on": 0, "mark": "check", "markText": {"en": "yawn works", "de": "Gähnen klappt"}},
-    {"icon": "wind", "name": {"en": "Nose only", "de": "Nur Nase"}, "sub": {"en": "breathing in", "de": "beim Einatmen"}, "on": 1, "mark": "cross", "markText": {"en": "it stalls", "de": "es stockt"}}
+    {
+     "icon": "nose",
+     "name": {
+      "en": "Nose pinched",
+      "de": "Nase zu"
+     },
+     "sub": {
+      "en": "mouth open",
+      "de": "Mund offen"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "yawn works",
+      "de": "Gähnen klappt"
+     }
+    },
+    {
+     "icon": "wind",
+     "name": {
+      "en": "Nose only",
+      "de": "Nur Nase"
+     },
+     "sub": {
+      "en": "breathing in",
+      "de": "beim Einatmen"
+     },
+     "on": 1,
+     "mark": "cross",
+     "markText": {
+      "en": "it stalls",
+      "de": "es stockt"
+     }
+    }
    ],
    "source": "Provine, 2005",
    "lines": [
-    {"en": "Next time, pinch your nose instead. The yawn works fine.", "de": "Halt dir beim nächsten Mal die Nase zu. Das Gähnen klappt.", "tr": "Bir sonrakinde de burnunu sık. Esneme gayet güzel tamamlanır."},
-    {"en": "But try breathing in only through your nose, and it stalls.", "de": "Atmest du aber nur durch die Nase ein, stockt es.", "tr": "Ama yalnızca burnundan nefes almayı denersen takılıp kalır."}
-   ]},
-  {"id": "m8", "type": "moti", "set": "night", "shadow": "copy", "music": "play",
-   "acts": [{"on": 0, "pose": "invite"}, {"on": 1, "pose": "yawn"}, {"on": 2, "pose": "curious"}],
-   "show": [{"on": 0, "icon": "eye", "label": {"en": "let them see", "de": "zeigen"}}, {"on": 1, "icon": "ear", "label": {"en": "let them hear", "de": "hören lassen"}}],
-   "lines": [
-    {"en": "Or test it on someone else. Yawn where a friend can see you.", "de": "Oder teste andere: Gähne so, dass jemand es sieht.", "tr": "Ya da başkasında dene: Bir arkadaşının görebileceği yerde esne."},
-    {"en": "Or make it loud enough to hear from the next room.", "de": "Oder so laut, dass man es nebenan hört.", "tr": "Ya da yan odadan duyulacak kadar sesli esne."},
-    {"en": "Then wait a few minutes. Not everyone will join in.", "de": "Dann warte ein paar Minuten. Nicht alle machen mit.", "tr": "Sonra birkaç dakika bekle. Herkes katılmayacaktır."}
-   ]},
-  {"id": "h4", "type": "chain", "bg": "navy", "music": "warm",
-   "title": {"en": "THE STORY SO FAR", "de": "KURZ GESAGT"},
-   "items": [
-    {"icon": "brain", "name": {"en": "Copied by reflex", "de": "Per Reflex kopiert"}, "on": 0},
-    {"icon": "snow", "name": {"en": "May cool the head", "de": "Kühlt vielleicht"}, "on": 1},
-    {"icon": "lion", "name": {"en": "May sync a group", "de": "Stimmt Gruppen ab"}, "on": 2}
+    {
+     "en": "Next time, pinch your nose instead. The yawn works fine.",
+     "de": "Halt dir beim nächsten Mal die Nase zu. Das Gähnen klappt.",
+     "tr": "Bir sonrakinde de burnunu sık. Esneme gayet güzel tamamlanır."
+    },
+    {
+     "en": "But try breathing in only through your nose, and it stalls.",
+     "de": "Atmest du aber nur durch die Nase ein, stockt es.",
+     "tr": "Ama yalnızca burnundan nefes almayı denersen takılıp kalır."
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "type": "moti",
+   "set": "night",
+   "shadow": "copy",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "invite"
+    },
+    {
+     "on": 1,
+     "pose": "yawn"
+    },
+    {
+     "on": 2,
+     "pose": "curious"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "eye",
+     "label": {
+      "en": "let them see",
+      "de": "zeigen"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "ear",
+     "label": {
+      "en": "let them hear",
+      "de": "hören lassen"
+     }
+    }
    ],
    "lines": [
-    {"en": "Your brain copies a yawn almost by itself.", "de": "Dein Gehirn kopiert ein Gähnen fast von selbst.", "tr": "Beynin esnemeyi neredeyse kendiliğinden kopyalıyor."},
-    {"en": "The yawn may cool a head that needs to stay alert.", "de": "Es kühlt vielleicht einen Kopf, der wach bleiben soll.", "tr": "Esneme, uyanık kalması gereken başı serinletiyor olabilir."},
-    {"en": "And copying it may help a group move as one.", "de": "Und das Mitmachen hilft einer Gruppe vielleicht, gemeinsam zu handeln.", "tr": "Onu kapmak da grubun tek vücut gibi hareket etmesine yardım edebilir."}
-   ]},
-  {"id": "e1", "type": "custom", "component": "yawn-end", "seconds": 15, "music": "play",
-   "sfx": [{"at": 3.6, "s": "down"}, {"at": 5.2, "s": "up"}, {"at": 7.0, "s": "tick"}, {"at": 10.4, "s": "whoosh"}, {"at": 12.6, "s": "ding"}],
+    {
+     "en": "Or test it on someone else. Yawn where a friend can see you.",
+     "de": "Oder teste andere: Gähne so, dass jemand es sieht.",
+     "tr": "Ya da başkasında dene: Bir arkadaşının görebileceği yerde esne."
+    },
+    {
+     "en": "Or make it loud enough to hear from the next room.",
+     "de": "Oder so laut, dass man es nebenan hört.",
+     "tr": "Ya da yan odadan duyulacak kadar sesli esne."
+    },
+    {
+     "en": "Then wait a few minutes. Not everyone will join in.",
+     "de": "Dann warte ein paar Minuten. Nicht alle machen mit.",
+     "tr": "Sonra birkaç dakika bekle. Herkes katılmayacaktır."
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "type": "chain",
+   "bg": "navy",
+   "music": "warm",
+   "title": {
+    "en": "THE STORY SO FAR",
+    "de": "KURZ GESAGT"
+   },
+   "items": [
+    {
+     "icon": "brain",
+     "name": {
+      "en": "Copied by reflex",
+      "de": "Per Reflex kopiert"
+     },
+     "on": 0
+    },
+    {
+     "icon": "snow",
+     "name": {
+      "en": "May cool the head",
+      "de": "Kühlt vielleicht"
+     },
+     "on": 1
+    },
+    {
+     "icon": "lion",
+     "name": {
+      "en": "May sync a group",
+      "de": "Stimmt Gruppen ab"
+     },
+     "on": 2
+    }
+   ],
    "lines": [
-    {"en": "Which brings us back to Moti's shadow.", "de": "Und damit zurück zu Motis Schatten.", "tr": "Gelelim yine Moti'nin gölgesine.", "at": 0.3},
-    {"en": "It yawns. Moti yawns back.", "de": "Er gähnt. Moti gähnt zurück.", "tr": "O esniyor. Moti de ona karşılık esniyor.", "at": 3.4},
-    {"en": "Then the shadow sets off.", "de": "Dann geht der Schatten los.", "tr": "Sonra gölge yola koyuluyor.", "at": 6.8},
-    {"en": "And Moti follows. So who is the shadow now?", "de": "Und Moti geht hinterher. Wer ist jetzt der Schatten?", "tr": "Moti de peşinden gidiyor. Peki şimdi kim kimin gölgesi?", "at": 9.8}
-   ]},
-  {"id": "u1", "type": "outro", "icon": "ear", "music": "play", "tail": 3.5,
-   "kicker": {"en": "NEXT QUESTION", "de": "NÄCHSTE FRAGE"},
-   "text": {"en": "Why does your recorded voice sound strange?", "de": "Warum klingt deine Stimme so fremd?"},
+    {
+     "en": "Your brain copies a yawn almost by itself.",
+     "de": "Dein Gehirn kopiert ein Gähnen fast von selbst.",
+     "tr": "Beynin esnemeyi neredeyse kendiliğinden kopyalıyor."
+    },
+    {
+     "en": "The yawn may cool a head that needs to stay alert.",
+     "de": "Es kühlt vielleicht einen Kopf, der wach bleiben soll.",
+     "tr": "Esneme, uyanık kalması gereken başı serinletiyor olabilir."
+    },
+    {
+     "en": "And copying it may help a group move as one.",
+     "de": "Und das Mitmachen hilft einer Gruppe vielleicht, gemeinsam zu handeln.",
+     "tr": "Onu kapmak da grubun tek vücut gibi hareket etmesine yardım edebilir."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "custom",
+   "component": "yawn-end",
+   "seconds": 15,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 3.6,
+     "s": "down"
+    },
+    {
+     "at": 5.2,
+     "s": "up"
+    },
+    {
+     "at": 7.0,
+     "s": "tick"
+    },
+    {
+     "at": 10.4,
+     "s": "whoosh"
+    },
+    {
+     "at": 12.6,
+     "s": "ding"
+    }
+   ],
    "lines": [
-    {"en": "Next question: why does your own voice sound so strange on a recording?", "de": "Nächste Frage: Warum klingt deine Stimme auf Aufnahmen so fremd?", "tr": "Sıradaki soru: Kendi sesin kayıtta neden bu kadar tuhaf geliyor?"}
-   ]}
+    {
+     "en": "Which brings us back to Moti's shadow.",
+     "de": "Und damit zurück zu Motis Schatten.",
+     "tr": "Gelelim yine Moti'nin gölgesine.",
+     "at": 0.3
+    },
+    {
+     "en": "It yawns. Moti yawns back.",
+     "de": "Er gähnt. Moti gähnt zurück.",
+     "tr": "O esniyor. Moti de ona karşılık esniyor.",
+     "at": 3.4
+    },
+    {
+     "en": "Then the shadow sets off.",
+     "de": "Dann geht der Schatten los.",
+     "tr": "Sonra gölge yola koyuluyor.",
+     "at": 6.8
+    },
+    {
+     "en": "And Moti follows. So who is the shadow now?",
+     "de": "Und Moti geht hinterher. Wer ist jetzt der Schatten?",
+     "tr": "Moti de peşinden gidiyor. Peki şimdi kim kimin gölgesi?",
+     "at": 9.8
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "outro",
+   "icon": "ear",
+   "music": "play",
+   "tail": 3.5,
+   "kicker": {
+    "en": "NEXT QUESTION",
+    "de": "NÄCHSTE FRAGE"
+   },
+   "text": {
+    "en": "Why does your recorded voice sound strange?",
+    "de": "Warum klingt deine Stimme so fremd?"
+   },
+   "lines": [
+    {
+     "en": "Next question: why does your own voice sound so strange on a recording?",
+     "de": "Nächste Frage: Warum klingt deine Stimme auf Aufnahmen so fremd?",
+     "tr": "Sıradaki soru: Kendi sesin kayıtta neden bu kadar tuhaf geliyor?"
+    }
+   ]
+  }
  ],
- "thumb": {"text": {"en": "Don't yawn!", "de": "Nicht gähnen!"}, "pose": "yawn", "icon": "eye", "bg": "navy"},
+ "thumb": {
+  "text": {
+   "en": "Don't yawn!",
+   "de": "Nicht gähnen!"
+  },
+  "pose": "yawn",
+  "icon": "eye",
+  "bg": "navy"
+ },
  "youtube": {
   "description": {
    "en": "Try not to yawn. Moti is sure he can manage it, until his own shadow yawns first.\nWhy yawning jumps from face to face, why it is not about oxygen, and what lions do after they catch one.\n\nSimplifications: the lab, faces, lions and snakes are drawn, not copied from the studies. The lion bars are rounded values read from the study's figure. The cold pack study and the snake study were small. How caught yawns help people is still not settled.\n\nSources: Provine 2005; Provine et al. 1987; Brown et al. 2017; Gallup & Gallup 2007; Massen et al. 2021; Helt et al. 2010; Norscia & Palagi 2011; Norscia et al. 2020; Bartholomew & Cirulli 2014; Massen & Gallup 2017; Campbell & de Waal 2011; Romero et al. 2013; Neilands et al. 2020; Casetta et al. 2021; Gallup & Meyers 2021.",
    "de": "Bloß nicht gähnen. Moti ist sicher, dass er das schafft, bis sein eigener Schatten zuerst gähnt.\nWarum Gähnen von Gesicht zu Gesicht springt, warum es nicht um Sauerstoff geht und was Löwen tun, nachdem sie sich angesteckt haben.\n\nVereinfachungen: Labor, Gesichter, Löwen und Schlangen sind gezeichnet, nicht aus den Studien übernommen. Die Löwen-Balken sind gerundete Werte aus einer Abbildung der Studie. Die Studien mit Kühlpack und Schlangen waren klein. Wozu das Mitgähnen beim Menschen dient, ist noch offen.\n\nQuellen: Provine 2005; Provine et al. 1987; Brown et al. 2017; Gallup & Gallup 2007; Massen et al. 2021; Helt et al. 2010; Norscia & Palagi 2011; Norscia et al. 2020; Bartholomew & Cirulli 2014; Massen & Gallup 2017; Campbell & de Waal 2011; Romero et al. 2013; Neilands et al. 2020; Casetta et al. 2021; Gallup & Meyers 2021."
   },
-  "tags": ["yawning", "contagious yawn", "brain", "neuroscience", "lions", "animation", "why", "psychology"]
+  "tags": [
+   "yawning",
+   "contagious yawn",
+   "brain",
+   "neuroscience",
+   "lions",
+   "animation",
+   "why",
+   "psychology"
+  ],
+  "chapters": [
+   {
+    "scene": "o1",
+    "title": {
+     "en": "The no-yawn rule",
+     "de": "Die Gähn-Regel"
+    }
+   },
+   {
+    "scene": "r1",
+    "title": {
+     "en": "Try not to copy it",
+     "de": "Bloß nicht mitgähnen"
+    }
+   },
+   {
+    "scene": "k1",
+    "title": {
+     "en": "What sets it off?",
+     "de": "Was löst es aus?"
+    }
+   },
+   {
+    "scene": "q2",
+    "title": {
+     "en": "Why yawn at all?",
+     "de": "Warum gähnen wir überhaupt?"
+    }
+   },
+   {
+    "scene": "c1",
+    "title": {
+     "en": "A cooler brain?",
+     "de": "Ein kühleres Gehirn?"
+    }
+   },
+   {
+    "scene": "q3",
+    "title": {
+     "en": "Is it empathy?",
+     "de": "Ist es Mitgefühl?"
+    }
+   },
+   {
+    "scene": "l1",
+    "title": {
+     "en": "Ask the lions",
+     "de": "Frag die Löwen"
+    }
+   },
+   {
+    "scene": "m6",
+    "title": {
+     "en": "Your own experiment",
+     "de": "Dein eigenes Experiment"
+    }
+   },
+   {
+    "scene": "e1",
+    "title": {
+     "en": "The shadow's yawn",
+     "de": "Das Gähnen des Schattens"
+    }
+   }
+  ],
+  "comment": {
+   "en": "At which minute did you yawn? Be honest.",
+   "de": "Bei welcher Minute hast du gegähnt? Sei ehrlich."
+  }
  }
 }

@@ -1,4 +1,5 @@
-import React from 'react';
+import React, {useContext} from 'react';
+import {SceneCtx} from './ctx';
 export const COL = {cream: '#FFF3DC', coral: '#F0623A', yellow: '#FFD66B', ink: '#23152F', navy: '#33366B', mint: '#8FD0B4', dark: '#174752', plum: '#7A4A5C'};
 export const BG: Record<string, {a: string; b: string; ring: string; plate: string; text: string; soft: string}> = {
   teal: {a: '#2B7079', b: '#143C49', ring: '#5CB0A6', plate: '#6DBDB0', text: '#FFF3DC', soft: '#8FD0B4'},
@@ -27,12 +28,14 @@ export const fit = (text: string, max: number, size: number, rows = 2) => {
 };
 export const Text: React.FC<{x: number; y: number; text: string; max: number; size: number; rows?: number; fill?: string; anchor?: 'start' | 'middle'; o?: number; ls?: number; mid?: boolean; edge?: string}> =
 ({x, y, text, max, size, rows = 2, fill = COL.cream, anchor = 'middle', o = 1, ls = 0, mid, edge}) => {
+  if (useContext(SceneCtx)?.s?.cover) return null; // a cover carries only its own words
   const f = fit(text, max, size, rows), y0 = mid ? y - ((f.lines.length - 1) * f.size * 1.12) / 2 + f.size * 0.35 : y;
   return <g fontFamily="PoppinsB" fontWeight={700} fontSize={f.size} fill={fill} textAnchor={anchor} opacity={o} letterSpacing={ls} {...(edge ? {stroke: edge, strokeWidth: f.size * 0.16, strokeLinejoin: 'round' as const, paintOrder: 'stroke'} : {})}>{f.lines.map((l, i) => <text key={i} x={x} y={y0 + i * f.size * 1.12}>{l}</text>)}</g>;
 };
 export const Pill: React.FC<{x: number; y: number; text: string; size?: number; k?: number; fill?: string; color?: string; max?: number}> = ({x, y, text, size = 42, k = 1, fill = COL.coral, color = COL.cream, max = 900}) => {
+  if (useContext(SceneCtx)?.s?.cover) return null;
   const f = fit(text, max, size, 1), w = textW(f.lines[0], f.size) + f.size * 1.7;
   return <g transform={`translate(${x} ${y}) scale(${k})`}><rect x={-w / 2} y={-f.size} width={w} height={f.size * 2} rx={f.size} fill={fill} /><text y={f.size * 0.36} fontFamily="PoppinsB" fontWeight={700} fontSize={f.size} fill={color} textAnchor="middle">{f.lines[0]}</text></g>;
 };
 export const Source: React.FC<{W: number; H: number; text?: string; fill?: string}> = ({W, H, text, fill = COL.cream}) =>
-  text ? <text x={H > W ? W / 2 : 60} y={H > W ? H * 0.8 : H - 48} textAnchor={H > W ? 'middle' : 'start'} fontFamily="PoppinsB" fontSize={H > W ? 34 : 28} fill={fill} opacity={0.75}>{text}</text> : null;
+  useContext(SceneCtx)?.s?.cover || !text ? null : <text x={H > W ? W / 2 : 60} y={H > W ? H * 0.8 : H - 48} textAnchor={H > W ? 'middle' : 'start'} fontFamily="PoppinsB" fontSize={H > W ? 34 : 28} fill={fill} opacity={0.75}>{text}</text>;

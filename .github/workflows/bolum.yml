@@ -276,7 +276,7 @@ jobs:
         run: |
           L="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           R="$GITHUB_REPOSITORY"; E=""
-          if [ "$V" = success ]; then M="✅ **$EP hazır.** [Bu sayfanın en altından]($L#artifacts) \`video-$EP\` dosyasını indir. İçinde videolar, Almanca ses, alt yazılar, kapaklar ve YouTube metinleri var."
+          if [ "$V" = success ]; then M="✅ **$EP hazır.** [Bu sayfanın en altından]($L#artifacts) \`video-$EP\` dosyasını indir. Her yükleme için ayrı klasör var: video, kapaklar, Almanca ses, alt yazılar ve kopyalanacak metinler (metinler.txt)."
           elif [ "$B" != success ]; then M="❌ Onaylanacak bir taslak bulamadım. Taslak hazır olunca \`onay\` yaz. [Ayrıntı]($L)"
           elif [ "$S" = failure ] || [ "$S" = cancelled ]; then M="⏸️ Ses şu an üretilemedi. **Kendim yeniden deneyeceğim, bir şey yapmana gerek yok.** [Ayrıntı]($L)"; E=bekliyor-ses
           else M="⏸️ Video çizimi tamamlanmadı. **Kendim yeniden deneyeceğim, bir şey yapmana gerek yok.** [Ayrıntı]($L)"; E=bekliyor-video; fi

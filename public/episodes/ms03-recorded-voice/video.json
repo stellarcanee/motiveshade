@@ -1,389 +1,2144 @@
 {
  "id": "ms03-recorded-voice",
  "episode": 3,
- "title": {"en": "Why Does Your Recorded Voice Sound So Strange?", "de": "Warum klingt deine Stimme auf Aufnahmen so fremd?"},
+ "title": {
+  "en": "Why Does Your Recorded Voice Sound So Strange?",
+  "de": "Warum klingt deine Stimme auf Aufnahmen so fremd?"
+ },
  "fps": 30,
  "pronounce": {},
  "pronounceDe": {},
  "shorts": [
-  {"id": "a", "title": {"en": "That voice really is you", "de": "Diese Stimme bist wirklich du"}, "scenes": ["o1", "q1", "rd"]},
-  {"id": "b", "title": {"en": "Hum, then close your ears", "de": "Summ und halt dir die Ohren zu"}, "scenes": ["e1", "e2"]},
-  {"id": "c", "title": {"en": "You may like your own voice", "de": "Vielleicht magst du deine Stimme"}, "scenes": ["h1", "h2"]}
+  {
+   "id": "a",
+   "title": {
+    "en": "That voice really is you",
+    "de": "Diese Stimme bist wirklich du"
+   },
+   "scenes": [
+    "o1",
+    "q1",
+    "rd"
+   ],
+   "description": {
+    "en": "Moti plays back a voice message and does not know who is talking. The answer has to do with two roads for sound.",
+    "de": "Moti hört eine Sprachnachricht ab und weiß nicht, wer da spricht. Die Antwort hat mit zwei Wegen für Schall zu tun."
+   },
+   "thumb": {
+    "scene": "o1",
+    "at": 0.5,
+    "text": {
+     "en": "WHO IS THAT?",
+     "de": "WER IST DAS?"
+    }
+   }
+  },
+  {
+   "id": "b",
+   "title": {
+    "en": "Hum, then close your ears",
+    "de": "Summ und halt dir die Ohren zu"
+   },
+   "scenes": [
+    "e1",
+    "e2"
+   ],
+   "description": {
+    "en": "Hum a note, then close your ears. What you hear now normally hides behind the sound in the air.",
+    "de": "Summ einen Ton und halt dir die Ohren zu. Was du jetzt hörst, versteckt sich sonst hinter dem Schall in der Luft."
+   },
+   "thumb": {
+    "scene": "e1",
+    "at": 0.3,
+    "text": {
+     "en": "TRY THIS NOW",
+     "de": "PROBIER DAS"
+    }
+   }
+  },
+  {
+   "id": "c",
+   "title": {
+    "en": "You may like your own voice",
+    "de": "Vielleicht magst du deine Stimme"
+   },
+   "scenes": [
+    "h1",
+    "h2"
+   ],
+   "description": {
+    "en": "People rated recorded voices without knowing that one of them was their own.",
+    "de": "Leute bewerteten Stimmen und wussten nicht, dass eine davon ihre eigene war."
+   },
+   "thumb": {
+    "scene": "h1",
+    "at": 0.9,
+    "text": {
+     "en": "SURPRISE!",
+     "de": "ÜBERRASCHUNG!"
+    },
+    "y": 0.11
+   }
+  }
  ],
  "scenes": [
-  {"id": "o1", "type": "custom", "component": "voice-open", "seconds": 18, "music": "play",
-   "sfx": [{"at": 0.6, "s": "tick"}, {"at": 4.8, "s": "pop"}, {"at": 7.1, "s": "down"}, {"at": 11.4, "s": "up"}, {"at": 14.7, "s": "ding"}],
-   "lines": [
-    {"en": "Say your name into your phone. Now play it back.", "de": "Sag deinen Namen ins Handy. Jetzt spiel ihn ab.", "tr": "Telefonuna adını söyle. Şimdi de dinle.", "at": 0.3},
-    {"en": "Moti just did.", "de": "Moti hat es gerade getan.", "tr": "Moti bunu az önce yaptı.", "at": 4.8},
-    {"en": "Who on earth is that thin little stranger?", "de": "Wer um Himmels willen ist diese dünne fremde Stimme?", "tr": "Bu incecik yabancı ses de kim?", "at": 7.0},
-    {"en": "His shadow waves at the phone.", "de": "Sein Schatten winkt dem Handy zu.", "tr": "Gölgesi ise telefona el sallıyor.", "at": 11.3},
-    {"en": "It knows that voice very well.", "de": "Er kennt diese Stimme sehr gut.", "tr": "O sesi çok iyi tanıyor.", "at": 14.4}
-   ]},
-  {"id": "q1", "type": "question", "bg": "plum", "music": "think", "pose": "scared",
-   "text": {"en": "Is that really how I sound?", "de": "Klinge ich wirklich so?"},
-   "lines": [
-    {"en": "Is that really how you sound to everyone else?", "de": "Klingst du für alle anderen wirklich so?", "tr": "Başkaları seni gerçekten böyle mi duyuyor?"},
-    {"en": "Much closer to it than the voice in your head.", "de": "Viel eher so als wie die Stimme in deinem Kopf.", "tr": "Kafanın içindeki sesten çok, buna yakın."}
-   ]},
-  {"id": "rd", "type": "custom", "component": "voice-roads", "seconds": 27, "music": "think",
-   "sfx": [{"at": 1.0, "s": "whoosh"}, {"at": 11.0, "s": "up"}, {"at": 16.5, "s": "pop"}, {"at": 21.7, "s": "pop"}, {"at": 23.6, "s": "down"}],
-   "lines": [
-    {"en": "When you talk, sound leaves your mouth and travels through the air.", "de": "Beim Sprechen geht der Schall aus dem Mund durch die Luft.", "tr": "Konuşurken ses ağzından çıkıp havada yol alır.", "at": 0.3},
-    {"en": "Some of it curls around to your own ears. That is road one.", "de": "Ein Teil gelangt zu deinen Ohren. Das ist Weg eins.", "tr": "Bir kısmı dolanıp kendi kulaklarına ulaşır. Bu, birinci yol.", "at": 5.2},
-    {"en": "But your voice also shakes you, from the inside.", "de": "Aber deine Stimme bringt auch dich selbst zum Zittern.", "tr": "Ama sesin seni içeriden de titretir.", "at": 10.6},
-    {"en": "The shaking runs through your skull to your inner ear. Road two.", "de": "Das Zittern läuft durch den Schädel ins Innenohr. Weg zwei.", "tr": "Titreşim kafatasından iç kulağa gider. Bu da ikinci yol.", "at": 15.4},
-    {"en": "A recording only catches the air. One whole road is missing.", "de": "Eine Aufnahme fängt nur die Luft ein. Ein ganzer Weg fehlt.", "tr": "Kayıt yalnızca havadakini yakalar. Yolun biri tamamen eksik.", "at": 21.5}
-   ]},
-  {"id": "a0", "type": "moti", "set": "room", "shadow": "copy", "music": "play",
-   "acts": [{"on": 0, "pose": "shrug"}],
-   "show": [{"on": 0, "icon": "music", "label": {"en": "two voices", "de": "zwei Stimmen"}}],
-   "lines": [
-    {"en": "So, in a way, you own two voices.", "de": "Du hast also gewissermaßen zwei Stimmen.", "tr": "Yani bir bakıma iki sesin var."}
-   ]},
-  {"id": "a1", "type": "compare", "bg": "teal", "music": "play",
-   "title": {"en": "YOU HAVE TWO VOICES", "de": "DU HAST ZWEI STIMMEN"},
-   "items": [
-    {"icon": "person", "name": {"en": "In your head", "de": "Im Kopf"}, "sub": {"en": "air and bone", "de": "Luft und Knochen"}, "on": 0, "mark": "check", "markText": {"en": "only you hear it", "de": "nur du hörst sie"}},
-    {"icon": "phone", "name": {"en": "On the phone", "de": "Am Handy"}, "sub": {"en": "air only", "de": "nur Luft"}, "on": 1, "mark": "check", "markText": {"en": "friends know it", "de": "Freunde kennen sie"}}
+  {
+   "id": "o1",
+   "type": "custom",
+   "component": "voice-open",
+   "seconds": 18,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "tick"
+    },
+    {
+     "at": 4.8,
+     "s": "pop"
+    },
+    {
+     "at": 7.1,
+     "s": "down"
+    },
+    {
+     "at": 11.4,
+     "s": "up"
+    },
+    {
+     "at": 14.7,
+     "s": "ding"
+    }
    ],
    "lines": [
-    {"en": "One is private. Only you have ever heard it, live, from inside.", "de": "Eine ist privat. Nur du hörst sie, live und von innen.", "tr": "Biri özel. Onu yalnızca sen, içeriden duyuyorsun."},
-    {"en": "The other is public. Your friends have known it for years.", "de": "Die andere ist öffentlich. Deine Freunde kennen sie seit Jahren.", "tr": "Öteki herkese açık. Arkadaşların onu yıllardır biliyor."}
-   ]},
-  {"id": "k0", "type": "focus", "bg": "navy", "music": "play", "hot": 1, "add": 0.3,
-   "icons": ["person", "heart", "laugh", "book", "dog", "baby"], "highlight": "ear",
-   "label": {"en": "THEY ALL KNOW THE PUBLIC ONE", "de": "ALLE KENNEN DIE ANDERE"},
+    {
+     "en": "Say your name into your phone. Now play it back.",
+     "de": "Sag deinen Namen ins Handy. Jetzt spiel ihn ab.",
+     "tr": "Telefonuna adını söyle. Şimdi de dinle.",
+     "at": 0.3
+    },
+    {
+     "en": "Moti just did.",
+     "de": "Moti hat es gerade getan.",
+     "tr": "Moti bunu az önce yaptı.",
+     "at": 4.8
+    },
+    {
+     "en": "Who on earth is that thin little stranger?",
+     "de": "Wer um Himmels willen ist diese dünne fremde Stimme?",
+     "tr": "Bu incecik yabancı ses de kim?",
+     "at": 7.0
+    },
+    {
+     "en": "His shadow waves at the phone.",
+     "de": "Sein Schatten winkt dem Handy zu.",
+     "tr": "Gölgesi ise telefona el sallıyor.",
+     "at": 11.3
+    },
+    {
+     "en": "It knows that voice very well.",
+     "de": "Er kennt diese Stimme sehr gut.",
+     "tr": "O sesi çok iyi tanıyor.",
+     "at": 14.4
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "type": "question",
+   "bg": "plum",
+   "music": "think",
+   "pose": "scared",
+   "text": {
+    "en": "Is that really how I sound?",
+    "de": "Klinge ich wirklich so?"
+   },
    "lines": [
-    {"en": "Think of everyone who knows you. Family, friends, maybe a dog.", "de": "Denk an alle, die dich kennen: Familie, Freunde, vielleicht ein Hund.", "tr": "Seni tanıyan herkesi düşün. Ailen, arkadaşların, belki bir köpek."},
-    {"en": "Not one of them has ever heard the voice inside your head.", "de": "Niemand davon hat je die Stimme in deinem Kopf gehört.", "tr": "Hiçbiri kafanın içindeki sesi hiç duymadı."}
-   ]},
-  {"id": "a2", "type": "moti", "set": "lab", "shadow": "eyes", "music": "think",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 1, "pose": "think"}],
-   "show": [{"on": 0, "icon": "music", "label": {"en": "deeper tones", "de": "tiefere Töne"}}, {"on": 1, "icon": "feather", "label": {"en": "thinner", "de": "dünner"}}],
+    {
+     "en": "Is that really how you sound to everyone else?",
+     "de": "Klingst du für alle anderen wirklich so?",
+     "tr": "Başkaları seni gerçekten böyle mi duyuyor?"
+    },
+    {
+     "en": "Much closer to it than the voice in your head.",
+     "de": "Viel eher so als wie die Stimme in deinem Kopf.",
+     "tr": "Kafanın içindeki sesten çok, buna yakın."
+    }
+   ]
+  },
+  {
+   "id": "rd",
+   "type": "custom",
+   "component": "voice-roads",
+   "seconds": 27,
+   "music": "think",
+   "sfx": [
+    {
+     "at": 1.0,
+     "s": "whoosh"
+    },
+    {
+     "at": 11.0,
+     "s": "up"
+    },
+    {
+     "at": 16.5,
+     "s": "pop"
+    },
+    {
+     "at": 21.7,
+     "s": "pop"
+    },
+    {
+     "at": 23.6,
+     "s": "down"
+    }
+   ],
    "lines": [
-    {"en": "The usual explanation: bone adds lower, deeper tones.", "de": "Die übliche Erklärung: Der Knochen gibt tiefere Töne dazu.", "tr": "Yaygın açıklama şu: Kemik yolu sese daha pes tonlar katıyor."},
-    {"en": "Take them away, and you sound thinner than you expect.", "de": "Fallen sie weg, klingst du dünner als erwartet.", "tr": "Onlar gidince sesin beklediğinden ince geliyor."}
-   ]},
-  {"id": "a3", "type": "fact", "bg": "navy", "music": "play", "value": 10, "pose": "curious",
-   "label": {"en": "speech sounds, measured two ways", "de": "Sprachlaute, zweifach gemessen"},
+    {
+     "en": "When you talk, sound leaves your mouth and travels through the air.",
+     "de": "Beim Sprechen geht der Schall aus dem Mund durch die Luft.",
+     "tr": "Konuşurken ses ağzından çıkıp havada yol alır.",
+     "at": 0.3
+    },
+    {
+     "en": "Some of it curls around to your own ears. That is road one.",
+     "de": "Ein Teil gelangt zu deinen Ohren. Das ist Weg eins.",
+     "tr": "Bir kısmı dolanıp kendi kulaklarına ulaşır. Bu, birinci yol.",
+     "at": 5.2
+    },
+    {
+     "en": "But your voice also shakes you, from the inside.",
+     "de": "Aber deine Stimme bringt auch dich selbst zum Zittern.",
+     "tr": "Ama sesin seni içeriden de titretir.",
+     "at": 10.6
+    },
+    {
+     "en": "The shaking runs through your skull to your inner ear. Road two.",
+     "de": "Das Zittern läuft durch den Schädel ins Innenohr. Weg zwei.",
+     "tr": "Titreşim kafatasından iç kulağa gider. Bu da ikinci yol.",
+     "at": 15.4
+    },
+    {
+     "en": "A recording only catches the air. One whole road is missing.",
+     "de": "Eine Aufnahme fängt nur die Luft ein. Ein ganzer Weg fehlt.",
+     "tr": "Kayıt yalnızca havadakini yakalar. Yolun biri tamamen eksik.",
+     "at": 21.5
+    }
+   ]
+  },
+  {
+   "id": "a0",
+   "type": "moti",
+   "set": "room",
+   "shadow": "copy",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "music",
+     "label": {
+      "en": "two voices",
+      "de": "zwei Stimmen"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "So, in a way, you own two voices.",
+     "de": "Du hast also gewissermaßen zwei Stimmen.",
+     "tr": "Yani bir bakıma iki sesin var."
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "type": "compare",
+   "bg": "teal",
+   "music": "play",
+   "title": {
+    "en": "YOU HAVE TWO VOICES",
+    "de": "DU HAST ZWEI STIMMEN"
+   },
+   "items": [
+    {
+     "icon": "person",
+     "name": {
+      "en": "In your head",
+      "de": "Im Kopf"
+     },
+     "sub": {
+      "en": "air and bone",
+      "de": "Luft und Knochen"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "only you hear it",
+      "de": "nur du hörst sie"
+     }
+    },
+    {
+     "icon": "phone",
+     "name": {
+      "en": "On the phone",
+      "de": "Am Handy"
+     },
+     "sub": {
+      "en": "air only",
+      "de": "nur Luft"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "friends know it",
+      "de": "Freunde kennen sie"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "One is private. Only you have ever heard it, live, from inside.",
+     "de": "Eine ist privat. Nur du hörst sie, live und von innen.",
+     "tr": "Biri özel. Onu yalnızca sen, içeriden duyuyorsun."
+    },
+    {
+     "en": "The other is public. Your friends have known it for years.",
+     "de": "Die andere ist öffentlich. Deine Freunde kennen sie seit Jahren.",
+     "tr": "Öteki herkese açık. Arkadaşların onu yıllardır biliyor."
+    }
+   ]
+  },
+  {
+   "id": "k0",
+   "type": "focus",
+   "bg": "navy",
+   "music": "play",
+   "hot": 1,
+   "add": 0.3,
+   "icons": [
+    "person",
+    "heart",
+    "laugh",
+    "book",
+    "dog",
+    "baby"
+   ],
+   "highlight": "ear",
+   "label": {
+    "en": "THEY ALL KNOW THE PUBLIC ONE",
+    "de": "ALLE KENNEN DIE ANDERE"
+   },
+   "lines": [
+    {
+     "en": "Think of everyone who knows you. Family, friends, maybe a dog.",
+     "de": "Denk an alle, die dich kennen: Familie, Freunde, vielleicht ein Hund.",
+     "tr": "Seni tanıyan herkesi düşün. Ailen, arkadaşların, belki bir köpek."
+    },
+    {
+     "en": "Not one of them has ever heard the voice inside your head.",
+     "de": "Niemand davon hat je die Stimme in deinem Kopf gehört.",
+     "tr": "Hiçbiri kafanın içindeki sesi hiç duymadı."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "type": "moti",
+   "set": "lab",
+   "shadow": "eyes",
+   "music": "think",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 1,
+     "pose": "think"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "music",
+     "label": {
+      "en": "deeper tones",
+      "de": "tiefere Töne"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "feather",
+     "label": {
+      "en": "thinner",
+      "de": "dünner"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "The usual explanation: bone adds lower, deeper tones.",
+     "de": "Die übliche Erklärung: Der Knochen gibt tiefere Töne dazu.",
+     "tr": "Yaygın açıklama şu: Kemik yolu sese daha pes tonlar katıyor."
+    },
+    {
+     "en": "Take them away, and you sound thinner than you expect.",
+     "de": "Fallen sie weg, klingst du dünner als erwartet.",
+     "tr": "Onlar gidince sesin beklediğinden ince geliyor."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "type": "fact",
+   "bg": "navy",
+   "music": "play",
+   "value": 10,
+   "pose": "curious",
+   "label": {
+    "en": "speech sounds, measured two ways",
+    "de": "Sprachlaute, zweifach gemessen"
+   },
    "source": "Reinfeldt et al., JASA 2010",
    "lines": [
-    {"en": "Swedish engineers measured both roads with ten different speech sounds.", "de": "In Schweden wurden beide Wege mit zehn Sprachlauten gemessen.", "tr": "İsveçli mühendisler iki yolu on farklı konuşma sesiyle ölçtü."},
-    {"en": "A big ear muff helped them keep the air sound out.", "de": "Ein großer Ohrschützer half, den Luftschall fernzuhalten.", "tr": "Havadan gelen sesi dışarıda tutmak için dev bir kulaklık yaptılar."}
-   ]},
-  {"id": "a5", "type": "moti", "set": "room", "shadow": "eyes", "music": "think",
-   "acts": [{"on": 0, "pose": "talk"}, {"on": 1, "pose": "curious"}],
-   "show": [{"on": 0, "icon": "mic", "label": {"en": "one sound, then another", "de": "Laut für Laut"}}, {"on": 1, "icon": "check", "label": {"en": "similar", "de": "ähnlich"}}],
-   "lines": [
-    {"en": "The balance shifted a little from one speech sound to the next.", "de": "Das Verhältnis änderte sich von Laut zu Laut ein wenig.", "tr": "İki yolun dengesi sesten sese biraz değişiyordu."},
-    {"en": "Sounds made in a similar way gave similar results.", "de": "Ähnlich gebildete Laute lieferten ähnliche Ergebnisse.", "tr": "Ağızda benzer biçimde çıkan sesler benzer sonuç verdi."}
-   ]},
-  {"id": "a4", "type": "moti", "set": "night", "shadow": "eyes", "music": "think",
-   "acts": [{"on": 0, "pose": "surprised"}, {"on": 2, "pose": "shrug"}],
-   "show": [{"on": 0, "icon": "earplug", "label": {"en": "one to two thousand hertz", "de": "ein bis zwei Kilohertz"}}],
-   "lines": [
-    {"en": "Between one and two thousand vibrations a second, bone often won.", "de": "Bei ein- bis zweitausend Schwingungen pro Sekunde lag oft der Knochen vorn.", "tr": "Saniyede bin ile iki bin titreşim arasında çoğu seste kemik baskın çıktı."},
-    {"en": "That is not a low rumble. It is right in the middle of the range.", "de": "Das ist kein tiefes Brummen, sondern mitten im Bereich.", "tr": "Bu derin bir uğultu değil, tam orta bölge."},
-    {"en": "So the hidden road carries more than just bass.", "de": "Der versteckte Weg liefert also mehr als nur Bass.", "tr": "Yani gizli yol yalnızca bas taşımıyor."}
-   ]},
-  {"id": "q2", "type": "question", "bg": "teal", "music": "think", "pose": "think",
-   "text": {"en": "Can you hear the bone road alone?", "de": "Kann man den Knochenweg allein hören?"},
-   "lines": [
-    {"en": "Can you catch the hidden road on its own?", "de": "Kann man den versteckten Weg allein erwischen?", "tr": "Gizli yolu tek başına yakalayabilir misin?"},
-    {"en": "Your body gives you a simple way to try.", "de": "Dein Körper gibt dir dafür einen einfachen Trick.", "tr": "Vücudun bunu denemen için basit bir yol veriyor."}
-   ]},
-  {"id": "e1", "type": "custom", "component": "voice-ears", "seconds": 24, "music": "play",
-   "sfx": [{"at": 0.5, "s": "pop"}, {"at": 6.2, "s": "thud"}, {"at": 10.6, "s": "boing"}, {"at": 16.4, "s": "down"}, {"at": 19.9, "s": "up"}],
-   "lines": [
-    {"en": "Try it now. Hum a note, and keep humming.", "de": "Probier es. Summ einen Ton und hör nicht auf.", "tr": "Hemen dene. Bir nota mırıldan ve sürdür.", "at": 0.3},
-    {"en": "Now press both ears closed with your hands.", "de": "Jetzt halt dir mit den Händen beide Ohren zu.", "tr": "Şimdi iki kulağını ellerinle bastırıp kapat.", "at": 5.6},
-    {"en": "The hum jumps up, big and boomy, right inside your head.", "de": "Das Summen wird plötzlich groß und dröhnt im Kopf.", "tr": "Ses birden büyüyor ve kafanın içinde gümbürdüyor.", "at": 10.5},
-    {"en": "Let go, and it shrinks again.", "de": "Lass los, und es wird wieder klein.", "tr": "Ellerini çek, yine küçülüyor.", "at": 16.0},
-    {"en": "Moti's shadow is doing it too. Of course.", "de": "Motis Schatten macht natürlich auch mit.", "tr": "Moti'nin gölgesi de deniyor. Tabii ki.", "at": 19.4}
-   ]},
-  {"id": "e2", "type": "chain", "bg": "navy", "music": "think",
-   "title": {"en": "THE PLUGGED EAR BOOM", "de": "DAS DRÖHNEN IM OHR"},
-   "items": [
-    {"icon": "person", "name": {"en": "Bone shakes", "de": "Knochen vibriert"}, "on": 0},
-    {"icon": "earplug", "name": {"en": "Canal closed", "de": "Gang verschlossen"}, "on": 1},
-    {"icon": "speaker", "name": {"en": "Low sounds swell", "de": "Tiefes schwillt an"}, "on": 2}
+    {
+     "en": "Swedish engineers measured both roads with ten different speech sounds.",
+     "de": "In Schweden wurden beide Wege mit zehn Sprachlauten gemessen.",
+     "tr": "İsveçli mühendisler iki yolu on farklı konuşma sesiyle ölçtü."
+    },
+    {
+     "en": "A big ear muff helped them keep the air sound out.",
+     "de": "Ein großer Ohrschützer half, den Luftschall fernzuhalten.",
+     "tr": "Havadan gelen sesi dışarıda tutmak için dev bir kulaklık yaptılar."
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "think",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "talk"
+    },
+    {
+     "on": 1,
+     "pose": "curious"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "mic",
+     "label": {
+      "en": "one sound, then another",
+      "de": "Laut für Laut"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "check",
+     "label": {
+      "en": "similar",
+      "de": "ähnlich"
+     }
+    }
    ],
    "lines": [
-    {"en": "It has a name: the occlusion effect. Your bones shake your ear canal.", "de": "Das heißt Okklusionseffekt. Dein Knochen rüttelt am Gehörgang.", "tr": "Bunun adı tıkanma etkisi. Kemikler kulak kanalını titretiyor."},
-    {"en": "Now close that canal at the outer end.", "de": "Nun verschließ den Gang außen.", "tr": "Şimdi o kanalın dış ucunu kapat."},
-    {"en": "The same shaking builds up more pressure, mostly in low sounds.", "de": "Dasselbe Rütteln erzeugt mehr Druck, vor allem bei tiefen Tönen.", "tr": "Aynı titreşim daha çok basınç yaratıyor, en çok da pes seslerde."}
-   ]},
-  {"id": "e3", "type": "moti", "set": "room", "shadow": "point", "music": "play",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 1, "pose": "surprised"}, {"on": 2, "pose": "proud"}],
-   "show": [{"on": 0, "icon": "earplug", "label": {"en": "shallow and deep plugs", "de": "flach und tief"}}, {"on": 1, "icon": "check", "label": {"en": "every time", "de": "jedes Mal"}}],
-   "lines": [
-    {"en": "Researchers tried shallow earplugs, deep earplugs and an ear muff.", "de": "Getestet wurden flache und tiefe Stöpsel und ein Ohrschützer.", "tr": "Araştırmacılar sığ tıkaç, derin tıkaç ve büyük kulaklık denedi."},
-    {"en": "Every single one still gave that boost to bone sound.", "de": "Bei jedem wurde der Knochenschall trotzdem lauter.", "tr": "Her birinde kemikten gelen ses yine güçlendi."},
-    {"en": "So the bone road was there all along. The air was covering it.", "de": "Der Knochenweg war immer da. Die Luft hat ihn überdeckt.", "tr": "Yani kemik yolu hep oradaydı. Hava onu örtüyordu."}
-   ]},
-  {"id": "g1", "type": "compare", "bg": "teal", "music": "play",
-   "title": {"en": "WHY HEARING AIDS OFTEN HAVE HOLES", "de": "WARUM HÖRGERÄTE OFT LÖCHER HABEN"},
-   "items": [
-    {"icon": "earplug", "name": {"en": "Sealed", "de": "Dicht"}, "sub": {"en": "canal closed", "de": "Gang zu"}, "on": 1, "mark": "cross", "markText": {"en": "voice booms", "de": "Stimme dröhnt"}},
-    {"icon": "wind", "name": {"en": "Vented", "de": "Offen"}, "sub": {"en": "small opening", "de": "kleine Öffnung"}, "on": 2, "mark": "check", "markText": {"en": "less boom", "de": "weniger Dröhnen"}}
+    {
+     "en": "The balance shifted a little from one speech sound to the next.",
+     "de": "Das Verhältnis änderte sich von Laut zu Laut ein wenig.",
+     "tr": "İki yolun dengesi sesten sese biraz değişiyordu."
+    },
+    {
+     "en": "Sounds made in a similar way gave similar results.",
+     "de": "Ähnlich gebildete Laute lieferten ähnliche Ergebnisse.",
+     "tr": "Ağızda benzer biçimde çıkan sesler benzer sonuç verdi."
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "type": "moti",
+   "set": "night",
+   "shadow": "eyes",
+   "music": "think",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "surprised"
+    },
+    {
+     "on": 2,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "earplug",
+     "label": {
+      "en": "one to two thousand hertz",
+      "de": "ein bis zwei Kilohertz"
+     }
+    }
    ],
    "lines": [
-    {"en": "For people who wear hearing aids, this is a real nuisance.", "de": "Für Menschen mit Hörgerät ist das ein echtes Ärgernis.", "tr": "Bu, işitme cihazı kullananlar için gerçek bir dert."},
-    {"en": "A device that seals the ear can make their own voice boom.", "de": "Sitzt das Gerät dicht, kann die eigene Stimme dröhnen.", "tr": "Kulağı sımsıkı kapatan cihaz, kişinin kendi sesini gümbürdetebilir."},
-    {"en": "So many designs leave a small opening that eases the pressure.", "de": "Darum haben viele eine kleine Öffnung gegen den Druck.", "tr": "Bu yüzden birçok modelde basıncı azaltan küçük bir açıklık bırakılır."}
-   ]},
-  {"id": "q3", "type": "question", "bg": "plum", "music": "tense", "pose": "curious",
-   "text": {"en": "Does your ear listen differently?", "de": "Hört dein Ohr anders zu?"},
+    {
+     "en": "Between one and two thousand vibrations a second, bone often won.",
+     "de": "Bei ein- bis zweitausend Schwingungen pro Sekunde lag oft der Knochen vorn.",
+     "tr": "Saniyede bin ile iki bin titreşim arasında çoğu seste kemik baskın çıktı."
+    },
+    {
+     "en": "That is not a low rumble. It is right in the middle of the range.",
+     "de": "Das ist kein tiefes Brummen, sondern mitten im Bereich.",
+     "tr": "Bu derin bir uğultu değil, tam orta bölge."
+    },
+    {
+     "en": "So the hidden road carries more than just bass.",
+     "de": "Der versteckte Weg liefert also mehr als nur Bass.",
+     "tr": "Yani gizli yol yalnızca bas taşımıyor."
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "question",
+   "bg": "teal",
+   "music": "think",
+   "pose": "think",
+   "text": {
+    "en": "Can you hear the bone road alone?",
+    "de": "Kann man den Knochenweg allein hören?"
+   },
    "lines": [
-    {"en": "It gets stranger. Your ear may change while you talk.", "de": "Es wird noch seltsamer: Dein Ohr ändert sich beim Sprechen.", "tr": "İş daha da tuhaflaşıyor: Konuşurken kulağın da değişiyor."},
-    {"en": "And your brain seems to join in.", "de": "Und auch dein Gehirn scheint mitzumachen.", "tr": "Üstelik işin içine beynin de giriyor gibi."}
-   ]},
-  {"id": "k1", "type": "custom", "component": "voice-knob", "seconds": 27, "music": "tense",
-   "sfx": [{"at": 5.2, "s": "up"}, {"at": 7.7, "s": "pop"}, {"at": 9.8, "s": "tick"}, {"at": 10.6, "s": "down"}, {"at": 12.3, "s": "whoosh"}],
+    {
+     "en": "Can you catch the hidden road on its own?",
+     "de": "Kann man den versteckten Weg allein erwischen?",
+     "tr": "Gizli yolu tek başına yakalayabilir misin?"
+    },
+    {
+     "en": "Your body gives you a simple way to try.",
+     "de": "Dein Körper gibt dir dafür einen einfachen Trick.",
+     "tr": "Vücudun bunu denemen için basit bir yol veriyor."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "custom",
+   "component": "voice-ears",
+   "seconds": 24,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.5,
+     "s": "pop"
+    },
+    {
+     "at": 6.2,
+     "s": "thud"
+    },
+    {
+     "at": 10.6,
+     "s": "boing"
+    },
+    {
+     "at": 16.4,
+     "s": "down"
+    },
+    {
+     "at": 19.9,
+     "s": "up"
+    }
+   ],
    "lines": [
-    {"en": "Deep inside your ear sits a tiny muscle.", "de": "Tief in deinem Ohr sitzt ein winziger Muskel.", "tr": "Kulağının derinliklerinde minicik bir kas var.", "at": 0.3},
-    {"en": "When it pulls, less of the sound gets through.", "de": "Zieht er sich an, kommt weniger Schall durch.", "tr": "Kasıldığında sesin daha azı içeri geçiyor.", "at": 4.6},
-    {"en": "In one study, it switched on when people used their own voice.", "de": "In einer Studie wurde er aktiv, sobald man selbst die Stimme nutzte.", "tr": "Bir çalışmada insanlar ses çıkarırken bu kas devreye girdi.", "at": 8.4},
-    {"en": "It often started before any sound had come out.", "de": "Oft sogar, bevor überhaupt ein Ton zu hören war.", "tr": "Çoğu kez daha ortada ses yokken harekete geçiyordu.", "at": 13.4},
-    {"en": "The idea: your own voice should not drown out the world.", "de": "Die Idee: Deine eigene Stimme soll nicht alles übertönen.", "tr": "Fikre göre amaç, kendi sesin dış dünyayı bastırmasın diye.", "at": 17.8},
-    {"en": "The people tested had a hole in one eardrum, which made it visible.", "de": "Getestet wurde bei Menschen mit Loch im Trommelfell, so war er messbar.", "tr": "Ölçüm, kulak zarında delik olan kişilerde yapılabildi.", "at": 22.4}
-   ]},
-  {"id": "b1", "type": "brain", "bg": "teal", "region": "hearing", "music": "think", "on": 1,
-   "label": {"en": "HEARING AREA", "de": "HÖRZENTRUM"}, "source": "Ventura et al., BMC Neuroscience 2009",
-   "lines": [
-    {"en": "And your brain turns itself down too.", "de": "Und auch dein Gehirn dreht leiser.", "tr": "Beynin de sesi kısıyor."},
-    {"en": "Sensors around the head tracked the hearing areas while people spoke.", "de": "Sensoren am Kopf verfolgten die Hörregionen beim Sprechen.", "tr": "Başın çevresindeki sensörler, konuşma sırasında duyma bölgelerini izledi."},
-    {"en": "Then the same people listened to a playback of themselves.", "de": "Dann hörten dieselben Leute sich selbst vom Band.", "tr": "Sonra aynı kişiler kendi kayıtlarını dinledi."}
-   ]},
-  {"id": "b2", "type": "compare", "bg": "navy", "music": "tense",
-   "title": {"en": "SAME WORDS, TWO TIMES", "de": "GLEICHE WORTE, ZWEIMAL"},
+    {
+     "en": "Try it now. Hum a note, and keep humming.",
+     "de": "Probier es. Summ einen Ton und hör nicht auf.",
+     "tr": "Hemen dene. Bir nota mırıldan ve sürdür.",
+     "at": 0.3
+    },
+    {
+     "en": "Now press both ears closed with your hands.",
+     "de": "Jetzt halt dir mit den Händen beide Ohren zu.",
+     "tr": "Şimdi iki kulağını ellerinle bastırıp kapat.",
+     "at": 5.6
+    },
+    {
+     "en": "The hum jumps up, big and boomy, right inside your head.",
+     "de": "Das Summen wird plötzlich groß und dröhnt im Kopf.",
+     "tr": "Ses birden büyüyor ve kafanın içinde gümbürdüyor.",
+     "at": 10.5
+    },
+    {
+     "en": "Let go, and it shrinks again.",
+     "de": "Lass los, und es wird wieder klein.",
+     "tr": "Ellerini çek, yine küçülüyor.",
+     "at": 16.0
+    },
+    {
+     "en": "Moti's shadow is doing it too. Of course.",
+     "de": "Motis Schatten macht natürlich auch mit.",
+     "tr": "Moti'nin gölgesi de deniyor. Tabii ki.",
+     "at": 19.4
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "chain",
+   "bg": "navy",
+   "music": "think",
+   "title": {
+    "en": "THE PLUGGED EAR BOOM",
+    "de": "DAS DRÖHNEN IM OHR"
+   },
    "items": [
-    {"icon": "mic", "name": {"en": "While speaking", "de": "Beim Sprechen"}, "sub": {"en": "live voice", "de": "live"}, "on": 0, "mark": "cross", "markText": {"en": "smaller response", "de": "schwächere Antwort"}},
-    {"icon": "speaker", "name": {"en": "Playback", "de": "Vom Band"}, "sub": {"en": "recording", "de": "Aufnahme"}, "on": 1, "mark": "check", "markText": {"en": "bigger response", "de": "stärkere Antwort"}}
+    {
+     "icon": "person",
+     "name": {
+      "en": "Bone shakes",
+      "de": "Knochen vibriert"
+     },
+     "on": 0
+    },
+    {
+     "icon": "earplug",
+     "name": {
+      "en": "Canal closed",
+      "de": "Gang verschlossen"
+     },
+     "on": 1
+    },
+    {
+     "icon": "speaker",
+     "name": {
+      "en": "Low sounds swell",
+      "de": "Tiefes schwillt an"
+     },
+     "on": 2
+    }
+   ],
+   "lines": [
+    {
+     "en": "It has a name: the occlusion effect. Your bones shake your ear canal.",
+     "de": "Das heißt Okklusionseffekt. Dein Knochen rüttelt am Gehörgang.",
+     "tr": "Bunun adı tıkanma etkisi. Kemikler kulak kanalını titretiyor."
+    },
+    {
+     "en": "Now close that canal at the outer end.",
+     "de": "Nun verschließ den Gang außen.",
+     "tr": "Şimdi o kanalın dış ucunu kapat."
+    },
+    {
+     "en": "The same shaking builds up more pressure, mostly in low sounds.",
+     "de": "Dasselbe Rütteln erzeugt mehr Druck, vor allem bei tiefen Tönen.",
+     "tr": "Aynı titreşim daha çok basınç yaratıyor, en çok da pes seslerde."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "moti",
+   "set": "room",
+   "shadow": "point",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 1,
+     "pose": "surprised"
+    },
+    {
+     "on": 2,
+     "pose": "proud"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "earplug",
+     "label": {
+      "en": "shallow and deep plugs",
+      "de": "flach und tief"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "check",
+     "label": {
+      "en": "every time",
+      "de": "jedes Mal"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "Researchers tried shallow earplugs, deep earplugs and an ear muff.",
+     "de": "Getestet wurden flache und tiefe Stöpsel und ein Ohrschützer.",
+     "tr": "Araştırmacılar sığ tıkaç, derin tıkaç ve büyük kulaklık denedi."
+    },
+    {
+     "en": "Every single one still gave that boost to bone sound.",
+     "de": "Bei jedem wurde der Knochenschall trotzdem lauter.",
+     "tr": "Her birinde kemikten gelen ses yine güçlendi."
+    },
+    {
+     "en": "So the bone road was there all along. The air was covering it.",
+     "de": "Der Knochenweg war immer da. Die Luft hat ihn überdeckt.",
+     "tr": "Yani kemik yolu hep oradaydı. Hava onu örtüyordu."
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "type": "compare",
+   "bg": "teal",
+   "music": "play",
+   "title": {
+    "en": "WHY HEARING AIDS OFTEN HAVE HOLES",
+    "de": "WARUM HÖRGERÄTE OFT LÖCHER HABEN"
+   },
+   "items": [
+    {
+     "icon": "earplug",
+     "name": {
+      "en": "Sealed",
+      "de": "Dicht"
+     },
+     "sub": {
+      "en": "canal closed",
+      "de": "Gang zu"
+     },
+     "on": 1,
+     "mark": "cross",
+     "markText": {
+      "en": "voice booms",
+      "de": "Stimme dröhnt"
+     }
+    },
+    {
+     "icon": "wind",
+     "name": {
+      "en": "Vented",
+      "de": "Offen"
+     },
+     "sub": {
+      "en": "small opening",
+      "de": "kleine Öffnung"
+     },
+     "on": 2,
+     "mark": "check",
+     "markText": {
+      "en": "less boom",
+      "de": "weniger Dröhnen"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "en": "For people who wear hearing aids, this is a real nuisance.",
+     "de": "Für Menschen mit Hörgerät ist das ein echtes Ärgernis.",
+     "tr": "Bu, işitme cihazı kullananlar için gerçek bir dert."
+    },
+    {
+     "en": "A device that seals the ear can make their own voice boom.",
+     "de": "Sitzt das Gerät dicht, kann die eigene Stimme dröhnen.",
+     "tr": "Kulağı sımsıkı kapatan cihaz, kişinin kendi sesini gümbürdetebilir."
+    },
+    {
+     "en": "So many designs leave a small opening that eases the pressure.",
+     "de": "Darum haben viele eine kleine Öffnung gegen den Druck.",
+     "tr": "Bu yüzden birçok modelde basıncı azaltan küçük bir açıklık bırakılır."
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "question",
+   "bg": "plum",
+   "music": "tense",
+   "pose": "curious",
+   "text": {
+    "en": "Does your ear listen differently?",
+    "de": "Hört dein Ohr anders zu?"
+   },
+   "lines": [
+    {
+     "en": "It gets stranger. Your ear may change while you talk.",
+     "de": "Es wird noch seltsamer: Dein Ohr ändert sich beim Sprechen.",
+     "tr": "İş daha da tuhaflaşıyor: Konuşurken kulağın da değişiyor."
+    },
+    {
+     "en": "And your brain seems to join in.",
+     "de": "Und auch dein Gehirn scheint mitzumachen.",
+     "tr": "Üstelik işin içine beynin de giriyor gibi."
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "type": "custom",
+   "component": "voice-knob",
+   "seconds": 27,
+   "music": "tense",
+   "sfx": [
+    {
+     "at": 5.2,
+     "s": "up"
+    },
+    {
+     "at": 7.7,
+     "s": "pop"
+    },
+    {
+     "at": 9.8,
+     "s": "tick"
+    },
+    {
+     "at": 10.6,
+     "s": "down"
+    },
+    {
+     "at": 12.3,
+     "s": "whoosh"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Deep inside your ear sits a tiny muscle.",
+     "de": "Tief in deinem Ohr sitzt ein winziger Muskel.",
+     "tr": "Kulağının derinliklerinde minicik bir kas var.",
+     "at": 0.3
+    },
+    {
+     "en": "When it pulls, less of the sound gets through.",
+     "de": "Zieht er sich an, kommt weniger Schall durch.",
+     "tr": "Kasıldığında sesin daha azı içeri geçiyor.",
+     "at": 4.6
+    },
+    {
+     "en": "In one study, it switched on when people used their own voice.",
+     "de": "In einer Studie wurde er aktiv, sobald man selbst die Stimme nutzte.",
+     "tr": "Bir çalışmada insanlar ses çıkarırken bu kas devreye girdi.",
+     "at": 8.4
+    },
+    {
+     "en": "It often started before any sound had come out.",
+     "de": "Oft sogar, bevor überhaupt ein Ton zu hören war.",
+     "tr": "Çoğu kez daha ortada ses yokken harekete geçiyordu.",
+     "at": 13.4
+    },
+    {
+     "en": "The idea: your own voice should not drown out the world.",
+     "de": "Die Idee: Deine eigene Stimme soll nicht alles übertönen.",
+     "tr": "Fikre göre amaç, kendi sesin dış dünyayı bastırmasın diye.",
+     "at": 17.8
+    },
+    {
+     "en": "The people tested had a hole in one eardrum, which made it visible.",
+     "de": "Getestet wurde bei Menschen mit Loch im Trommelfell, so war er messbar.",
+     "tr": "Ölçüm, kulak zarında delik olan kişilerde yapılabildi.",
+     "at": 22.4
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "brain",
+   "bg": "teal",
+   "region": "hearing",
+   "music": "think",
+   "on": 1,
+   "label": {
+    "en": "HEARING AREA",
+    "de": "HÖRZENTRUM"
+   },
+   "source": "Ventura et al., BMC Neuroscience 2009",
+   "lines": [
+    {
+     "en": "And your brain turns itself down too.",
+     "de": "Und auch dein Gehirn dreht leiser.",
+     "tr": "Beynin de sesi kısıyor."
+    },
+    {
+     "en": "Sensors around the head tracked the hearing areas while people spoke.",
+     "de": "Sensoren am Kopf verfolgten die Hörregionen beim Sprechen.",
+     "tr": "Başın çevresindeki sensörler, konuşma sırasında duyma bölgelerini izledi."
+    },
+    {
+     "en": "Then the same people listened to a playback of themselves.",
+     "de": "Dann hörten dieselben Leute sich selbst vom Band.",
+     "tr": "Sonra aynı kişiler kendi kayıtlarını dinledi."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "type": "compare",
+   "bg": "navy",
+   "music": "tense",
+   "title": {
+    "en": "SAME WORDS, TWO TIMES",
+    "de": "GLEICHE WORTE, ZWEIMAL"
+   },
+   "items": [
+    {
+     "icon": "mic",
+     "name": {
+      "en": "While speaking",
+      "de": "Beim Sprechen"
+     },
+     "sub": {
+      "en": "live voice",
+      "de": "live"
+     },
+     "on": 0,
+     "mark": "cross",
+     "markText": {
+      "en": "smaller response",
+      "de": "schwächere Antwort"
+     }
+    },
+    {
+     "icon": "speaker",
+     "name": {
+      "en": "Playback",
+      "de": "Vom Band"
+     },
+     "sub": {
+      "en": "recording",
+      "de": "Aufnahme"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "bigger response",
+      "de": "stärkere Antwort"
+     }
+    }
    ],
    "source": "Ventura et al., 2009",
    "lines": [
-    {"en": "While speaking, the brain reacted less. It saw its own words coming.", "de": "Beim Sprechen reagierte es schwächer. Es sah die Worte kommen.", "tr": "Konuşurken beyin daha az tepki verdi; kendi sözlerini önceden biliyordu."},
-    {"en": "To the playback, the very same speech, it reacted more.", "de": "Beim Abspielen derselben Sätze reagierte es stärker.", "tr": "Aynı konuşmanın kaydında ise daha güçlü tepki verdi."},
-    {"en": "That may add to the strangeness, though nobody has proven that link.", "de": "Das könnte das Fremde verstärken, bewiesen ist das aber nicht.", "tr": "Bu yabancılık hissini artırıyor olabilir ama bu bağ kanıtlanmış değil."}
-   ]},
-  {"id": "b3", "type": "moti", "set": "night", "shadow": "copy", "music": "warm",
-   "acts": [{"on": 0, "pose": "invite"}, {"on": 1, "pose": "think"}],
-   "show": [{"on": 0, "icon": "check", "label": {"en": "simple sounds", "de": "einfache Laute"}}, {"on": 1, "icon": "bolt", "label": {"en": "fast, tricky ones", "de": "schnelle, schwere"}}],
+    {
+     "en": "While speaking, the brain reacted less. It saw its own words coming.",
+     "de": "Beim Sprechen reagierte es schwächer. Es sah die Worte kommen.",
+     "tr": "Konuşurken beyin daha az tepki verdi; kendi sözlerini önceden biliyordu."
+    },
+    {
+     "en": "To the playback, the very same speech, it reacted more.",
+     "de": "Beim Abspielen derselben Sätze reagierte es stärker.",
+     "tr": "Aynı konuşmanın kaydında ise daha güçlü tepki verdi."
+    },
+    {
+     "en": "That may add to the strangeness, though nobody has proven that link.",
+     "de": "Das könnte das Fremde verstärken, bewiesen ist das aber nicht.",
+     "tr": "Bu yabancılık hissini artırıyor olabilir ama bu bağ kanıtlanmış değil."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "moti",
+   "set": "night",
+   "shadow": "copy",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "invite"
+    },
+    {
+     "on": 1,
+     "pose": "think"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "check",
+     "label": {
+      "en": "simple sounds",
+      "de": "einfache Laute"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "bolt",
+     "label": {
+      "en": "fast, tricky ones",
+      "de": "schnelle, schwere"
+     }
+    }
+   ],
    "lines": [
-    {"en": "The quieting was strongest for simple, easy sounds.", "de": "Am stärksten war die Dämpfung bei einfachen Lauten.", "tr": "Bu kısılma en çok basit, kolay seslerde görüldü."},
-    {"en": "With fast and tricky speech, it grew weaker.", "de": "Bei schnellem, schwierigem Sprechen wurde sie schwächer.", "tr": "Hızlı ve zor konuşmada ise zayıfladı."}
-   ]},
-  {"id": "q4", "type": "question", "bg": "teal", "music": "think", "pose": "shrug",
-   "text": {"en": "Can you fix the recording?", "de": "Kann man die Aufnahme reparieren?"},
+    {
+     "en": "The quieting was strongest for simple, easy sounds.",
+     "de": "Am stärksten war die Dämpfung bei einfachen Lauten.",
+     "tr": "Bu kısılma en çok basit, kolay seslerde görüldü."
+    },
+    {
+     "en": "With fast and tricky speech, it grew weaker.",
+     "de": "Bei schnellem, schwierigem Sprechen wurde sie schwächer.",
+     "tr": "Hızlı ve zor konuşmada ise zayıfladı."
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "question",
+   "bg": "teal",
+   "music": "think",
+   "pose": "shrug",
+   "text": {
+    "en": "Can you fix the recording?",
+    "de": "Kann man die Aufnahme reparieren?"
+   },
    "lines": [
-    {"en": "So why not fix the recording until it sounds like you?", "de": "Warum nicht die Aufnahme bearbeiten, bis sie nach dir klingt?", "tr": "Peki kaydı, sana benzeyene kadar düzeltemez miyiz?"},
-    {"en": "Turn a few knobs, and done. Right?", "de": "Ein paar Regler drehen, fertig. Oder?", "tr": "Birkaç ayarla oynarsın, olur biter. Öyle mi?"}
-   ]},
-  {"id": "f1", "type": "moti", "set": "lab", "shadow": "eyes", "music": "play",
-   "acts": [{"on": 0, "pose": "show"}, {"on": 1, "pose": "think"}],
-   "show": [{"on": 0, "icon": "music", "label": {"en": "change the tones", "de": "Klang ändern"}}, {"on": 1, "icon": "question", "label": {"en": "which is me?", "de": "welche?"}}],
+    {
+     "en": "So why not fix the recording until it sounds like you?",
+     "de": "Warum nicht die Aufnahme bearbeiten, bis sie nach dir klingt?",
+     "tr": "Peki kaydı, sana benzeyene kadar düzeltemez miyiz?"
+    },
+    {
+     "en": "Turn a few knobs, and done. Right?",
+     "de": "Ein paar Regler drehen, fertig. Oder?",
+     "tr": "Birkaç ayarla oynarsın, olur biter. Öyle mi?"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "moti",
+   "set": "lab",
+   "shadow": "eyes",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "show"
+    },
+    {
+     "on": 1,
+     "pose": "think"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "music",
+     "label": {
+      "en": "change the tones",
+      "de": "Klang ändern"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "question",
+     "label": {
+      "en": "which is me?",
+      "de": "welche?"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Researchers in Japan tried it. They reshaped the tones of recordings.", "de": "In Japan wurde das versucht: Man formte den Klang von Aufnahmen um.", "tr": "Japonya'da bunu denediler: Kayıtların tonlarıyla oynadılar."},
-    {"en": "Then students picked the version that sounded most like them.", "de": "Dann wählten Studierende die Version, die am meisten nach ihnen klang.", "tr": "Sonra öğrenciler kendilerine en çok benzeyen hâli seçti."}
-   ]},
-  {"id": "f2", "type": "crowd", "bg": "navy", "music": "play", "total": 10, "value": 8, "on": 0, "pose": "surprised",
-   "label": {"en": "8 of 10 chose an edited voice", "de": "8 von 10 wählten eine bearbeitete"},
+    {
+     "en": "Researchers in Japan tried it. They reshaped the tones of recordings.",
+     "de": "In Japan wurde das versucht: Man formte den Klang von Aufnahmen um.",
+     "tr": "Japonya'da bunu denediler: Kayıtların tonlarıyla oynadılar."
+    },
+    {
+     "en": "Then students picked the version that sounded most like them.",
+     "de": "Dann wählten Studierende die Version, die am meisten nach ihnen klang.",
+     "tr": "Sonra öğrenciler kendilerine en çok benzeyen hâli seçti."
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "crowd",
+   "bg": "navy",
+   "music": "play",
+   "total": 10,
+   "value": 8,
+   "on": 0,
+   "pose": "surprised",
+   "label": {
+    "en": "8 of 10 chose an edited voice",
+    "de": "8 von 10 wählten eine bearbeitete"
+   },
    "source": "Kimura & Yotsumoto, PLOS One 2018",
    "lines": [
-    {"en": "Of ten students, eight chose an edited voice.", "de": "Von zehn wählten acht eine bearbeitete Stimme.", "tr": "On öğrenciden sekizi değiştirilmiş bir sesi seçti."},
-    {"en": "Only two picked the plain recording, untouched.", "de": "Nur zwei nahmen die unveränderte Aufnahme.", "tr": "Yalnızca ikisi hiç dokunulmamış kaydı seçti."}
-   ]},
-  {"id": "f7", "type": "focus", "bg": "plum", "music": "think", "hot": 0, "add": 1.6,
-   "icons": ["speaker", "music", "mic", "phone", "ear", "wind"], "highlight": "question",
-   "label": {"en": "NO SINGLE FILTER", "de": "KEIN FILTER FÜR ALLE"},
+    {
+     "en": "Of ten students, eight chose an edited voice.",
+     "de": "Von zehn wählten acht eine bearbeitete Stimme.",
+     "tr": "On öğrenciden sekizi değiştirilmiş bir sesi seçti."
+    },
+    {
+     "en": "Only two picked the plain recording, untouched.",
+     "de": "Nur zwei nahmen die unveränderte Aufnahme.",
+     "tr": "Yalnızca ikisi hiç dokunulmamış kaydı seçti."
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "type": "focus",
+   "bg": "plum",
+   "music": "think",
+   "hot": 0,
+   "add": 1.6,
+   "icons": [
+    "speaker",
+    "music",
+    "mic",
+    "phone",
+    "ear",
+    "wind"
+   ],
+   "highlight": "question",
+   "label": {
+    "en": "NO SINGLE FILTER",
+    "de": "KEIN FILTER FÜR ALLE"
+   },
    "lines": [
-    {"en": "But they did not agree on the edit. No filter worked for everyone.", "de": "Einig waren sie nicht. Kein Filter passte für alle.", "tr": "Ama hangi değişiklik, onda anlaşamadılar. Herkese uyan tek filtre yok."},
-    {"en": "Even tuning it by themselves won only twice.", "de": "Selbst eingestellt gewann die Stimme nur zweimal.", "tr": "Kendi elleriyle ayarladıkları ses bile yalnızca iki kişide kazandı."}
-   ]},
-  {"id": "f5", "type": "moti", "set": "night", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "think"}, {"on": 1, "pose": "proud"}],
-   "show": [{"on": 0, "icon": "clock", "label": {"en": "two days later", "de": "zwei Tage später"}}, {"on": 1, "icon": "person", "label": {"en": "each their own", "de": "jeder anders"}}],
+    {
+     "en": "But they did not agree on the edit. No filter worked for everyone.",
+     "de": "Einig waren sie nicht. Kein Filter passte für alle.",
+     "tr": "Ama hangi değişiklik, onda anlaşamadılar. Herkese uyan tek filtre yok."
+    },
+    {
+     "en": "Even tuning it by themselves won only twice.",
+     "de": "Selbst eingestellt gewann die Stimme nur zweimal.",
+     "tr": "Kendi elleriyle ayarladıkları ses bile yalnızca iki kişide kazandı."
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "type": "moti",
+   "set": "night",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "think"
+    },
+    {
+     "on": 1,
+     "pose": "proud"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "clock",
+     "label": {
+      "en": "two days later",
+      "de": "zwei Tage später"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "person",
+     "label": {
+      "en": "each their own",
+      "de": "jeder anders"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Two days later, they rated the voices much the same way.", "de": "Zwei Tage später urteilten sie fast genauso.", "tr": "İki gün sonra sesleri neredeyse aynı biçimde puanladılar."},
-    {"en": "So it was no lucky guess. Each person had their own match.", "de": "Also kein Zufallstreffer. Jeder hatte seine eigene Version.", "tr": "Yani rastgele tahmin değildi. Herkesin kendine ait bir karşılığı vardı."}
-   ]},
-  {"id": "f3", "type": "chain", "bg": "teal", "music": "think",
-   "title": {"en": "ADD THE SHAKE BACK", "de": "DAS ZITTERN ZURÜCKGEBEN"},
+    {
+     "en": "Two days later, they rated the voices much the same way.",
+     "de": "Zwei Tage später urteilten sie fast genauso.",
+     "tr": "İki gün sonra sesleri neredeyse aynı biçimde puanladılar."
+    },
+    {
+     "en": "So it was no lucky guess. Each person had their own match.",
+     "de": "Also kein Zufallstreffer. Jeder hatte seine eigene Version.",
+     "tr": "Yani rastgele tahmin değildi. Herkesin kendine ait bir karşılığı vardı."
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "chain",
+   "bg": "teal",
+   "music": "think",
+   "title": {
+    "en": "ADD THE SHAKE BACK",
+    "de": "DAS ZITTERN ZURÜCKGEBEN"
+   },
    "items": [
-    {"icon": "speaker", "name": {"en": "A voice plays", "de": "Eine Stimme läuft"}, "on": 0},
-    {"icon": "bolt", "name": {"en": "Plus bone vibration", "de": "Plus Knochenschwingung"}, "on": 1},
-    {"icon": "person", "name": {"en": "Me or not? Easier", "de": "Ich oder nicht? Leichter"}, "on": 2}
+    {
+     "icon": "speaker",
+     "name": {
+      "en": "A voice plays",
+      "de": "Eine Stimme läuft"
+     },
+     "on": 0
+    },
+    {
+     "icon": "bolt",
+     "name": {
+      "en": "Plus bone vibration",
+      "de": "Plus Knochenschwingung"
+     },
+     "on": 1
+    },
+    {
+     "icon": "person",
+     "name": {
+      "en": "Me or not? Easier",
+      "de": "Ich oder nicht? Leichter"
+     },
+     "on": 2
+    }
    ],
    "source": "Orepic et al., Royal Society Open Science 2023",
    "lines": [
-    {"en": "Another team left the sound alone and played voices to people.", "de": "Ein anderes Team spielte Leuten Stimmen vor.", "tr": "Başka bir ekip insanlara sesler dinletti."},
-    {"en": "Then they added the missing piece: vibration through the bone.", "de": "Dann kam das fehlende Stück dazu: Schwingung über den Knochen.", "tr": "Sonra eksik parçayı eklediler: kemikten gelen titreşim."},
-    {"en": "Telling your own voice from a stranger's got easier.", "de": "Die eigene Stimme von fremden zu unterscheiden fiel leichter.", "tr": "Kendi sesini başkasınınkinden ayırmak kolaylaştı."}
-   ]},
-  {"id": "f4", "type": "moti", "set": "room", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "unimpressed"}, {"on": 1, "pose": "proud"}],
-   "show": [{"on": 0, "icon": "person", "label": {"en": "other voices: no gain", "de": "andere: kein Vorteil"}}, {"on": 1, "icon": "bolt", "label": {"en": "with a buzz", "de": "mit Summen"}}],
+    {
+     "en": "Another team left the sound alone and played voices to people.",
+     "de": "Ein anderes Team spielte Leuten Stimmen vor.",
+     "tr": "Başka bir ekip insanlara sesler dinletti."
+    },
+    {
+     "en": "Then they added the missing piece: vibration through the bone.",
+     "de": "Dann kam das fehlende Stück dazu: Schwingung über den Knochen.",
+     "tr": "Sonra eksik parçayı eklediler: kemikten gelen titreşim."
+    },
+    {
+     "en": "Telling your own voice from a stranger's got easier.",
+     "de": "Die eigene Stimme von fremden zu unterscheiden fiel leichter.",
+     "tr": "Kendi sesini başkasınınkinden ayırmak kolaylaştı."
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "type": "moti",
+   "set": "room",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "unimpressed"
+    },
+    {
+     "on": 1,
+     "pose": "proud"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "person",
+     "label": {
+      "en": "other voices: no gain",
+      "de": "andere: kein Vorteil"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "bolt",
+     "label": {
+      "en": "with a buzz",
+      "de": "mit Summen"
+     }
+    }
+   ],
    "lines": [
-    {"en": "For telling other people apart, the buzz added nothing.", "de": "Beim Unterscheiden anderer half die Vibration nicht.", "tr": "Başka insanları ayırt etmekte ise titreşim bir şey katmadı."},
-    {"en": "So to you, your voice is not only a sound. It comes with a feeling.", "de": "Deine Stimme ist für dich nicht nur Klang. Du spürst sie auch.", "tr": "Yani sesin senin için sadece ses değil; bir de hissi var."}
-   ]},
-  {"id": "q5", "type": "question", "bg": "plum", "music": "think", "pose": "curious",
-   "text": {"en": "Do you even know your own voice?", "de": "Kennst du deine Stimme überhaupt?"},
+    {
+     "en": "For telling other people apart, the buzz added nothing.",
+     "de": "Beim Unterscheiden anderer half die Vibration nicht.",
+     "tr": "Başka insanları ayırt etmekte ise titreşim bir şey katmadı."
+    },
+    {
+     "en": "So to you, your voice is not only a sound. It comes with a feeling.",
+     "de": "Deine Stimme ist für dich nicht nur Klang. Du spürst sie auch.",
+     "tr": "Yani sesin senin için sadece ses değil; bir de hissi var."
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "question",
+   "bg": "plum",
+   "music": "think",
+   "pose": "curious",
+   "text": {
+    "en": "Do you even know your own voice?",
+    "de": "Kennst du deine Stimme überhaupt?"
+   },
    "lines": [
-    {"en": "Here is an awkward question. Would you even recognise yourself?", "de": "Eine unangenehme Frage: Würdest du dich überhaupt erkennen?", "tr": "Biraz garip bir soru: Kendi sesini tanır mısın ki?"},
-    {"en": "It sounds silly. The answer is not.", "de": "Klingt albern. Die Antwort ist es nicht.", "tr": "Saçma gibi geliyor. Cevabı hiç de saçma değil."}
-   ]},
-  {"id": "l1", "type": "compare", "bg": "navy", "music": "play",
-   "title": {"en": "TWO QUESTIONS, SAME EARS", "de": "ZWEI FRAGEN, GLEICHE OHREN"},
+    {
+     "en": "Here is an awkward question. Would you even recognise yourself?",
+     "de": "Eine unangenehme Frage: Würdest du dich überhaupt erkennen?",
+     "tr": "Biraz garip bir soru: Kendi sesini tanır mısın ki?"
+    },
+    {
+     "en": "It sounds silly. The answer is not.",
+     "de": "Klingt albern. Die Antwort ist es nicht.",
+     "tr": "Saçma gibi geliyor. Cevabı hiç de saçma değil."
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "type": "compare",
+   "bg": "navy",
+   "music": "play",
+   "title": {
+    "en": "TWO QUESTIONS, SAME EARS",
+    "de": "ZWEI FRAGEN, GLEICHE OHREN"
+   },
    "items": [
-    {"icon": "ear", "name": {"en": "Same speaker?", "de": "Gleiche Person?"}, "sub": {"en": "two words", "de": "zwei Wörter"}, "on": 1, "mark": "check", "markText": {"en": "did better", "de": "klappte besser"}},
-    {"icon": "question", "name": {"en": "Is this you?", "de": "Bist das du?"}, "sub": {"en": "asked directly", "de": "direkt gefragt"}, "on": 2, "mark": "cross", "markText": {"en": "did worse", "de": "klappte schlechter"}}
+    {
+     "icon": "ear",
+     "name": {
+      "en": "Same speaker?",
+      "de": "Gleiche Person?"
+     },
+     "sub": {
+      "en": "two words",
+      "de": "zwei Wörter"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "did better",
+      "de": "klappte besser"
+     }
+    },
+    {
+     "icon": "question",
+     "name": {
+      "en": "Is this you?",
+      "de": "Bist das du?"
+     },
+     "sub": {
+      "en": "asked directly",
+      "de": "direkt gefragt"
+     },
+     "on": 2,
+     "mark": "cross",
+     "markText": {
+      "en": "did worse",
+      "de": "klappte schlechter"
+     }
+    }
    ],
    "source": "Candini et al., Brain and Cognition 2014",
    "lines": [
-    {"en": "In one test, people heard words from themselves, friends and strangers.", "de": "Im Test hörte man Wörter von sich, Bekannten und Fremden.", "tr": "Bir testte insanlar kendilerinden, tanıdıklardan ve yabancılardan sözcükler duydu."},
-    {"en": "Asked whether two clips had the same speaker, they did well.", "de": "War es zweimal dieselbe Person? Das ging recht gut.", "tr": "“İki kayıt aynı kişiden mi?” sorusunda iyiydiler."},
-    {"en": "Asked whether it was them, they were worse than at spotting others.", "de": "Bei der Frage „Bist das du?“ waren sie schlechter als bei anderen.", "tr": "“Bu sen misin?” sorusunda ise başkalarını tanımaktan daha kötüydüler."}
-   ]},
-  {"id": "l4", "type": "focus", "bg": "teal", "music": "think", "hot": 2, "add": 0.3,
-   "icons": ["person", "ear", "phone", "laugh", "book", "music"], "highlight": "heart",
-   "label": {"en": "EASY TO MIX UP", "de": "LEICHT VERWECHSELT"},
+    {
+     "en": "In one test, people heard words from themselves, friends and strangers.",
+     "de": "Im Test hörte man Wörter von sich, Bekannten und Fremden.",
+     "tr": "Bir testte insanlar kendilerinden, tanıdıklardan ve yabancılardan sözcükler duydu."
+    },
+    {
+     "en": "Asked whether two clips had the same speaker, they did well.",
+     "de": "War es zweimal dieselbe Person? Das ging recht gut.",
+     "tr": "“İki kayıt aynı kişiden mi?” sorusunda iyiydiler."
+    },
+    {
+     "en": "Asked whether it was them, they were worse than at spotting others.",
+     "de": "Bei der Frage „Bist das du?“ waren sie schlechter als bei anderen.",
+     "tr": "“Bu sen misin?” sorusunda ise başkalarını tanımaktan daha kötüydüler."
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "type": "focus",
+   "bg": "teal",
+   "music": "think",
+   "hot": 2,
+   "add": 0.3,
+   "icons": [
+    "person",
+    "ear",
+    "phone",
+    "laugh",
+    "book",
+    "music"
+   ],
+   "highlight": "heart",
+   "label": {
+    "en": "EASY TO MIX UP",
+    "de": "LEICHT VERWECHSELT"
+   },
    "lines": [
-    {"en": "Another study found something odd about these mix-ups.", "de": "Eine andere Studie fand etwas Seltsames bei Verwechslungen.", "tr": "Başka bir çalışma bu karışıklıklarda tuhaf bir şey buldu."},
-    {"en": "Your own voice gets confused more with voices you know well.", "de": "Die eigene Stimme wird eher mit vertrauten verwechselt.", "tr": "İnsanlar kendi sesini daha çok tanıdık seslerle karıştırıyor."},
-    {"en": "More than with strangers, even when those sound just as close.", "de": "Häufiger als mit fremden, die ebenso ähnlich klingen.", "tr": "Benzerlik aynı olsa bile, yabancılardan çok onlarla karıştırıyor."}
-   ]},
-  {"id": "l2", "type": "moti", "set": "night", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "proud"}, {"on": 1, "pose": "surprised"}],
-   "show": [{"on": 0, "icon": "music", "label": {"en": "only high parts left", "de": "nur die Höhen"}}, {"on": 1, "icon": "star", "label": {"en": "still me", "de": "immer noch ich"}}],
+    {
+     "en": "Another study found something odd about these mix-ups.",
+     "de": "Eine andere Studie fand etwas Seltsames bei Verwechslungen.",
+     "tr": "Başka bir çalışma bu karışıklıklarda tuhaf bir şey buldu."
+    },
+    {
+     "en": "Your own voice gets confused more with voices you know well.",
+     "de": "Die eigene Stimme wird eher mit vertrauten verwechselt.",
+     "tr": "İnsanlar kendi sesini daha çok tanıdık seslerle karıştırıyor."
+    },
+    {
+     "en": "More than with strangers, even when those sound just as close.",
+     "de": "Häufiger als mit fremden, die ebenso ähnlich klingen.",
+     "tr": "Benzerlik aynı olsa bile, yabancılardan çok onlarla karıştırıyor."
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "moti",
+   "set": "night",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "proud"
+    },
+    {
+     "on": 1,
+     "pose": "surprised"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "music",
+     "label": {
+      "en": "only high parts left",
+      "de": "nur die Höhen"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "star",
+     "label": {
+      "en": "still me",
+      "de": "immer noch ich"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Yet another test stripped voices down to their highest parts.", "de": "Ein anderer Test ließ von Stimmen nur die Höhen übrig.", "tr": "Başka bir testte seslerin yalnızca en tiz kısımları bırakıldı."},
-    {"en": "Listeners then spotted themselves better than a fellow student.", "de": "Trotzdem erkannte man sich selbst besser als andere.", "tr": "Buna rağmen dinleyiciler kendilerini bir tanıdıktan daha iyi seçti."}
-   ]},
-  {"id": "l3", "type": "chain", "bg": "plum", "music": "tense",
-   "title": {"en": "YOUR SKIN HAS AN OPINION", "de": "DEINE HAUT MEINT AUCH WAS"},
+    {
+     "en": "Yet another test stripped voices down to their highest parts.",
+     "de": "Ein anderer Test ließ von Stimmen nur die Höhen übrig.",
+     "tr": "Başka bir testte seslerin yalnızca en tiz kısımları bırakıldı."
+    },
+    {
+     "en": "Listeners then spotted themselves better than a fellow student.",
+     "de": "Trotzdem erkannte man sich selbst besser als andere.",
+     "tr": "Buna rağmen dinleyiciler kendilerini bir tanıdıktan daha iyi seçti."
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "type": "chain",
+   "bg": "plum",
+   "music": "tense",
+   "title": {
+    "en": "YOUR SKIN HAS AN OPINION",
+    "de": "DEINE HAUT MEINT AUCH WAS"
+   },
    "items": [
-    {"icon": "speaker", "name": {"en": "A voice plays", "de": "Stimme läuft"}, "on": 0},
-    {"icon": "hand", "name": {"en": "Skin reacts", "de": "Haut reagiert"}, "on": 1},
-    {"icon": "question", "name": {"en": "Words disagree", "de": "Worte widersprechen"}, "on": 2}
+    {
+     "icon": "speaker",
+     "name": {
+      "en": "A voice plays",
+      "de": "Stimme läuft"
+     },
+     "on": 0
+    },
+    {
+     "icon": "hand",
+     "name": {
+      "en": "Skin reacts",
+      "de": "Haut reagiert"
+     },
+     "on": 1
+    },
+    {
+     "icon": "question",
+     "name": {
+      "en": "Words disagree",
+      "de": "Worte widersprechen"
+     },
+     "on": 2
+    }
    ],
    "source": "Gibbins & Douglas, 1985 (reply to Sackeim & Gur)",
    "lines": [
-    {"en": "Old experiments also measured tiny changes in the skin.", "de": "Alte Versuche maßen auch kleine Veränderungen der Haut.", "tr": "Eski deneylerde derideki küçük değişimler de ölçüldü."},
-    {"en": "Sometimes the skin and the spoken answer told different stories.", "de": "Manchmal erzählten Haut und Antwort zwei Geschichten.", "tr": "Bazen derinin tepkisi ile verilen cevap birbirini tutmadı."},
-    {"en": "But other researchers saw it with other voices too, so it is disputed.", "de": "Andere sahen das auch bei fremden Stimmen, es ist also umstritten.", "tr": "Ama başkaları bunu yabancı seslerde de gördü; konu hâlâ tartışmalı."}
-   ]},
-  {"id": "q6", "type": "question", "bg": "navy", "music": "think", "pose": "shrug",
-   "text": {"en": "Do you really hate your voice?", "de": "Magst du deine Stimme wirklich nicht?"},
+    {
+     "en": "Old experiments also measured tiny changes in the skin.",
+     "de": "Alte Versuche maßen auch kleine Veränderungen der Haut.",
+     "tr": "Eski deneylerde derideki küçük değişimler de ölçüldü."
+    },
+    {
+     "en": "Sometimes the skin and the spoken answer told different stories.",
+     "de": "Manchmal erzählten Haut und Antwort zwei Geschichten.",
+     "tr": "Bazen derinin tepkisi ile verilen cevap birbirini tutmadı."
+    },
+    {
+     "en": "But other researchers saw it with other voices too, so it is disputed.",
+     "de": "Andere sahen das auch bei fremden Stimmen, es ist also umstritten.",
+     "tr": "Ama başkaları bunu yabancı seslerde de gördü; konu hâlâ tartışmalı."
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "question",
+   "bg": "navy",
+   "music": "think",
+   "pose": "shrug",
+   "text": {
+    "en": "Do you really hate your voice?",
+    "de": "Magst du deine Stimme wirklich nicht?"
+   },
    "lines": [
-    {"en": "One last question. Do you really dislike that voice?", "de": "Eine letzte Frage: Magst du diese Stimme wirklich nicht?", "tr": "Son bir soru: O sesi gerçekten sevmiyor musun?"},
-    {"en": "One experiment found a sneaky way to ask.", "de": "Ein Experiment fragte auf ziemlich listige Art.", "tr": "Bir deney bunu kurnazca bir yoldan sordu."}
-   ]},
-  {"id": "h1", "type": "custom", "component": "voice-lineup", "seconds": 24, "music": "play",
-   "sfx": [{"at": 0.6, "s": "pop"}, {"at": 4.7, "s": "tick"}, {"at": 9.3, "s": "ding"}, {"at": 13.5, "s": "up"}, {"at": 19.5, "s": "whoosh"}, {"at": 20.7, "s": "ding"}],
+    {
+     "en": "One last question. Do you really dislike that voice?",
+     "de": "Eine letzte Frage: Magst du diese Stimme wirklich nicht?",
+     "tr": "Son bir soru: O sesi gerçekten sevmiyor musun?"
+    },
+    {
+     "en": "One experiment found a sneaky way to ask.",
+     "de": "Ein Experiment fragte auf ziemlich listige Art.",
+     "tr": "Bir deney bunu kurnazca bir yoldan sordu."
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "type": "custom",
+   "component": "voice-lineup",
+   "seconds": 24,
+   "music": "play",
+   "sfx": [
+    {
+     "at": 0.6,
+     "s": "pop"
+    },
+    {
+     "at": 4.7,
+     "s": "tick"
+    },
+    {
+     "at": 9.3,
+     "s": "ding"
+    },
+    {
+     "at": 13.5,
+     "s": "up"
+    },
+    {
+     "at": 19.5,
+     "s": "whoosh"
+    },
+    {
+     "at": 20.7,
+     "s": "ding"
+    }
+   ],
    "lines": [
-    {"en": "Eighty people rated how attractive some recorded voices sounded.", "de": "Achtzig Leute bewerteten, wie anziehend Stimmen klingen.", "tr": "Seksen kişi, kayıtlı seslerin ne kadar çekici olduğunu puanladı.", "at": 0.3},
-    {"en": "Secretly, their own voices were mixed into the pile.", "de": "Heimlich waren ihre eigenen Stimmen daruntergemischt.", "tr": "Gizlice, kendi sesleri de arasına karıştırılmıştı.", "at": 4.6},
-    {"en": "Most of them apparently did not notice.", "de": "Die meisten merkten es offenbar nicht.", "tr": "Çoğu anlaşılan bunu fark etmedi.", "at": 9.0},
-    {"en": "And one kind of voice got surprisingly generous marks.", "de": "Und eine Stimme bekam auffallend gute Noten.", "tr": "Ve bir sese şaşırtıcı derecede cömert puan verildi.", "at": 13.2},
-    {"en": "It was their own.", "de": "Es war die eigene.", "tr": "Kendi sesleriydi.", "at": 19.4}
-   ]},
-  {"id": "h2", "type": "compare", "bg": "plum", "music": "warm",
-   "title": {"en": "THEIR OWN VOICE", "de": "DIE EIGENE STIMME"},
+    {
+     "en": "Eighty people rated how attractive some recorded voices sounded.",
+     "de": "Achtzig Leute bewerteten, wie anziehend Stimmen klingen.",
+     "tr": "Seksen kişi, kayıtlı seslerin ne kadar çekici olduğunu puanladı.",
+     "at": 0.3
+    },
+    {
+     "en": "Secretly, their own voices were mixed into the pile.",
+     "de": "Heimlich waren ihre eigenen Stimmen daruntergemischt.",
+     "tr": "Gizlice, kendi sesleri de arasına karıştırılmıştı.",
+     "at": 4.6
+    },
+    {
+     "en": "Most of them apparently did not notice.",
+     "de": "Die meisten merkten es offenbar nicht.",
+     "tr": "Çoğu anlaşılan bunu fark etmedi.",
+     "at": 9.0
+    },
+    {
+     "en": "And one kind of voice got surprisingly generous marks.",
+     "de": "Und eine Stimme bekam auffallend gute Noten.",
+     "tr": "Ve bir sese şaşırtıcı derecede cömert puan verildi.",
+     "at": 13.2
+    },
+    {
+     "en": "It was their own.",
+     "de": "Es war die eigene.",
+     "tr": "Kendi sesleriydi.",
+     "at": 19.4
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "type": "compare",
+   "bg": "plum",
+   "music": "warm",
+   "title": {
+    "en": "THEIR OWN VOICE",
+    "de": "DIE EIGENE STIMME"
+   },
    "items": [
-    {"icon": "ear", "name": {"en": "Other listeners", "de": "Andere"}, "sub": {"en": "rating that voice", "de": "über diese Stimme"}, "on": 0, "mark": "cross", "markText": {"en": "lower marks", "de": "weniger Punkte"}},
-    {"icon": "person", "name": {"en": "The owner", "de": "Man selbst"}, "sub": {"en": "not knowing", "de": "ohne es zu wissen"}, "on": 0, "mark": "check", "markText": {"en": "higher marks", "de": "mehr Punkte"}}
+    {
+     "icon": "ear",
+     "name": {
+      "en": "Other listeners",
+      "de": "Andere"
+     },
+     "sub": {
+      "en": "rating that voice",
+      "de": "über diese Stimme"
+     },
+     "on": 0,
+     "mark": "cross",
+     "markText": {
+      "en": "lower marks",
+      "de": "weniger Punkte"
+     }
+    },
+    {
+     "icon": "person",
+     "name": {
+      "en": "The owner",
+      "de": "Man selbst"
+     },
+     "sub": {
+      "en": "not knowing",
+      "de": "ohne es zu wissen"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "higher marks",
+      "de": "mehr Punkte"
+     }
+    }
    ],
    "source": "Hughes & Harrison, 2013",
    "lines": [
-    {"en": "They scored their voice higher than other listeners scored it.", "de": "Sie bewerteten ihre Stimme höher, als andere es taten.", "tr": "Kendi seslerine, başkalarının verdiğinden yüksek puan verdiler."},
-    {"en": "And higher than they scored other people's voices.", "de": "Und höher als die Stimmen der anderen.", "tr": "Üstelik başkalarının seslerine verdiklerinden de yüksek."},
-    {"en": "So you may well like your voice, until you learn it is yours.", "de": "Vielleicht magst du deine Stimme, bis du weißt, dass sie deine ist.", "tr": "Demek ki sesini, senin olduğunu öğrenene kadar beğeniyor olabilirsin."}
-   ]},
-  {"id": "h3", "type": "moti", "set": "lab", "shadow": "eyes", "music": "warm",
-   "acts": [{"on": 0, "pose": "think"}, {"on": 1, "pose": "proud"}],
-   "show": [{"on": 0, "icon": "clock", "label": {"en": "familiar", "de": "vertraut"}}, {"on": 1, "icon": "heart", "label": {"en": "it is mine", "de": "gehört mir"}}],
+    {
+     "en": "They scored their voice higher than other listeners scored it.",
+     "de": "Sie bewerteten ihre Stimme höher, als andere es taten.",
+     "tr": "Kendi seslerine, başkalarının verdiğinden yüksek puan verdiler."
+    },
+    {
+     "en": "And higher than they scored other people's voices.",
+     "de": "Und höher als die Stimmen der anderen.",
+     "tr": "Üstelik başkalarının seslerine verdiklerinden de yüksek."
+    },
+    {
+     "en": "So you may well like your voice, until you learn it is yours.",
+     "de": "Vielleicht magst du deine Stimme, bis du weißt, dass sie deine ist.",
+     "tr": "Demek ki sesini, senin olduğunu öğrenene kadar beğeniyor olabilirsin."
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "type": "moti",
+   "set": "lab",
+   "shadow": "eyes",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "think"
+    },
+    {
+     "on": 1,
+     "pose": "proud"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "clock",
+     "label": {
+      "en": "familiar",
+      "de": "vertraut"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "heart",
+     "label": {
+      "en": "it is mine",
+      "de": "gehört mir"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Why? One idea: we warm to things we know well.", "de": "Warum? Eine Idee: Wir mögen, was wir gut kennen.", "tr": "Neden? Bir fikir: İyi bildiğimiz şeylere ısınırız."},
-    {"en": "The authors add another: we tend to favour what is ours.", "de": "Dazu kommt wohl: Wir bevorzugen, was zu uns gehört.", "tr": "Araştırmacılar bir de şunu ekliyor: Bize ait olanı kayırırız."}
-   ]},
-  {"id": "m0", "type": "question", "bg": "plum", "music": "think", "pose": "curious",
-   "text": {"en": "Is it only voices?", "de": "Geht das nur Stimmen so?"},
+    {
+     "en": "Why? One idea: we warm to things we know well.",
+     "de": "Warum? Eine Idee: Wir mögen, was wir gut kennen.",
+     "tr": "Neden? Bir fikir: İyi bildiğimiz şeylere ısınırız."
+    },
+    {
+     "en": "The authors add another: we tend to favour what is ours.",
+     "de": "Dazu kommt wohl: Wir bevorzugen, was zu uns gehört.",
+     "tr": "Araştırmacılar bir de şunu ekliyor: Bize ait olanı kayırırız."
+    }
+   ]
+  },
+  {
+   "id": "m0",
+   "type": "question",
+   "bg": "plum",
+   "music": "think",
+   "pose": "curious",
+   "text": {
+    "en": "Is it only voices?",
+    "de": "Geht das nur Stimmen so?"
+   },
    "lines": [
-    {"en": "Your face plays a similar trick.", "de": "Dein Gesicht spielt ein ähnliches Spiel.", "tr": "Yüzün de benzer bir oyun oynuyor."}
-   ]},
-  {"id": "m1", "type": "compare", "bg": "teal", "music": "play",
-   "title": {"en": "THE SAME GAME WITH FACES", "de": "DASSELBE MIT GESICHTERN"},
+    {
+     "en": "Your face plays a similar trick.",
+     "de": "Dein Gesicht spielt ein ähnliches Spiel.",
+     "tr": "Yüzün de benzer bir oyun oynuyor."
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "compare",
+   "bg": "teal",
+   "music": "play",
+   "title": {
+    "en": "THE SAME GAME WITH FACES",
+    "de": "DASSELBE MIT GESICHTERN"
+   },
    "items": [
-    {"icon": "mirror", "name": {"en": "You prefer", "de": "Du magst lieber"}, "sub": {"en": "your own face", "de": "dein eigenes Gesicht"}, "on": 0, "mark": "check", "markText": {"en": "mirrored", "de": "gespiegelt"}},
-    {"icon": "photo", "name": {"en": "Friends prefer", "de": "Freunde mögen"}, "sub": {"en": "your face", "de": "dein Gesicht"}, "on": 1, "mark": "check", "markText": {"en": "not mirrored", "de": "ungespiegelt"}}
+    {
+     "icon": "mirror",
+     "name": {
+      "en": "You prefer",
+      "de": "Du magst lieber"
+     },
+     "sub": {
+      "en": "your own face",
+      "de": "dein eigenes Gesicht"
+     },
+     "on": 0,
+     "mark": "check",
+     "markText": {
+      "en": "mirrored",
+      "de": "gespiegelt"
+     }
+    },
+    {
+     "icon": "photo",
+     "name": {
+      "en": "Friends prefer",
+      "de": "Freunde mögen"
+     },
+     "sub": {
+      "en": "your face",
+      "de": "dein Gesicht"
+     },
+     "on": 1,
+     "mark": "check",
+     "markText": {
+      "en": "not mirrored",
+      "de": "ungespiegelt"
+     }
+    }
    ],
    "source": "Mita, Dermer & Knight, 1977",
    "lines": [
-    {"en": "People preferred a mirrored photo of their own face.", "de": "Man mochte das eigene Gesicht lieber gespiegelt.", "tr": "İnsanlar kendi yüzlerinin aynadaki hâlini daha çok beğendi."},
-    {"en": "Their friends preferred the normal one. Each liked what they knew.", "de": "Freunde mochten das normale. Jeder mag, was er kennt.", "tr": "Arkadaşları ise normal fotoğrafı. Herkes alıştığını seviyor."}
-   ]},
-  {"id": "p1", "type": "moti", "set": "room", "shadow": "copy", "music": "play",
-   "acts": [{"on": 0, "pose": "invite"}, {"on": 1, "pose": "curious"}, {"on": 2, "pose": "shrug"}],
-   "show": [{"on": 0, "icon": "mic", "label": {"en": "one sentence", "de": "ein Satz"}}, {"on": 1, "icon": "rotate", "label": {"en": "play it again", "de": "nochmal hören"}}],
-   "lines": [
-    {"en": "Want to test yourself? Record one ordinary sentence.", "de": "Willst du es testen? Nimm einen ganz normalen Satz auf.", "tr": "Kendini sınamak ister misin? Sıradan bir cümle kaydet."},
-    {"en": "Listen a few times today, and again tomorrow.", "de": "Hör ihn heute ein paarmal an und morgen noch mal.", "tr": "Bugün birkaç kez dinle, yarın bir daha."},
-    {"en": "Each time, notice the rhythm, the words, the little laugh.", "de": "Achte jedes Mal auf Tempo, Wörter und dein kleines Lachen.", "tr": "Her seferinde ritmine, sözcüklerine, küçük gülüşüne dikkat et."}
-   ]},
-  {"id": "p4", "type": "question", "bg": "teal", "music": "think", "pose": "think",
-   "text": {"en": "Will you love it?", "de": "Wirst du sie lieben?"},
-   "lines": [
-    {"en": "Nobody can promise that. It may just start to feel like you.", "de": "Versprechen kann das niemand. Vielleicht klingt sie bald nach dir.", "tr": "Bunun sözünü kimse veremez. Belki zamanla daha “sen” gelir."}
-   ]},
-  {"id": "p2", "type": "chain", "bg": "navy", "music": "warm",
-   "title": {"en": "THE STORY SO FAR", "de": "KURZ GESAGT"},
-   "items": [
-    {"icon": "person", "name": {"en": "You hear two roads", "de": "Du hörst zwei Wege"}, "on": 0},
-    {"icon": "phone", "name": {"en": "Recordings keep one", "de": "Aufnahmen nur einen"}, "on": 1},
-    {"icon": "ear", "name": {"en": "Others know that one", "de": "Andere kennen ihn"}, "on": 2}
+    {
+     "en": "People preferred a mirrored photo of their own face.",
+     "de": "Man mochte das eigene Gesicht lieber gespiegelt.",
+     "tr": "İnsanlar kendi yüzlerinin aynadaki hâlini daha çok beğendi."
+    },
+    {
+     "en": "Their friends preferred the normal one. Each liked what they knew.",
+     "de": "Freunde mochten das normale. Jeder mag, was er kennt.",
+     "tr": "Arkadaşları ise normal fotoğrafı. Herkes alıştığını seviyor."
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "moti",
+   "set": "room",
+   "shadow": "copy",
+   "music": "play",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "invite"
+    },
+    {
+     "on": 1,
+     "pose": "curious"
+    },
+    {
+     "on": 2,
+     "pose": "shrug"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "mic",
+     "label": {
+      "en": "one sentence",
+      "de": "ein Satz"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "rotate",
+     "label": {
+      "en": "play it again",
+      "de": "nochmal hören"
+     }
+    }
    ],
    "lines": [
-    {"en": "You hear yourself through air and through bone.", "de": "Du hörst dich über Luft und Knochen.", "tr": "Kendini hem havadan hem kemikten duyuyorsun."},
-    {"en": "The recording keeps only the air, so it surprises you.", "de": "Die Aufnahme behält nur die Luft, darum überrascht sie dich.", "tr": "Kayıtta yalnızca hava kalıyor, o yüzden şaşırıyorsun."},
-    {"en": "Everyone else has been hearing that road the whole time.", "de": "Alle anderen hören diesen Weg schon die ganze Zeit.", "tr": "Başkaları ise o yolu baştan beri duyuyor."}
-   ]},
-  {"id": "m3", "type": "question", "bg": "navy", "music": "think", "pose": "curious",
-   "text": {"en": "What did the shadow know?", "de": "Was wusste der Schatten?"},
+    {
+     "en": "Want to test yourself? Record one ordinary sentence.",
+     "de": "Willst du es testen? Nimm einen ganz normalen Satz auf.",
+     "tr": "Kendini sınamak ister misin? Sıradan bir cümle kaydet."
+    },
+    {
+     "en": "Listen a few times today, and again tomorrow.",
+     "de": "Hör ihn heute ein paarmal an und morgen noch mal.",
+     "tr": "Bugün birkaç kez dinle, yarın bir daha."
+    },
+    {
+     "en": "Each time, notice the rhythm, the words, the little laugh.",
+     "de": "Achte jedes Mal auf Tempo, Wörter und dein kleines Lachen.",
+     "tr": "Her seferinde ritmine, sözcüklerine, küçük gülüşüne dikkat et."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "question",
+   "bg": "teal",
+   "music": "think",
+   "pose": "think",
+   "text": {
+    "en": "Will you love it?",
+    "de": "Wirst du sie lieben?"
+   },
    "lines": [
-    {"en": "Now think about that shadow again.", "de": "Denk noch mal an den Schatten.", "tr": "Şimdi o gölgeyi bir daha düşün."}
-   ]},
-  {"id": "m2", "type": "moti", "set": "night", "shadow": "copy", "music": "warm",
-   "acts": [{"on": 0, "pose": "curious"}, {"on": 1, "pose": "surprised"}],
-   "show": [{"on": 0, "icon": "brain", "label": {"en": "not in his skull", "de": "nie im Schädel"}}, {"on": 1, "icon": "ear", "label": {"en": "air only", "de": "nur Luft"}}],
+    {
+     "en": "Nobody can promise that. It may just start to feel like you.",
+     "de": "Versprechen kann das niemand. Vielleicht klingt sie bald nach dir.",
+     "tr": "Bunun sözünü kimse veremez. Belki zamanla daha “sen” gelir."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "chain",
+   "bg": "navy",
+   "music": "warm",
+   "title": {
+    "en": "THE STORY SO FAR",
+    "de": "KURZ GESAGT"
+   },
+   "items": [
+    {
+     "icon": "person",
+     "name": {
+      "en": "You hear two roads",
+      "de": "Du hörst zwei Wege"
+     },
+     "on": 0
+    },
+    {
+     "icon": "phone",
+     "name": {
+      "en": "Recordings keep one",
+      "de": "Aufnahmen nur einen"
+     },
+     "on": 1
+    },
+    {
+     "icon": "ear",
+     "name": {
+      "en": "Others know that one",
+      "de": "Andere kennen ihn"
+     },
+     "on": 2
+    }
+   ],
    "lines": [
-    {"en": "It has always stood outside Moti. It never had his skull.", "de": "Er stand immer außerhalb. Motis Schädel hatte er nie.", "tr": "Hep Moti'nin dışında durdu. Onun kafatası hiç onda olmadı."},
-    {"en": "All it ever got was the air. So it knew that voice first.", "de": "Er bekam immer nur die Luft. Er kannte die Stimme längst.", "tr": "Ona hep yalnızca havadaki ses ulaştı. O sesi çoktan tanıyordu."}
-   ]},
-  {"id": "z1", "type": "custom", "component": "voice-end", "seconds": 18, "music": "warm",
-   "sfx": [{"at": 0.5, "s": "tick"}, {"at": 3.7, "s": "pop"}, {"at": 7.5, "s": "up"}, {"at": 11.4, "s": "up"}, {"at": 14.6, "s": "ding"}],
+    {
+     "en": "You hear yourself through air and through bone.",
+     "de": "Du hörst dich über Luft und Knochen.",
+     "tr": "Kendini hem havadan hem kemikten duyuyorsun."
+    },
+    {
+     "en": "The recording keeps only the air, so it surprises you.",
+     "de": "Die Aufnahme behält nur die Luft, darum überrascht sie dich.",
+     "tr": "Kayıtta yalnızca hava kalıyor, o yüzden şaşırıyorsun."
+    },
+    {
+     "en": "Everyone else has been hearing that road the whole time.",
+     "de": "Alle anderen hören diesen Weg schon die ganze Zeit.",
+     "tr": "Başkaları ise o yolu baştan beri duyuyor."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "type": "question",
+   "bg": "navy",
+   "music": "think",
+   "pose": "curious",
+   "text": {
+    "en": "What did the shadow know?",
+    "de": "Was wusste der Schatten?"
+   },
    "lines": [
-    {"en": "So Moti records one more message.", "de": "Also nimmt Moti noch eine Nachricht auf.", "tr": "Moti bir mesaj daha kaydediyor.", "at": 0.3},
-    {"en": "He presses play, and this time he keeps listening.", "de": "Er drückt auf Play, und diesmal hört er weiter zu.", "tr": "Oynat'a basıyor ve bu kez dinlemeye devam ediyor.", "at": 3.6},
-    {"en": "His shadow waves. That is the Moti it has always known.", "de": "Der Schatten winkt. So kennt er Moti schon immer.", "tr": "Gölgesi el sallıyor. Onun hep bildiği Moti bu.", "at": 7.3},
-    {"en": "This time, Moti waves back.", "de": "Diesmal winkt Moti zurück.", "tr": "Bu sefer Moti de el sallıyor.", "at": 11.4},
-    {"en": "Hello, me.", "de": "Hallo, ich.", "tr": "Merhaba, ben.", "at": 14.6}
-   ]},
-  {"id": "u1", "type": "outro", "icon": "music", "music": "play", "tail": 3.5,
-   "kicker": {"en": "NEXT QUESTION", "de": "NÄCHSTE FRAGE"},
-   "text": {"en": "Why do songs get stuck in your head?", "de": "Warum bleibt ein Ohrwurm hängen?"},
+    {
+     "en": "Now think about that shadow again.",
+     "de": "Denk noch mal an den Schatten.",
+     "tr": "Şimdi o gölgeyi bir daha düşün."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "type": "moti",
+   "set": "night",
+   "shadow": "copy",
+   "music": "warm",
+   "acts": [
+    {
+     "on": 0,
+     "pose": "curious"
+    },
+    {
+     "on": 1,
+     "pose": "surprised"
+    }
+   ],
+   "show": [
+    {
+     "on": 0,
+     "icon": "brain",
+     "label": {
+      "en": "not in his skull",
+      "de": "nie im Schädel"
+     }
+    },
+    {
+     "on": 1,
+     "icon": "ear",
+     "label": {
+      "en": "air only",
+      "de": "nur Luft"
+     }
+    }
+   ],
    "lines": [
-    {"en": "Next question: why does one silly song get stuck in your head?", "de": "Nächste Frage: Warum bleibt ein alberner Song im Kopf hängen?", "tr": "Sıradaki soru: Saçma bir şarkı neden kafana takılıp kalır?"}
-   ]}
+    {
+     "en": "It has always stood outside Moti. It never had his skull.",
+     "de": "Er stand immer außerhalb. Motis Schädel hatte er nie.",
+     "tr": "Hep Moti'nin dışında durdu. Onun kafatası hiç onda olmadı."
+    },
+    {
+     "en": "All it ever got was the air. So it knew that voice first.",
+     "de": "Er bekam immer nur die Luft. Er kannte die Stimme längst.",
+     "tr": "Ona hep yalnızca havadaki ses ulaştı. O sesi çoktan tanıyordu."
+    }
+   ]
+  },
+  {
+   "id": "z1",
+   "type": "custom",
+   "component": "voice-end",
+   "seconds": 18,
+   "music": "warm",
+   "sfx": [
+    {
+     "at": 0.5,
+     "s": "tick"
+    },
+    {
+     "at": 3.7,
+     "s": "pop"
+    },
+    {
+     "at": 7.5,
+     "s": "up"
+    },
+    {
+     "at": 11.4,
+     "s": "up"
+    },
+    {
+     "at": 14.6,
+     "s": "ding"
+    }
+   ],
+   "lines": [
+    {
+     "en": "So Moti records one more message.",
+     "de": "Also nimmt Moti noch eine Nachricht auf.",
+     "tr": "Moti bir mesaj daha kaydediyor.",
+     "at": 0.3
+    },
+    {
+     "en": "He presses play, and this time he keeps listening.",
+     "de": "Er drückt auf Play, und diesmal hört er weiter zu.",
+     "tr": "Oynat'a basıyor ve bu kez dinlemeye devam ediyor.",
+     "at": 3.6
+    },
+    {
+     "en": "His shadow waves. That is the Moti it has always known.",
+     "de": "Der Schatten winkt. So kennt er Moti schon immer.",
+     "tr": "Gölgesi el sallıyor. Onun hep bildiği Moti bu.",
+     "at": 7.3
+    },
+    {
+     "en": "This time, Moti waves back.",
+     "de": "Diesmal winkt Moti zurück.",
+     "tr": "Bu sefer Moti de el sallıyor.",
+     "at": 11.4
+    },
+    {
+     "en": "Hello, me.",
+     "de": "Hallo, ich.",
+     "tr": "Merhaba, ben.",
+     "at": 14.6
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "outro",
+   "icon": "music",
+   "music": "play",
+   "tail": 3.5,
+   "kicker": {
+    "en": "NEXT QUESTION",
+    "de": "NÄCHSTE FRAGE"
+   },
+   "text": {
+    "en": "Why do songs get stuck in your head?",
+    "de": "Warum bleibt ein Ohrwurm hängen?"
+   },
+   "lines": [
+    {
+     "en": "Next question: why does one silly song get stuck in your head?",
+     "de": "Nächste Frage: Warum bleibt ein alberner Song im Kopf hängen?",
+     "tr": "Sıradaki soru: Saçma bir şarkı neden kafana takılıp kalır?"
+    }
+   ]
+  }
  ],
- "thumb": {"text": {"en": "Is that me?!", "de": "Bin ich das?!"}, "pose": "wince", "icon": "mic", "bg": "plum"},
+ "thumb": {
+  "text": {
+   "en": "Is that me?!",
+   "de": "Bin ich das?!"
+  },
+  "pose": "wince",
+  "icon": "mic",
+  "bg": "plum"
+ },
  "youtube": {
   "description": {
    "en": "Moti plays back a voice message and does not know who is talking. His shadow does.\nWhy your own recorded voice sounds so strange, what happens when you close your ears and hum, and why you may like your voice after all, as long as you don't know it is yours.\n\nSimplifications: the two sound roads, the ear, the muscle and the rating cards are drawings, not the studies' equipment; the star ratings are illustrative. The earplug study used a bone vibrator, not speech. The muscle study measured people with a perforated eardrum. Several of these studies were small. The link between a brain's quieter response and the strange feeling is not proven.\n\nSources: Reinfeldt et al. 2010; Stenfelt & Reinfeldt 2007; Borg & Zakrisson 1975; Ventura et al. 2009; Kimura & Yotsumoto 2018; Orepic et al. 2023; Candini et al. 2014; Xu et al. 2013; Gibbins & Douglas 1985; Hughes & Harrison 2013; Mita et al. 1977.",
    "de": "Moti hört eine eigene Sprachnachricht und weiß nicht, wer da spricht. Der Schatten weiß es.\nWarum deine Stimme auf Aufnahmen so fremd klingt, was passiert, wenn du dir die Ohren zuhältst und summst, und warum du deine Stimme vielleicht doch magst, solange du nicht weißt, dass es deine ist.\n\nVereinfachungen: Die zwei Schallwege, das Ohr, der Muskel und die Bewertungskarten sind gezeichnet, nicht die Geräte der Studien; die Sterne sind nur Beispiele. Die Stöpsel-Studie nutzte einen Knochenvibrator, keine Sprache. Die Muskel-Studie maß Menschen mit Loch im Trommelfell. Mehrere Studien waren klein. Dass die schwächere Hirnantwort das Fremdheitsgefühl erklärt, ist nicht bewiesen.\n\nQuellen: Reinfeldt et al. 2010; Stenfelt & Reinfeldt 2007; Borg & Zakrisson 1975; Ventura et al. 2009; Kimura & Yotsumoto 2018; Orepic et al. 2023; Candini et al. 2014; Xu et al. 2013; Gibbins & Douglas 1985; Hughes & Harrison 2013; Mita et al. 1977."
   },
-  "tags": ["voice", "recorded voice", "bone conduction", "hearing", "brain", "animation", "why", "psychology"]
+  "tags": [
+   "voice",
+   "recorded voice",
+   "bone conduction",
+   "hearing",
+   "brain",
+   "animation",
+   "why",
+   "psychology"
+  ],
+  "chapters": [
+   {
+    "scene": "o1",
+    "title": {
+     "en": "Who is that?",
+     "de": "Wer ist das?"
+    }
+   },
+   {
+    "scene": "rd",
+    "title": {
+     "en": "Two roads for one voice",
+     "de": "Zwei Wege für eine Stimme"
+    }
+   },
+   {
+    "scene": "q2",
+    "title": {
+     "en": "Hear the hidden road",
+     "de": "Hör den verborgenen Weg"
+    }
+   },
+   {
+    "scene": "q3",
+    "title": {
+     "en": "Your ear while you talk",
+     "de": "Dein Ohr beim Sprechen"
+    }
+   },
+   {
+    "scene": "q4",
+    "title": {
+     "en": "Can we fix the recording?",
+     "de": "Kann man die Aufnahme reparieren?"
+    }
+   },
+   {
+    "scene": "q5",
+    "title": {
+     "en": "Would you recognise yourself?",
+     "de": "Würdest du dich erkennen?"
+    }
+   },
+   {
+    "scene": "q6",
+    "title": {
+     "en": "Do you really dislike it?",
+     "de": "Magst du sie wirklich nicht?"
+    }
+   },
+   {
+    "scene": "m3",
+    "title": {
+     "en": "Back to the shadow",
+     "de": "Zurück zum Schatten"
+    }
+   }
+  ],
+  "comment": {
+   "en": "Be honest: do you like your voice on recordings? Yes or no?",
+   "de": "Ehrlich: Magst du deine Stimme auf Aufnahmen? Ja oder nein?"
+  }
  }
 }

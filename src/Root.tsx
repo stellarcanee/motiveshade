@@ -4,6 +4,7 @@ import {Episode, Lang, Plan, SceneCtx} from './ctx';
 import {CUSTOM, TYPES} from './scenes';
 import {Sheet} from './scenes/Sheet';
 import {Thumb} from './scenes/Library';
+import {ShortThumb} from './ShortThumb';
 import {Transition} from './Transition';
 
 const font = delayRender('font');
@@ -30,5 +31,7 @@ export const Root = () => (<>
     }} />
   <Still id="Thumb" component={(({ep, lang}: Props) => (ep ? <Thumb ep={ep} lang={lang} /> : null)) as any} defaultProps={{episode: 'ms01-tickle', out: 'thumb', lang: 'en'} as Props} width={1280} height={720}
     calculateMetadata={async ({props}: any) => ({props: {...props, ep: await json(`episodes/${props.episode}/video.json`)}})} />
+  <Composition id="ShortThumb" component={(({ep, plan, out, lang}: Props) => (ep ? <ShortThumb ep={ep} plan={plan!} out={out} lang={lang} /> : null)) as any} defaultProps={{episode: 'ms01-tickle', out: 'a', lang: 'en'} as Props} fps={30} durationInFrames={1} width={1080} height={1920}
+    calculateMetadata={async ({props}: any) => { const [ep, plan] = await Promise.all(['video', 'plan'].map((f) => json(`episodes/${props.episode}/${f}.json`))); const sh = ep.shorts.find((x: any) => x.id === props.out); return {durationInFrames: plan.scenes[sh.thumb?.scene ?? sh.scenes[0]].frames, props: {...props, ep, plan}}; }} />
   <Still id="Sheet" component={Sheet} width={1920} height={1080} />
 </>);

@@ -58,10 +58,7 @@ jobs:
       - run: bash scripts/dene.sh "npm ci" && bash scripts/dene.sh "npx remotion browser ensure"
       - name: Kapak resimleri
         run: |
-          mkdir -p out
-          if grep -q '"thumb"' "public/episodes/$EPISODE/video.json"; then
-            for l in en de; do npx remotion still Thumb "out/kapak-$l.png" --props="{\"episode\":\"$EPISODE\",\"out\":\"thumb\",\"lang\":\"$l\"}"; done
-          fi
+          node scripts/kapak.mjs "$EPISODE"
       - name: Sahne resimleri
         if: ${{ inputs.preview_only }}
         run: node scripts/preview.mjs "$EPISODE" && cp out/kapak-*.png out/resimler/ 2>/dev/null || true

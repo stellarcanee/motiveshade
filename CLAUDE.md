@@ -64,6 +64,8 @@ World units: feet at y = 960, Moti is 720 tall, visible x from 140 to 1780 at zo
 
 Stage it like a film: wide to show the place, close for a face, a hard `cut` for a joke. Give people distance (about 380 units), keep the shadow visible, let things react to each other. Do not illustrate words with a floating object when somebody could do the thing. Every line needs an event with that `on`. What the narration names must be what the picture shows: the same colour, the same person doing it, looking the right way (animals look left, `flip` turns them right).
 
+**For uploading (required):** `youtube.chapters`: 5 to 9 `{scene, title}`, the first on the first scene, titles that make curious without giving the answer away. `youtube.comment` `{en, de}`: one easy question for the pinned comment. Each Short: `description` `{en, de}` (one or two sentences of its own) and `thumb` `{scene, at, text}` = a frozen moment (`at` 0 to 1 within that scene) with at most four words, face not under the words (they stand in the upper fifth). Titles under 60 characters.
+
 **Cover:** `thumb: {text, side: left/right, y, time, scene: {set, cast, shadow, things, fx, camera}}`: one funny or worrying moment of this episode, big face, open eyes, at most three words that do not repeat the title. Never the same arrangement twice.
 
 ## Drawing custom scenes

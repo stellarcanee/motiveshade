@@ -33,5 +33,12 @@ if (JSON.parse(readFileSync(`public/episodes/${ep}/video.json`, 'utf8')).thumb) 
   await renderStill({serveUrl, composition, inputProps, output: `out/resimler/kapak-${lang}.png`, puppeteerInstance});
   execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-i', `out/resimler/kapak-${lang}.png`, '-filter_complex', '[0]split[a][b];[a]scale=960:-1,pad=1180:540:0:0[c];[b]scale=168:-1[d];[c][d]overlay=988:20', '-frames:v', '1', `out/resimler/ozet-kapak-${lang}-1.jpg`]);
 }
+// covers of the Shorts side by side
+const SH = JSON.parse(readFileSync(`public/episodes/${ep}/video.json`, 'utf8')).shorts ?? [];
+if (SH.length) for (const lang of only ? [only] : plan.langs) {
+  const fs2 = [];
+  for (const sh of SH) { const inputProps = {episode: ep, out: sh.id, lang}, composition = await selectComposition({serveUrl, id: 'ShortThumb', inputProps, puppeteerInstance}), output = `out/resimler/kapak-short-${sh.id}-${lang}.png`; await renderStill({frame: Math.round((composition.durationInFrames - 1) * (sh.thumb?.at ?? 0.5)), serveUrl, composition, inputProps, output, scale: 0.4, puppeteerInstance}); fs2.push(output); }
+  execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', ...fs2.flatMap((f) => ['-i', f]), ...(fs2.length > 1 ? ['-filter_complex', `hstack=inputs=${fs2.length}`] : []), '-frames:v', '1', `out/resimler/ozet-kapak-short-${lang}-1.jpg`]);
+}
 await puppeteerInstance.close({silent: true}).catch(() => {});
 process.exit(0);

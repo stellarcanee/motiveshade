@@ -99,6 +99,13 @@ if (!test) {
     (ep.shorts ?? []).forEach((a, i) => ep.shorts.slice(i + 1).forEach((b) => { const o = a.scenes.filter((x) => b.scenes.includes(x)).length; if (o > 1) errors.push(`Short ${a.id} ve ${b.id} ${o} sahneyi paylaşıyor, en fazla 1 olabilir.`); }));
   }
   if (ep.episode > 1) for (const sh of ep.shorts ?? []) { const x = sum(sh.scenes); if (x < 25 || x > 80) lenErr.push(`Short ${sh.id} tahminen ${Math.round(x)} sn, 30 ile 75 arası olmalı.`); }
+  if (ep.episode > 4) {   // everything the owner needs for uploading
+    const y = ep.youtube ?? {}, ch = y.chapters ?? [];
+    if (ch.length < 4 || ch[0]?.scene !== ids[0]) errors.push('"youtube.chapters" gerekli: 4 ile 9 bölüm başlığı, ilki ilk sahnede.'); ch.forEach((c) => { if (!ids.includes(c.scene)) errors.push(`chapters: "${c.scene}" sahnesi yok.`); both(c.title, 'chapters'); });
+    if (!y.comment?.en || !y.comment?.de) errors.push('"youtube.comment" (sabitlenecek yorum, en + de) eksik.');
+    for (const sh of ep.shorts ?? []) { if (!sh.description?.en || !sh.description?.de) errors.push(`Short ${sh.id}: "description" (en + de) eksik.`); if (!sh.thumb?.scene || !sh.thumb?.text || !sh.scenes.includes(sh.thumb.scene)) errors.push(`Short ${sh.id}: "thumb" {scene, at, text} eksik ya da sahne bu Short'ta yok.`); }
+    for (const [n, t] of [['Video', ep.title], ...(ep.shorts ?? []).map((s) => [`Short ${s.id}`, s.title])]) for (const l of ['en', 'de']) if ((t?.[l] ?? '').length > 70) warns.push(`${n} başlığı (${l}) ${t[l].length} karakter, telefonda kesilir.`);
+  }
   if (!existsSync(file(id, 'sources.md'))) errors.push('sources.md yok. Kaynaksız bölüm yayınlanmaz.');
   if (!ep.thumb?.text) errors.push('"thumb" (kapak) eksik.'); if (!ep.youtube?.description?.de) errors.push('"youtube" açıklaması (en + de) eksik.');
   const sig = (s) => s.type === 'story' ? stage(s) : s.type === 'custom' ? s.component : s.type === 'moti' ? `moti-${s.set ?? 'room'}` : s.type;

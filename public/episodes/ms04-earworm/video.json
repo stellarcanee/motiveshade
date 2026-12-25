@@ -4997,7 +4997,19 @@
     "a1",
     "g1",
     "g2"
-   ]
+   ],
+   "description": {
+    "en": "Moti only wants to give a speech, but his mouth sings. Here is what a brain does when the radio goes silent.",
+    "de": "Moti will nur eine Rede halten, aber sein Mund singt. Das macht ein Gehirn, wenn das Radio schweigt."
+   },
+   "thumb": {
+    "scene": "a1",
+    "at": 0.3,
+    "text": {
+     "en": "WHO PRESSED PLAY?",
+     "de": "WER SPIELT DA?"
+    }
+   }
   },
   {
    "id": "b",
@@ -5010,7 +5022,19 @@
     "n2",
     "n3",
     "n4"
-   ]
+   ],
+   "description": {
+    "en": "Moti plays a soft lullaby to fall asleep. A sleep lab tried nearly the same thing, and it went wrong there too.",
+    "de": "Moti hört zum Einschlafen ein sanftes Schlaflied. Ein Schlaflabor hat fast das Gleiche probiert, auch dort ging es schief."
+   },
+   "thumb": {
+    "scene": "n4",
+    "at": 0.9,
+    "text": {
+     "en": "STILL AWAKE?",
+     "de": "NOCH WACH?"
+    }
+   }
   },
   {
    "id": "c",
@@ -5022,7 +5046,19 @@
     "k2",
     "k3",
     "k4"
-   ]
+   ],
+   "description": {
+    "en": "Can chewing gum turn down the song in your head? Not off, but quieter.",
+    "de": "Macht Kaugummi das Lied im Kopf leiser? Nicht aus, aber leiser."
+   },
+   "thumb": {
+    "scene": "k4",
+    "at": 0.1,
+    "text": {
+     "en": "GUM VS. SONG",
+     "de": "KAUGUMMI GEGEN LIED"
+    }
+   }
   }
  ],
  "thumb": {
@@ -5100,6 +5136,75 @@
    "why",
    "psychology",
    "animation"
-  ]
+  ],
+  "chapters": [
+   {
+    "scene": "a1",
+    "title": {
+     "en": "The speech",
+     "de": "Die Rede"
+    }
+   },
+   {
+    "scene": "lp",
+    "title": {
+     "en": "What is an earworm?",
+     "de": "Was ist ein Ohrwurm?"
+    }
+   },
+   {
+    "scene": "s0",
+    "title": {
+     "en": "Only one line left",
+     "de": "Nur noch eine Zeile"
+    }
+   },
+   {
+    "scene": "p1",
+    "title": {
+     "en": "Four plans to get rid of it",
+     "de": "Vier Pläne dagegen"
+    }
+   },
+   {
+    "scene": "n1",
+    "title": {
+     "en": "The lullaby mistake",
+     "de": "Der Fehler mit dem Schlaflied"
+    }
+   },
+   {
+    "scene": "k1",
+    "title": {
+     "en": "The gum trick",
+     "de": "Der Kaugummi-Trick"
+    }
+   },
+   {
+    "scene": "w1",
+    "title": {
+     "en": "War on a song",
+     "de": "Krieg gegen ein Lied"
+    }
+   },
+   {
+    "scene": "f1",
+    "title": {
+     "en": "The party",
+     "de": "Die Feier"
+    }
+   },
+   {
+    "scene": "e1",
+    "title": {
+     "en": "Silence?",
+     "de": "Stille?"
+    }
+   }
+  ],
+  "comment": {
+   "en": "Which song is stuck in your head right now? Name it and pass it on.",
+   "de": "Welches Lied steckt gerade in deinem Kopf? Schreib es auf und gib es weiter."
+  }
  }
 }
