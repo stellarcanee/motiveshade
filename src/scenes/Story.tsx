@@ -92,12 +92,12 @@ const Fx: React.FC<{f: any; t: number; cue: any}> = ({f, t, cue}) => {
 };
 
 /** Speech or thought, always inside the picture. In a close shot there is no room above the head, so it moves beside the face. */
-const Bubble: React.FC<{x: number; y: number; face?: {x: number; y: number; r: number}; avoid: number[]; t: number; a: number; z: number; text: string; think?: boolean; lo: number; hi: number; top: number}> = ({x, y, face, avoid, t, a, z, text, think, lo, hi, top}) => {
+const Bubble: React.FC<{x: number; y: number; face?: {x: number; y: number; r: number}; avoid: number[]; t: number; a: number; z: number; text: string; think?: boolean; lo: number; hi: number; top: number; tall: boolean}> = ({tall, x, y, face, avoid, t, a, z, text, think, lo, hi, top}) => {
   const k = kf(t, [[a, 0], [a + 0.25, 1, 'back']]) * (1 - kf(t, [[z, 0], [z + 0.15, 1]])); if (k <= 0.01) return null;
   const box = (max: number) => { const f = fit(text, max, 58, 3); return {f, w: Math.max(...f.lines.map((l) => textW(l, f.size))) + 90, h: f.lines.length * f.size * 1.12 + 62}; };
   let {f, w, h} = box(Math.min(560, hi - lo - 140)), cx = Math.max(lo + w / 2 + 20, Math.min(hi - w / 2 - 20, x)), cy = y - h / 2 - 50, side = 0;
   if (cy - h / 2 < top + 16) {
-    if (face && Math.max(face.x - lo, hi - face.x) - face.r > 400) {
+    if (face && !tall && Math.max(face.x - lo, hi - face.x) - face.r > 280) {
       const L = face.x - face.r - lo, R = hi - face.x - face.r, crowd = (d: number) => avoid.filter((v) => Math.sign(v - face.x) === d && Math.abs(v - face.x) < face.r + 420).length;
       side = crowd(1) !== crowd(-1) && Math.min(L, R) > 230 ? (crowd(1) < crowd(-1) ? 1 : -1) : R > L ? 1 : -1;
       ({f, w, h} = box(Math.max(170, (side > 0 ? R : L) - 150))); cx = face.x + side * (face.r + 50 + w / 2); cy = Math.max(top + h / 2 + 24, face.y - h * 0.2);
@@ -153,7 +153,7 @@ export const Story: React.FC<{s?: any; still?: number}> = ({still}) => {
     {T.filter((q) => q.o.front).map((q, i) => obj(q, 50 + i))}
     {(s.fx ?? []).map((f: any, i: number) => <Fx key={i} f={f} t={t} cue={cue} />)}
     {(s.say ?? []).map((b: any, i: number) => { const [bx, by] = spot(b.who), q = P.find((r) => (r.c.id ?? r.c.who) === b.who), sp = b.who === 'shadow' && SP ? [SP.x, WALL + SP.y - 700 * SP.k] : null; const a = cue(b.on, b.add ?? 0); const up = q && Math.abs(q.rot) < 45, face = sp ? {x: SP!.x, y: WALL + SP!.y - 500 * SP!.k, r: 150 * SP!.k} : up ? {x: q!.x, y: GY + q!.y - q!.p.lift - 500 * q!.k, r: 150 * q!.k} : undefined;
-      return <Bubble key={i} x={sp ? sp[0] : bx + 60} y={sp ? sp[1] : q ? (Math.abs(q.rot) > 45 ? by - 90 : by - 320 * q.k) : by - 120} face={face} avoid={[...P.filter((r) => r !== q).map((r) => r.x), ...(SP && !sp && !set.out ? [SP.x] : [])]} t={t} a={a} z={a + (b.dur ?? 2.6)} text={tx(b.text)} think={b.think} lo={lo} hi={hi} top={y0 + (tall ? h * 0.05 : 0)} />; })}
+      return <Bubble key={i} tall={tall} x={sp ? sp[0] : bx + 60} y={sp ? sp[1] : q ? (Math.abs(q.rot) > 45 ? by - 90 : by - 320 * q.k) : by - 120} face={face} avoid={[...P.filter((r) => r !== q).map((r) => r.x), ...(SP && !sp && !set.out ? [SP.x] : [])]} t={t} a={a} z={a + (b.dur ?? 2.6)} text={tx(b.text)} think={b.think} lo={lo} hi={hi} top={y0 + (tall ? h * 0.05 : 0)} />; })}
     {s.word && (() => { const a = cue(s.word.on, s.word.add ?? 0), k = kf(t, [[a, 0], [a + 0.25, 1, 'back']]) * (1 - kf(t, [[a + (s.word.dur ?? 99), 0], [a + (s.word.dur ?? 99) + 0.2, 1]])), wx = x0 + w * (tall ? 0.5 : s.word.x ?? 0.5), wy = y0 + h * (tall ? 0.16 : s.word.y ?? 0.14); return k > 0.01 && <g transform={`translate(${wx} ${wy}) scale(${k})`}><Text x={0} y={0} mid text={tx(s.word.text)} max={w * (tall ? 0.88 : s.word.max ?? 0.7)} size={(tall ? 0.125 : 0.09) * w * (s.word.size ?? 1)} rows={2} fill={s.word.color ?? ink} edge={(s.word.color ?? ink) === COL.ink ? '#FFF9EC' : '#1B1030'} /></g>; })()}
     {s.source && <text x={tall ? cx : x0 + w * 0.03} y={y0 + h * (tall ? 0.8 : 0.955)} textAnchor={tall ? 'middle' : 'start'} fontFamily="PoppinsB" fontSize={w * (tall ? 0.031 : 0.0146)} fill={COL.cream} stroke="#1B1030" strokeOpacity={0.45} strokeWidth={w * 0.004} paintOrder="stroke">{s.source}</text>}
   </svg></AbsoluteFill>;
