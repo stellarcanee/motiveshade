@@ -56,12 +56,23 @@ def fetch(run, quiet=False):
     for n, x in got.items(): open(f"{D}/{n}", "wb").write(x)
     return True
 
+# Kaggle has no way to cancel a waiting notebook from outside. So the notebook asks first whether the GitHub job that
+# started it still waits; if not (the backup took over), it stops at once and uses no GPU time. No answer = carry on.
+GUARD = '''import json, urllib.request
+def _bekleyen_var():
+    try:
+        with urllib.request.urlopen("https://api.github.com/repos/%s/actions/runs/%s/jobs?per_page=100", timeout=20) as f: jobs = json.load(f)["jobs"]
+        return not any(j["name"].startswith("Ses (Kaggle)") and j["status"] == "completed" for j in jobs)
+    except Exception: return True
+if not _bekleyen_var(): raise SystemExit("Bu sesi artık bekleyen yok, GitHub üretti. Ekran kartı harcanmadan duruldu.")
+'''
 def produce():
     VOICE = find_voice()
     nb = json.load(open("kaggle/motiveshade_ses.ipynb", encoding="utf-8")); done = 0
     for c in nb["cells"]:
         s = c["source"] if isinstance(c["source"], str) else "".join(c["source"])
         s, a = re.subn(r'(?m)^EPISODE\s*=.*$', f'EPISODE  = "{EP}"', s); s, b = re.subn(r'(?m)^REPO_URL\s*=.*$', f'REPO_URL = "https://github.com/{os.environ["GITHUB_REPOSITORY"]}"', s); c["source"] = s; done += a + b
+    if os.environ.get("GITHUB_RUN_ID"): c = next(c for c in nb["cells"] if c["cell_type"] == "code"); c["source"] = GUARD % (os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_RUN_ID"]) + c["source"]
     assert done == 2, "Defterde EPISODE veya REPO_URL satırı bulunamadı."
     json.dump(nb, open(f"{W}/ses.ipynb", "w", encoding="utf-8"), ensure_ascii=False)
     json.dump({"id": KERNEL, "title": "motiveshade-ses", "code_file": "ses.ipynb", "language": "python", "kernel_type": "notebook", "is_private": "true", "enable_gpu": "true", "enable_internet": "true", "machine_shape": "NvidiaTeslaT4", "dataset_sources": [VOICE], "competition_sources": [], "kernel_sources": [], "model_sources": []}, open(f"{W}/kernel-metadata.json", "w"))
