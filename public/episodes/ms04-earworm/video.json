@@ -1,9 +1,15 @@
 {
  "id": "ms04-earworm",
  "episode": 4,
- "title": {"en": "Why Does a Song Get Stuck in Your Head?", "de": "Warum bekommst du einen Ohrwurm?"},
+ "title": {
+  "en": "Why Does a Song Get Stuck in Your Head?",
+  "de": "Warum bekommst du einen Ohrwurm?"
+ },
  "fps": 30,
- "pronounce": {"Doo-bi": "Dooby", "doo-bi": "dooby"},
+ "pronounce": {
+  "Doo-bi": "Dooby",
+  "doo-bi": "dooby"
+ },
  "pronounceDe": {},
  "story": {
   "want": "Moti wants to give a birthday speech for Oma without a mistake.",
@@ -15,529 +21,5071 @@
   "shadow": "trickster"
  },
  "scenes": [
-  {"id": "a1", "type": "story", "set": "livingroom", "music": "play",
+  {
+   "id": "a1",
+   "type": "story",
+   "set": "livingroom",
+   "music": "play",
    "lines": [
-    {"en": "Dear Oma, for eighty years you have been… doo-bi doo!", "de": "Liebe Oma, seit achtzig Jahren bist du… dubi-du!", "tr": "Sevgili nineciğim, seksen yıldır sen… dubi-du!"},
-    {"en": "That was not in the speech.", "de": "Das stand nicht in der Rede.", "tr": "Bu, konuşmada yoktu."},
-    {"en": "The party is tomorrow, and Moti's mouth has a new boss.", "de": "Morgen ist die Feier, und Motis Mund hat einen neuen Chef.", "tr": "Parti yarın ve Moti'nin ağzının yeni bir patronu var."}
+    {
+     "en": "Dear Oma, for eighty years you have been… doo-bi doo!",
+     "de": "Liebe Oma, seit achtzig Jahren bist du… dubi-du!",
+     "tr": "Sevgili nineciğim, seksen yıldır sen… dubi-du!"
+    },
+    {
+     "en": "That was not in the speech.",
+     "de": "Das stand nicht in der Rede.",
+     "tr": "Bu, konuşmada yoktu."
+    },
+    {
+     "en": "The party is tomorrow, and Moti's mouth has a new boss.",
+     "de": "Morgen ist die Feier, und Motis Mund hat einen neuen Chef.",
+     "tr": "Parti yarın ve Moti'nin ağzının yeni bir patronu var."
+    }
    ],
-   "cast": [{"who": "moti", "x": 760, "acts": [{"pose": "proud", "hold": "memo", "do": "talk"}, {"on": 0, "add": 3.2, "pose": "laugh", "do": "dance"}, {"on": 1, "pose": "surprised", "do": ""}, {"on": 2, "pose": "scared", "do": "shake"}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "proud",
+       "hold": "memo",
+       "do": "talk"
+      },
+      {
+       "on": 0,
+       "add": 3.2,
+       "pose": "laugh",
+       "do": "dance"
+      },
+      {
+       "on": 1,
+       "pose": "surprised",
+       "do": ""
+      },
+      {
+       "on": 2,
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "framed-picture", "x": 1350, "y": 520, "size": 220, "mid": true}, {"n": "birthday-cake", "x": 1520, "size": 230, "from": {"on": 2}}],
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 0, "add": 3.2, "dur": 3, "x": 800, "y": 420, "size": 90}],
-   "say": [{"who": "moti", "on": 0, "add": 3.3, "text": {"en": "doo-bi doo!", "de": "dubi-du!"}}],
-   "camera": [{"at": [900, 575], "zoom": 1.05}, {"on": 1, "at": "moti", "zoom": 1.6, "cut": true}, {"on": 2, "at": [1000, 575], "zoom": 1}]},
-
-  {"id": "a2", "type": "story", "set": "cafe", "enter": "wipe", "music": "play",
-   "lines": [
-    {"en": "It started at lunch. A radio in a café played one silly song.", "de": "Es begann mittags. Im Café lief ein albernes Lied.", "tr": "Her şey öğlen başladı. Kafedeki radyo saçma bir şarkı çaldı."},
-    {"en": "Doo-bi doo, the purple shoe. His shadow turned it up.", "de": "Dubi-du, der lila Schuh. Sein Schatten drehte lauter.", "tr": "Dubi-du, mor pabuç. Gölgesi de sesi açtı."},
-    {"en": "Three minutes later the radio stopped. Moti did not.", "de": "Drei Minuten später war das Radio still. Moti nicht.", "tr": "Üç dakika sonra radyo sustu. Moti susmadı."}
+   "things": [
+    {
+     "n": "framed-picture",
+     "x": 1350,
+     "y": 520,
+     "size": 220,
+     "mid": true
+    },
+    {
+     "n": "birthday-cake",
+     "x": 1520,
+     "size": 230,
+     "from": {
+      "on": 2
+     }
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "neutral", "do": "sit"}, {"on": 1, "pose": "curious", "do": "nod"}, {"on": 2, "pose": "hum", "do": "nod"}]}],
-   "shadow": {"x": 1180, "acts": [{"pose": "neutral"}, {"on": 1, "add": 2, "pose": "show", "do": ""}, {"on": 2, "pose": "shrug"}]},
-   "things": [{"n": "radio", "x": 1430, "y": 700, "size": 260, "mid": true, "acts": [{"on": 0, "do": "beat"}, {"on": 2, "add": 1.4, "do": ""}]}, {"n": "hot-beverage", "x": 920, "y": 840, "size": 150}],
-   "fx": [{"kind": "rise", "n": "musical-notes", "on": 0, "add": 1.5, "dur": 7, "x": 1430, "y": 560, "size": 90}],
-   "say": [{"who": "moti", "on": 2, "add": 1.8, "text": {"en": "doo-bi doo…", "de": "dubi-du…"}}],
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [1250, 520], "zoom": 1.35}, {"on": 2, "add": 1.3, "at": "moti", "zoom": 1.6, "cut": true}]},
-
-  {"id": "a3", "type": "story", "set": "street", "enter": "whip",
-   "lines": [
-    {"en": "He hummed it at the crossing. He hummed it at the bus stop.", "de": "Er summte es an der Ampel. Er summte es an der Haltestelle.", "tr": "Yaya geçidinde mırıldandı. Durakta mırıldandı."},
-    {"en": "A dog looked at him. Then it looked again.", "de": "Ein Hund sah ihn an. Und dann noch einmal.", "tr": "Bir köpek ona baktı. Sonra bir daha baktı."}
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 0,
+     "add": 3.2,
+     "dur": 3,
+     "x": 800,
+     "y": 420,
+     "size": 90
+    }
    ],
-   "cast": [{"who": "moti", "x": 250, "acts": [{"pose": "hum", "do": "nod"}, {"on": 0, "add": 0.2, "x": 900, "dur": 3.8}, {"on": 1, "add": 1.4, "pose": "unimpressed", "look": 0.9, "do": ""}]}],
+   "say": [
+    {
+     "who": "moti",
+     "on": 0,
+     "add": 3.3,
+     "text": {
+      "en": "doo-bi doo!",
+      "de": "dubi-du!"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.6,
+     "cut": true
+    },
+    {
+     "on": 2,
+     "at": [
+      1000,
+      575
+     ],
+     "zoom": 1
+    }
+   ],
+   "tune": [
+    {
+     "on": 0,
+     "add": 3.3
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "type": "story",
+   "set": "cafe",
+   "enter": "wipe",
+   "music": "play",
+   "lines": [
+    {
+     "en": "It started at lunch. A radio in a café played one silly song.",
+     "de": "Es begann mittags. Im Café lief ein albernes Lied.",
+     "tr": "Her şey öğlen başladı. Kafedeki radyo saçma bir şarkı çaldı."
+    },
+    {
+     "en": "Doo-bi doo, the purple shoe. His shadow turned it up.",
+     "de": "Dubi-du, der lila Schuh. Sein Schatten drehte lauter.",
+     "tr": "Dubi-du, mor pabuç. Gölgesi de sesi açtı."
+    },
+    {
+     "en": "Three minutes later the radio stopped. Moti did not.",
+     "de": "Drei Minuten später war das Radio still. Moti nicht.",
+     "tr": "Üç dakika sonra radyo sustu. Moti susmadı."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "pose": "curious",
+       "do": "nod"
+      },
+      {
+       "on": 2,
+       "pose": "hum",
+       "do": "nod"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1180,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "add": 2,
+      "pose": "show",
+      "do": ""
+     },
+     {
+      "on": 2,
+      "pose": "shrug"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "radio",
+     "x": 1430,
+     "y": 700,
+     "size": 260,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "beat"
+      },
+      {
+       "on": 2,
+       "add": 1.4,
+       "do": ""
+      }
+     ]
+    },
+    {
+     "n": "hot-beverage",
+     "x": 920,
+     "y": 840,
+     "size": 150
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-notes",
+     "on": 0,
+     "add": 1.5,
+     "dur": 7,
+     "x": 1430,
+     "y": 560,
+     "size": 90
+    }
+   ],
+   "say": [
+    {
+     "who": "moti",
+     "on": 2,
+     "add": 1.8,
+     "text": {
+      "en": "doo-bi doo…",
+      "de": "dubi-du…"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1250,
+      520
+     ],
+     "zoom": 1.35
+    },
+    {
+     "on": 2,
+     "add": 1.3,
+     "at": "moti",
+     "zoom": 1.6,
+     "cut": true
+    }
+   ],
+   "tune": [
+    {
+     "on": 0,
+     "add": 1.6
+    },
+    {
+     "on": 1,
+     "add": 0.2
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "type": "story",
+   "set": "street",
+   "enter": "whip",
+   "lines": [
+    {
+     "en": "He hummed it at the crossing. He hummed it at the bus stop.",
+     "de": "Er summte es an der Ampel. Er summte es an der Haltestelle.",
+     "tr": "Yaya geçidinde mırıldandı. Durakta mırıldandı."
+    },
+    {
+     "en": "A dog looked at him. Then it looked again.",
+     "de": "Ein Hund sah ihn an. Und dann noch einmal.",
+     "tr": "Bir köpek ona baktı. Sonra bir daha baktı."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 250,
+     "acts": [
+      {
+       "pose": "hum",
+       "do": "nod"
+      },
+      {
+       "on": 0,
+       "add": 0.2,
+       "x": 900,
+       "dur": 3.8
+      },
+      {
+       "on": 1,
+       "add": 1.4,
+       "pose": "unimpressed",
+       "look": 0.9,
+       "do": ""
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "bus-stop", "x": 560, "size": 330}, {"n": "dog", "x": 1330, "size": 260, "flip": true, "acts": [{"on": 1, "do": "wiggle"}, {"on": 1, "add": 1.2, "do": "", "size": 320}]}],
-   "say": [{"who": "dog", "on": 1, "add": 0.5, "text": {"en": "?", "de": "?"}}],
-   "camera": [{"at": [800, 575]}, {"on": 1, "at": [1120, 640], "zoom": 1.4}]},
-
-  {"id": "a4", "type": "story", "set": "kitchen", "enter": "cut", "music": "think",
-   "lines": [
-    {"en": "Then Oma calls. She cannot wait to hear his speech.", "de": "Dann ruft Oma an. Sie freut sich so auf seine Rede.", "tr": "Derken ninesi arıyor. Konuşmasını duymak için sabırsızlanıyor."},
-    {"en": "Is it a good one? she asks. Moti says: doo-bi.", "de": "Wird sie gut?, fragt sie. Moti sagt: Dubi.", "tr": "Güzel oldu mu, diye soruyor. Moti diyor ki: Dubi."},
-    {"en": "She thinks the line is bad. It is not the line.", "de": "Sie glaubt, die Leitung spinnt. Die Leitung ist es nicht.", "tr": "Ninesi hat bozuk sanıyor. Sorun hatta değil."}
+   "things": [
+    {
+     "n": "bus-stop",
+     "x": 560,
+     "size": 330
+    },
+    {
+     "n": "dog",
+     "x": 1330,
+     "size": 260,
+     "acts": [
+      {
+       "on": 1,
+       "do": "wiggle"
+      },
+      {
+       "on": 1,
+       "add": 1.2,
+       "do": "",
+       "size": 320
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "oma", "x": 480, "acts": [{"pose": "invite", "hold": "telephone-receiver", "do": "talk"}, {"on": 1, "add": 2.4, "pose": "surprised", "do": ""}, {"on": 2, "pose": "shrug", "do": "talk", "hold": null}]}, {"who": "moti", "x": 1300, "acts": [{"pose": "curious", "hold": "mobile-phone"}, {"on": 1, "add": 1.8, "pose": "talk", "do": "nod"}, {"on": 2, "add": 1.6, "pose": "wince", "do": "", "hold": null}]}],
-   "things": [{"n": "potted-plant", "x": 900, "size": 220, "acts": [{"on": 2, "do": "wiggle"}]}],
-   "say": [{"who": "oma", "on": 0, "add": 1, "text": {"en": "Your speech!", "de": "Deine Rede!"}}, {"who": "moti", "on": 1, "add": 2, "text": {"en": "Doo-bi!", "de": "Dubi!"}}, {"who": "oma", "on": 2, "add": 0.2, "text": {"en": "Hello? Hello?", "de": "Hallo? Hallo?"}}],
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": "moti", "zoom": 1.5, "cut": true}, {"on": 2, "at": [900, 575], "zoom": 1, "cut": true}]},
-
-  {"id": "lp", "type": "custom", "component": "earworm-loop", "seconds": 22, "enter": "iris", "music": "think",
-   "sfx": [{"at": 0.4, "s": "whoosh"}, {"at": 5.6, "s": "pop"}, {"at": 16.0, "s": "ding"}],
+   "say": [
+    {
+     "who": "dog",
+     "on": 1,
+     "add": 0.5,
+     "text": {
+      "en": "?",
+      "de": "?"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      800,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1120,
+      640
+     ],
+     "zoom": 1.4
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "cut",
+   "music": "think",
    "lines": [
-    {"en": "So why won't it leave? Let's look inside.", "de": "Warum geht es nicht weg? Schauen wir mal rein.", "tr": "Peki neden gitmiyor? Gel, içeri bakalım.", "at": 0.3},
-    {"en": "This is an earworm: music that plays in your head uninvited.", "de": "Das ist ein Ohrwurm: Musik im Kopf, die niemand bestellt hat.", "tr": "Buna “kulak kurdu” deniyor: kafanda davetsiz çalan müzik.", "at": 5.4},
-    {"en": "Researchers call it involuntary musical imagery. Very fancy worm.", "de": "Die Forschung nennt das unfreiwillige Musikvorstellung. Sehr vornehm.", "tr": "Araştırmacılar buna istemsiz müzik canlandırması diyor. Kurda havalı isim.", "at": 10.6},
-    {"en": "And Moti did not even get the whole song. Just four words, in a circle.", "de": "Und Moti hat nicht mal das ganze Lied. Nur vier Wörter, im Kreis.", "tr": "Üstelik Moti'ye şarkının tamamı bile gelmedi. Sadece dört kelime, dönüp duruyor.", "at": 16.0}
-   ]},
-
-  {"id": "g1", "type": "custom", "component": "earworm-gap", "seconds": 23, "enter": "wipe", "music": "think",
+    {
+     "en": "Then Oma calls. She cannot wait to hear his speech.",
+     "de": "Dann ruft Oma an. Sie freut sich so auf seine Rede.",
+     "tr": "Derken ninesi arıyor. Konuşmasını duymak için sabırsızlanıyor."
+    },
+    {
+     "en": "Is it a good one? she asks. Moti says: doo-bi.",
+     "de": "Wird sie gut?, fragt sie. Moti sagt: Dubi.",
+     "tr": "Güzel oldu mu, diye soruyor. Moti diyor ki: Dubi."
+    },
+    {
+     "en": "She thinks the line is bad. It is not the line.",
+     "de": "Sie glaubt, die Leitung spinnt. Die Leitung ist es nicht.",
+     "tr": "Ninesi hat bozuk sanıyor. Sorun hatta değil."
+    }
+   ],
+   "cast": [
+    {
+     "who": "oma",
+     "x": 480,
+     "acts": [
+      {
+       "pose": "invite",
+       "hold": "telephone-receiver",
+       "do": "talk"
+      },
+      {
+       "on": 1,
+       "add": 2.4,
+       "pose": "surprised",
+       "do": ""
+      },
+      {
+       "on": 2,
+       "pose": "shrug",
+       "do": "talk",
+       "hold": null
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 1300,
+     "acts": [
+      {
+       "pose": "curious",
+       "hold": "mobile-phone"
+      },
+      {
+       "on": 1,
+       "add": 1.8,
+       "pose": "talk",
+       "do": "nod"
+      },
+      {
+       "on": 2,
+       "add": 1.6,
+       "pose": "wince",
+       "do": "",
+       "hold": null
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "potted-plant",
+     "x": 900,
+     "size": 220,
+     "acts": [
+      {
+       "on": 2,
+       "do": "wiggle"
+      }
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "add": 1,
+     "text": {
+      "en": "Your speech!",
+      "de": "Deine Rede!"
+     }
+    },
+    {
+     "who": "moti",
+     "on": 1,
+     "add": 2,
+     "text": {
+      "en": "Doo-bi!",
+      "de": "Dubi!"
+     }
+    },
+    {
+     "who": "oma",
+     "on": 2,
+     "add": 0.2,
+     "text": {
+      "en": "Hello? Hello?",
+      "de": "Hallo? Hallo?"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.5,
+     "cut": true
+    },
+    {
+     "on": 2,
+     "at": [
+      900,
+      575
+     ],
+     "zoom": 1,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "lp",
+   "type": "custom",
+   "component": "earworm-loop",
+   "seconds": 22,
+   "enter": "iris",
+   "music": "think",
+   "sfx": [
+    {
+     "at": 0.4,
+     "s": "whoosh"
+    },
+    {
+     "at": 5.6,
+     "s": "pop"
+    },
+    {
+     "at": 16.0,
+     "s": "ding"
+    }
+   ],
+   "lines": [
+    {
+     "en": "So why won't it leave? Let's look inside.",
+     "de": "Warum geht es nicht weg? Schauen wir mal rein.",
+     "tr": "Peki neden gitmiyor? Gel, içeri bakalım.",
+     "at": 0.3
+    },
+    {
+     "en": "This is an earworm: music that plays in your head uninvited.",
+     "de": "Das ist ein Ohrwurm: Musik im Kopf, die niemand bestellt hat.",
+     "tr": "Buna “kulak kurdu” deniyor: kafanda davetsiz çalan müzik.",
+     "at": 5.4
+    },
+    {
+     "en": "Researchers call it involuntary musical imagery. Very fancy worm.",
+     "de": "Die Forschung nennt das unfreiwillige Musikvorstellung. Sehr vornehm.",
+     "tr": "Araştırmacılar buna istemsiz müzik canlandırması diyor. Kurda havalı isim.",
+     "at": 10.6
+    },
+    {
+     "en": "And Moti did not even get the whole song. Just four words, in a circle.",
+     "de": "Und Moti hat nicht mal das ganze Lied. Nur vier Wörter, im Kreis.",
+     "tr": "Üstelik Moti'ye şarkının tamamı bile gelmedi. Sadece dört kelime, dönüp duruyor.",
+     "at": 16.0
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "type": "custom",
+   "component": "earworm-gap",
+   "seconds": 23,
+   "enter": "wipe",
+   "music": "think",
    "source": "Kraemer et al., Nature 2005",
-   "sfx": [{"at": 1.2, "s": "pop"}, {"at": 5.8, "s": "tick"}, {"at": 12.4, "s": "down"}, {"at": 18.2, "s": "ding"}],
-   "lines": [
-    {"en": "Can a brain really play music with no radio?", "de": "Kann ein Gehirn wirklich ohne Radio Musik spielen?", "tr": "Beyin radyo olmadan gerçekten müzik çalabilir mi?", "at": 0.3},
-    {"en": "Scientists had people listen to songs inside a brain scanner.", "de": "Im Hirnscanner bekamen Leute Lieder vorgespielt.", "tr": "Bilim insanları insanlara beyin tarayıcısında şarkı dinletti.", "at": 5.6},
-    {"en": "Then, without warning, they switched off little pieces of the sound.", "de": "Dann wurde ohne Vorwarnung kurz der Ton abgestellt.", "tr": "Sonra haber vermeden sesi kısa kısa kapattılar.", "at": 11.2},
-    {"en": "With songs they knew, the hearing areas carried right on.", "de": "Bei bekannten Liedern machten die Hörareale einfach weiter.", "tr": "Bildikleri şarkılarda işitme bölgeleri çalmaya devam etti.", "at": 17.0}
-   ]},
-
-  {"id": "g2", "type": "story", "set": "cafe", "enter": "blink", "music": "play",
-   "lines": [
-    {"en": "So throw out the radio. A brain can play a familiar song alone.", "de": "Also raus mit dem Radio. Das Gehirn spielt Bekanntes auch allein.", "tr": "Radyoyu at gitsin. Beyin tanıdık bir şarkıyı tek başına da çalabiliyor."},
-    {"en": "And sometimes it presses play without asking you.", "de": "Und manchmal drückt es auf Start, ohne dich zu fragen.", "tr": "Bazen de sana sormadan çal tuşuna basıyor."}
+   "sfx": [
+    {
+     "at": 1.2,
+     "s": "pop"
+    },
+    {
+     "at": 5.8,
+     "s": "tick"
+    },
+    {
+     "at": 12.4,
+     "s": "down"
+    },
+    {
+     "at": 18.2,
+     "s": "ding"
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "proud"}, {"on": 0, "add": 0.6, "pose": "show"}, {"on": 0, "add": 2.2, "pose": "proud"}, {"on": 1, "add": 1.1, "pose": "surprised"}, {"on": 1, "add": 2.4, "pose": "unimpressed", "look": 0.9}]}],
-   "shadow": {"x": 1250, "acts": [{"pose": "neutral"}, {"on": 1, "add": 0.1, "pose": "show", "x": 970, "do": "sneak"}, {"on": 1, "add": 1.8, "pose": "proud", "x": 1180, "do": "dance"}]},
-   "things": [{"n": "radio", "x": 920, "y": 700, "size": 250, "mid": true, "acts": [{"on": 0, "do": "beat"}, {"on": 0, "add": 1, "x": 2300, "y": 250, "r": 540, "dur": 0.9}]}, {"n": "potted-plant", "x": 320, "size": 260}],
-   "fx": [{"kind": "orbit", "n": "musical-note", "on": 1, "add": 1.1, "x": 700, "y": 330, "size": 100, "count": 6}],
-   "word": {"on": 1, "add": 1, "dur": 2, "x": 0.5, "y": 0.16, "size": 0.8, "color": "#FFF9EC", "text": {"en": "CLICK!", "de": "KLICK!"}},
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [860, 520], "zoom": 1.25}]},
-
-  {"id": "s0", "type": "story", "set": "classroom", "enter": "wipe", "music": "tense",
    "lines": [
-    {"en": "He tries writing the speech in big letters on a blackboard.", "de": "Er schreibt die Rede groß an eine Tafel.", "tr": "Konuşmayı tahtaya kocaman harflerle yazmayı deniyor."},
-    {"en": "Word one: Oma. Word two: you. Word three: shoe.", "de": "Wort eins: Oma. Wort zwei: du. Wort drei: Schuh.", "tr": "Birinci kelime: nine. İkinci: sen. Üçüncü: pabuç."},
-    {"en": "The hand is his. The words are not.", "de": "Die Hand gehört ihm. Die Wörter nicht.", "tr": "El onun eli. Kelimeler onun değil."}
+    {
+     "en": "Can a brain really play music with no radio?",
+     "de": "Kann ein Gehirn wirklich ohne Radio Musik spielen?",
+     "tr": "Beyin radyo olmadan gerçekten müzik çalabilir mi?",
+     "at": 0.3
+    },
+    {
+     "en": "Scientists had people listen to songs inside a brain scanner.",
+     "de": "Im Hirnscanner bekamen Leute Lieder vorgespielt.",
+     "tr": "Bilim insanları insanlara beyin tarayıcısında şarkı dinletti.",
+     "at": 5.6
+    },
+    {
+     "en": "Then, without warning, they switched off little pieces of the sound.",
+     "de": "Dann wurde ohne Vorwarnung kurz der Ton abgestellt.",
+     "tr": "Sonra haber vermeden sesi kısa kısa kapattılar.",
+     "at": 11.2
+    },
+    {
+     "en": "With songs they knew, the hearing areas carried right on.",
+     "de": "Bei bekannten Liedern machten die Hörareale einfach weiter.",
+     "tr": "Bildikleri şarkılarda işitme bölgeleri çalmaya devam etti.",
+     "at": 17.0
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "type": "story",
+   "set": "cafe",
+   "enter": "blink",
+   "music": "play",
+   "lines": [
+    {
+     "en": "So throw out the radio. A brain can play a familiar song alone.",
+     "de": "Also raus mit dem Radio. Das Gehirn spielt Bekanntes auch allein.",
+     "tr": "Radyoyu at gitsin. Beyin tanıdık bir şarkıyı tek başına da çalabiliyor."
+    },
+    {
+     "en": "And sometimes it presses play without asking you.",
+     "de": "Und manchmal drückt es auf Start, ohne dich zu fragen.",
+     "tr": "Bazen de sana sormadan çal tuşuna basıyor."
+    }
    ],
-   "cast": [{"who": "moti", "x": 560, "acts": [{"pose": "proud", "hold": "pencil"}, {"on": 0, "add": 0.8, "x": 700, "pose": "show"}, {"on": 1, "add": 2.6, "pose": "surprised"}, {"on": 2, "pose": "scared", "hold": null, "do": "shake"}]}],
-   "shadow": "copy",
-   "things": [{"n": "mans-shoe", "x": 1200, "y": 620, "size": 260, "mid": true, "from": {"on": 1, "add": 2.4}, "acts": [{"on": 2, "do": "swing"}]}],
-   "word": {"on": 1, "add": 0.2, "text": {"en": "OMA, YOU… SHOE", "de": "OMA, DU… SCHUH"}, "x": 0.66, "y": 0.2, "size": 0.65, "dur": 3, "color": "#FFF9EC"},
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": [1100, 480], "zoom": 1.25}, {"on": 2, "at": "moti", "zoom": 1.55, "cut": true}]},
-
-  {"id": "g3", "type": "story", "set": "office", "enter": "cut", "music": "warm",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 0,
+       "add": 0.6,
+       "pose": "show"
+      },
+      {
+       "on": 0,
+       "add": 2.2,
+       "pose": "proud"
+      },
+      {
+       "on": 1,
+       "add": 1.1,
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "add": 2.4,
+       "pose": "unimpressed",
+       "look": 0.9
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1250,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "add": 0.1,
+      "pose": "show",
+      "x": 970,
+      "do": "sneak"
+     },
+     {
+      "on": 1,
+      "add": 1.8,
+      "pose": "proud",
+      "x": 1180,
+      "do": "dance"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "radio",
+     "x": 920,
+     "y": 700,
+     "size": 250,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "beat"
+      },
+      {
+       "on": 0,
+       "add": 1,
+       "x": 2300,
+       "y": 250,
+       "r": 540,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "n": "potted-plant",
+     "x": 320,
+     "size": 260
+    }
+   ],
+   "fx": [
+    {
+     "kind": "orbit",
+     "n": "musical-note",
+     "on": 1,
+     "add": 1.1,
+     "x": 700,
+     "y": 330,
+     "size": 100,
+     "count": 6
+    }
+   ],
+   "word": {
+    "on": 1,
+    "add": 1,
+    "dur": 2,
+    "x": 0.5,
+    "y": 0.16,
+    "size": 0.8,
+    "color": "#FFF9EC",
+    "text": {
+     "en": "CLICK!",
+     "de": "KLICK!"
+    }
+   },
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      860,
+      520
+     ],
+     "zoom": 1.25
+    }
+   ]
+  },
+  {
+   "id": "s0",
+   "type": "story",
+   "set": "classroom",
+   "enter": "wipe",
+   "music": "tense",
+   "lines": [
+    {
+     "en": "He tries writing the speech in big letters on a blackboard.",
+     "de": "Er schreibt die Rede groß an eine Tafel.",
+     "tr": "Konuşmayı tahtaya kocaman harflerle yazmayı deniyor."
+    },
+    {
+     "en": "Word one: Oma. Word two: you. Word three: shoe.",
+     "de": "Wort eins: Oma. Wort zwei: du. Wort drei: Schuh.",
+     "tr": "Birinci kelime: nine. İkinci: sen. Üçüncü: pabuç."
+    },
+    {
+     "en": "The hand is his. The words are not.",
+     "de": "Die Hand gehört ihm. Die Wörter nicht.",
+     "tr": "El onun eli. Kelimeler onun değil."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 560,
+     "acts": [
+      {
+       "pose": "proud",
+       "hold": "pencil"
+      },
+      {
+       "on": 0,
+       "add": 0.8,
+       "x": 700,
+       "pose": "show"
+      },
+      {
+       "on": 1,
+       "add": 2.6,
+       "pose": "surprised"
+      },
+      {
+       "on": 2,
+       "pose": "scared",
+       "hold": null,
+       "do": "shake"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1640,
+    "acts": [
+     {
+      "pose": "curious"
+     },
+     {
+      "on": 1,
+      "add": 2.6,
+      "pose": "laugh",
+      "do": "jump"
+     },
+     {
+      "on": 2,
+      "pose": "proud",
+      "do": "nod"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "mans-shoe",
+     "x": 1190,
+     "y": 620,
+     "size": 260,
+     "mid": true,
+     "from": {
+      "on": 1,
+      "add": 2.4
+     },
+     "acts": [
+      {
+       "on": 2,
+       "do": "swing"
+      }
+     ],
+     "paint": "#8B5CC6"
+    }
+   ],
+   "word": {
+    "on": 1,
+    "add": 0.2,
+    "text": {
+     "en": "OMA, YOU… SHOE",
+     "de": "OMA, DU… SCHUH"
+    },
+    "x": 0.56,
+    "y": 0.2,
+    "size": 0.65,
+    "dur": 3,
+    "color": "#FFF9EC"
+   },
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1090,
+      520
+     ],
+     "zoom": 1.08
+    },
+    {
+     "on": 2,
+     "at": "moti",
+     "zoom": 1.55,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "type": "story",
+   "set": "office",
+   "enter": "cut",
+   "music": "warm",
    "source": "Beaman & Williams, 2010",
    "lines": [
-    {"en": "Is something broken in there? Moti runs straight to a doctor.", "de": "Ist da drin was kaputt? Moti rennt sofort zum Arzt.", "tr": "Kafasının içinde bir şey mi bozuldu? Moti doğruca doktora koşuyor."},
-    {"en": "Good news from British research: very common, mostly not a problem.", "de": "Gute Nachricht aus Britannien: sehr häufig, meist kein Problem.", "tr": "İngiltere'deki araştırmadan iyi haber: çok yaygın, çoğunlukla dert değil."},
-    {"en": "And the stuck tunes were always ones people already knew.", "de": "Und hängen blieben immer Lieder, die man schon kannte.", "tr": "Üstelik takılanlar hep insanların zaten bildiği şarkılardı."}
+    {
+     "en": "Is something broken in there? Moti runs straight to a doctor.",
+     "de": "Ist da drin was kaputt? Moti rennt sofort zum Arzt.",
+     "tr": "Kafasının içinde bir şey mi bozuldu? Moti doğruca doktora koşuyor."
+    },
+    {
+     "en": "Good news from British research: very common, mostly not a problem.",
+     "de": "Gute Nachricht aus Britannien: sehr häufig, meist kein Problem.",
+     "tr": "İngiltere'deki araştırmadan iyi haber: çok yaygın, çoğunlukla dert değil."
+    },
+    {
+     "en": "And the stuck tunes were always ones people already knew.",
+     "de": "Und hängen blieben immer Lieder, die man schon kannte.",
+     "tr": "Üstelik takılanlar hep insanların zaten bildiği şarkılardı."
+    }
    ],
-   "cast": [{"who": "doc", "x": 1250, "acts": [{"pose": "neutral"}, {"on": 0, "add": 0.3, "pose": "show", "do": "talk", "look": -0.7}, {"on": 2, "pose": "invite"}]}, {"who": "moti", "x": -100, "acts": [{"pose": "scared", "do": "run"}, {"on": 0, "add": 0.9, "x": 620, "dur": 1.4}, {"on": 0, "add": 2.4, "do": "shake"}, {"on": 1, "add": 1.5, "pose": "curious", "do": ""}, {"on": 2, "pose": "think"}]}],
+   "cast": [
+    {
+     "who": "doc",
+     "x": 1250,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 0,
+       "add": 0.3,
+       "pose": "show",
+       "do": "talk",
+       "look": -0.7
+      },
+      {
+       "on": 2,
+       "pose": "invite"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": -100,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "run"
+      },
+      {
+       "on": 0,
+       "add": 0.9,
+       "x": 620,
+       "dur": 1.4
+      },
+      {
+       "on": 0,
+       "add": 2.4,
+       "do": "shake"
+      },
+      {
+       "on": 1,
+       "add": 1.5,
+       "pose": "curious",
+       "do": ""
+      },
+      {
+       "on": 2,
+       "pose": "think"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "clipboard", "x": 940, "y": 640, "size": 170, "mid": true, "from": {"on": 0}}, {"n": "busts-in-silhouette", "x": 1620, "y": 640, "size": 240, "mid": true, "from": {"on": 1}}],
-   "camera": [{"at": [940, 575], "zoom": 1.05}, {"on": 2, "at": "moti", "zoom": 1.5}]},
-
-  {"id": "g4", "type": "story", "set": "office", "enter": "cut",
+   "things": [
+    {
+     "n": "clipboard",
+     "x": 940,
+     "y": 640,
+     "size": 170,
+     "mid": true,
+     "from": {
+      "on": 0
+     }
+    },
+    {
+     "n": "busts-in-silhouette",
+     "x": 1620,
+     "y": 640,
+     "size": 240,
+     "mid": true,
+     "from": {
+      "on": 1
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      940,
+      575
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 2,
+     "at": "moti",
+     "zoom": 1.5
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "type": "story",
+   "set": "office",
+   "enter": "cut",
    "source": "Beaman & Williams, 2010",
    "lines": [
-    {"en": "In their diaries, a song rarely stayed longer than a day.", "de": "Laut Tagebüchern blieb ein Lied selten länger als einen Tag.", "tr": "Tuttukları günlüklere göre şarkı nadiren bir günden uzun kalıyordu."},
-    {"en": "Great news! Except that Moti's party is in one day.", "de": "Super! Nur ist Motis Feier in genau einem Tag.", "tr": "Harika haber! Yalnız Moti'nin partisi tam bir gün sonra."}
+    {
+     "en": "In their diaries, a song rarely stayed longer than a day.",
+     "de": "Laut Tagebüchern blieb ein Lied selten länger als einen Tag.",
+     "tr": "Tuttukları günlüklere göre şarkı nadiren bir günden uzun kalıyordu."
+    },
+    {
+     "en": "Great news! Except that Moti's party is in one day.",
+     "de": "Super! Nur ist Motis Feier in genau einem Tag.",
+     "tr": "Harika haber! Yalnız Moti'nin partisi tam bir gün sonra."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "proud"}, {"on": 0, "add": 1.5, "pose": "laugh", "do": "jump"}, {"on": 1, "add": 1.2, "pose": "scared", "do": "shake"}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 0,
+       "add": 1.5,
+       "pose": "laugh",
+       "do": "jump"
+      },
+      {
+       "on": 1,
+       "add": 1.2,
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "tear-off-calendar", "x": 1280, "y": 620, "size": 330, "mid": true, "acts": [{"on": 1, "add": 1.2, "do": "shake", "size": 420}]}],
-   "word": {"on": 1, "add": 1.4, "x": 0.21, "y": 0.2, "size": 0.55, "text": {"en": "TOMORROW!", "de": "MORGEN!"}},
-   "camera": [{"at": [960, 575]}, {"on": 1, "add": 1.2, "at": "moti", "zoom": 1.55, "cut": true}]},
-
-  {"id": "p1", "type": "story", "set": "bedroom", "enter": "zoom", "music": "play",
-   "lines": [
-    {"en": "Plan one: finish the song. If it ends, it has to leave.", "de": "Plan eins: das Lied zu Ende singen. Dann muss es gehen.", "tr": "Birinci plan: şarkıyı bitirmek. Biterse gitmek zorunda."},
-    {"en": "He sings it carefully. Verse, chorus, verse, big chorus.", "de": "Er singt sorgfältig. Strophe, Refrain, Strophe, Riesenrefrain.", "tr": "Özenle söylüyor. Kıta, nakarat, kıta, büyük nakarat."},
-    {"en": "One last line to go. Freedom is very close.", "de": "Nur noch eine Zeile. Die Freiheit ist ganz nah.", "tr": "Son bir dize kaldı. Özgürlük çok yakın."}
+   "things": [
+    {
+     "n": "tear-off-calendar",
+     "x": 1280,
+     "y": 620,
+     "size": 330,
+     "mid": true,
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.2,
+       "do": "shake",
+       "size": 420
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "proud"}, {"on": 1, "pose": "invite", "do": "dance"}, {"on": 2, "pose": "surprised", "do": "talk"}]}],
-   "shadow": {"x": 1200, "acts": [{"pose": "neutral"}, {"on": 1, "pose": "hum", "do": "nod"}, {"on": 2, "add": 1.2, "pose": "curious", "x": 1100, "do": "sneak"}]},
-   "things": [{"n": "studio-microphone", "x": 900, "size": 300}, {"n": "radio", "x": 1500, "size": 250, "from": {"on": 2, "add": 0.8}}],
-   "fx": [{"kind": "rise", "n": "musical-notes", "on": 1, "x": 760, "y": 420, "size": 90, "dur": 5}],
-   "say": [{"who": "moti", "on": 2, "add": 0.5, "text": {"en": "…the purple—", "de": "…der lila—"}}],
-   "camera": [{"at": [940, 575]}, {"on": 2, "at": "moti", "zoom": 1.55}]},
-
-  {"id": "p2", "type": "story", "set": "bedroom", "enter": "cut",
+   "word": {
+    "on": 1,
+    "add": 1.4,
+    "x": 0.21,
+    "y": 0.2,
+    "size": 0.55,
+    "text": {
+     "en": "TOMORROW!",
+     "de": "MORGEN!"
+    }
+   },
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "add": 1.2,
+     "at": "moti",
+     "zoom": 1.55,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "story",
+   "set": "bedroom",
+   "enter": "zoom",
+   "music": "play",
    "lines": [
-    {"en": "Then his shadow hits rewind.", "de": "Da drückt sein Schatten auf Zurück.", "tr": "Tam o sırada gölgesi başa sarıyor."},
-    {"en": "Doo-bi doo. From the top.", "de": "Dubi-du. Alles von vorn.", "tr": "Dubi-du. En baştan."},
-    {"en": "Moti tries three times. The shadow has very fast fingers.", "de": "Moti versucht es dreimal. Der Schatten ist einfach schneller.", "tr": "Moti üç kez deniyor. Gölgenin eli çok çabuk."}
+    {
+     "en": "Plan one: finish the song. If it ends, it has to leave.",
+     "de": "Plan eins: das Lied zu Ende singen. Dann muss es gehen.",
+     "tr": "Birinci plan: şarkıyı bitirmek. Biterse gitmek zorunda."
+    },
+    {
+     "en": "He sings it carefully. Verse, chorus, verse, big chorus.",
+     "de": "Er singt sorgfältig. Strophe, Refrain, Strophe, Riesenrefrain.",
+     "tr": "Özenle söylüyor. Kıta, nakarat, kıta, büyük nakarat."
+    },
+    {
+     "en": "One last line to go. Freedom is very close.",
+     "de": "Nur noch eine Zeile. Die Freiheit ist ganz nah.",
+     "tr": "Son bir dize kaldı. Özgürlük çok yakın."
+    }
    ],
-   "cast": [{"who": "moti", "x": 640, "acts": [{"pose": "surprised"}, {"on": 1, "pose": "laugh", "do": "dance"}, {"on": 2, "pose": "wince", "do": "shake"}]}],
-   "shadow": {"x": 1330, "acts": [{"pose": "show"}, {"on": 0, "add": 0.3, "pose": "show", "do": "hop"}, {"on": 1, "pose": "proud", "do": "dance"}, {"on": 2, "add": 1.6, "pose": "laugh", "do": "jump"}]},
-   "things": [{"n": "radio", "x": 1100, "size": 280, "acts": [{"on": 0, "add": 0.5, "do": "shake"}, {"on": 1, "do": "beat"}, {"on": 2, "do": "shake"}]}],
-   "fx": [{"kind": "shock", "on": 0, "add": 0.5, "x": 1100, "y": 800}],
-   "word": {"on": 0, "add": 0.5, "dur": 4, "x": 0.42, "text": {"en": "REWIND!", "de": "ZURÜCK!"}},
-   "camera": [{"at": [1100, 600], "zoom": 1.3}, {"on": 1, "at": [960, 575], "zoom": 1}, {"on": 2, "add": 1.5, "at": "moti", "zoom": 1.6, "cut": true}]},
-
-  {"id": "p2b", "type": "story", "set": "livingroom", "enter": "cut", "music": "play",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 1,
+       "pose": "invite",
+       "do": "dance"
+      },
+      {
+       "on": 2,
+       "pose": "surprised",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1200,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "pose": "hum",
+      "do": "nod"
+     },
+     {
+      "on": 2,
+      "add": 1.2,
+      "pose": "curious",
+      "x": 1100,
+      "do": "sneak"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "studio-microphone",
+     "x": 900,
+     "size": 300
+    },
+    {
+     "n": "radio",
+     "x": 1500,
+     "size": 250,
+     "from": {
+      "on": 2,
+      "add": 0.8
+     }
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-notes",
+     "on": 1,
+     "x": 760,
+     "y": 420,
+     "size": 90,
+     "dur": 5
+    }
+   ],
+   "say": [
+    {
+     "who": "moti",
+     "on": 2,
+     "add": 0.5,
+     "text": {
+      "en": "…the purple—",
+      "de": "…der lila—"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      940,
+      575
+     ]
+    },
+    {
+     "on": 2,
+     "at": "moti",
+     "zoom": 1.55
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "story",
+   "set": "bedroom",
+   "enter": "cut",
    "lines": [
-    {"en": "Moti offers his shadow a deal: one cookie for one quiet hour.", "de": "Moti bietet einen Handel an: ein Keks für eine Stunde Ruhe.", "tr": "Moti gölgesine anlaşma öneriyor: bir kurabiyeye bir saat sessizlik."},
-    {"en": "The shadow takes the cookie. Very politely.", "de": "Der Schatten nimmt den Keks. Sehr höflich.", "tr": "Gölge kurabiyeyi alıyor. Çok da kibarca."},
-    {"en": "Then it starts the song again, with its mouth full.", "de": "Und startet das Lied erneut, mit vollem Mund.", "tr": "Sonra ağzı dolu dolu şarkıyı yeniden başlatıyor."}
+    {
+     "en": "Then his shadow hits rewind.",
+     "de": "Da drückt sein Schatten auf Zurück.",
+     "tr": "Tam o sırada gölgesi başa sarıyor."
+    },
+    {
+     "en": "Doo-bi doo. From the top.",
+     "de": "Dubi-du. Alles von vorn.",
+     "tr": "Dubi-du. En baştan."
+    },
+    {
+     "en": "Moti tries three times. The shadow has very fast fingers.",
+     "de": "Moti versucht es dreimal. Der Schatten ist einfach schneller.",
+     "tr": "Moti üç kez deniyor. Gölgenin eli çok çabuk."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "invite"}, {"on": 1, "add": 0.6, "pose": "proud"}, {"on": 2, "add": 1, "pose": "unimpressed", "look": 0.9}]}],
-   "shadow": {"x": 1250, "acts": [{"pose": "curious"}, {"on": 1, "pose": "show"}, {"on": 1, "add": 1.4, "pose": "proud", "do": "nod"}, {"on": 2, "pose": "laugh", "do": "dance"}]},
-   "things": [{"n": "cookie", "x": 900, "y": 640, "size": 150, "mid": true, "front": true, "acts": [{"on": 1, "add": 0.3, "x": 1250, "y": 480, "r": 360, "dur": 0.8}, {"on": 1, "add": 1.9, "do": "gone"}]}, {"n": "radio", "x": 1500, "size": 230, "acts": [{"on": 2, "add": 0.5, "do": "beat"}]}],
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 2, "add": 0.6, "x": 1250, "y": 430, "size": 100}],
-   "word": {"on": 1, "add": 1.9, "dur": 1.4, "x": 0.7, "y": 0.18, "size": 0.6, "text": {"en": "MUNCH!", "de": "MAMPF!"}},
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [1050, 560], "zoom": 1.3}, {"on": 2, "add": 1, "at": [1000, 560], "zoom": 1.25, "cut": true}]},
-
-  {"id": "p3", "type": "story", "set": "bathroom", "enter": "iris",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 640,
+     "acts": [
+      {
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "pose": "laugh",
+       "do": "dance"
+      },
+      {
+       "on": 2,
+       "pose": "wince",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1330,
+    "acts": [
+     {
+      "pose": "show"
+     },
+     {
+      "on": 0,
+      "add": 0.3,
+      "pose": "show",
+      "do": "hop"
+     },
+     {
+      "on": 1,
+      "pose": "proud",
+      "do": "dance"
+     },
+     {
+      "on": 2,
+      "add": 1.6,
+      "pose": "laugh",
+      "do": "jump"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "radio",
+     "x": 1100,
+     "size": 280,
+     "acts": [
+      {
+       "on": 0,
+       "add": 0.5,
+       "do": "shake"
+      },
+      {
+       "on": 1,
+       "do": "beat"
+      },
+      {
+       "on": 2,
+       "do": "shake"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "shock",
+     "on": 0,
+     "add": 0.5,
+     "x": 1100,
+     "y": 800
+    }
+   ],
+   "word": {
+    "on": 0,
+    "add": 0.5,
+    "dur": 4,
+    "x": 0.41,
+    "text": {
+     "en": "REWIND!",
+     "de": "ZURÜCK!"
+    },
+    "size": 0.62
+   },
+   "camera": [
+    {
+     "at": [
+      1100,
+      600
+     ],
+     "zoom": 1.3
+    },
+    {
+     "on": 1,
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 1
+    },
+    {
+     "on": 2,
+     "add": 1.5,
+     "at": "moti",
+     "zoom": 1.6,
+     "cut": true
+    }
+   ],
+   "tune": [
+    {
+     "on": 0,
+     "add": 0.9
+    }
+   ]
+  },
+  {
+   "id": "p2b",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "cut",
+   "music": "play",
    "lines": [
-    {"en": "Plan two: wash it out. A long, cold shower.", "de": "Plan zwei: rauswaschen. Eine lange, kalte Dusche.", "tr": "İkinci plan: yıkayıp çıkarmak. Uzun, soğuk bir duş."},
-    {"en": "Sadly, the bathroom has excellent acoustics.", "de": "Leider hat das Bad eine hervorragende Akustik.", "tr": "Ne yazık ki banyonun akustiği harika."},
-    {"en": "Now the shoe has an echo. Shoe, shoe, shoe.", "de": "Jetzt hat der Schuh ein Echo. Schuh, Schuh, Schuh.", "tr": "Artık pabucun yankısı var. Pabuç, pabuç, pabuç."}
+    {
+     "en": "Moti offers his shadow a deal: one cookie for one quiet hour.",
+     "de": "Moti bietet einen Handel an: ein Keks für eine Stunde Ruhe.",
+     "tr": "Moti gölgesine anlaşma öneriyor: bir kurabiyeye bir saat sessizlik."
+    },
+    {
+     "en": "The shadow takes the cookie. Very politely.",
+     "de": "Der Schatten nimmt den Keks. Sehr höflich.",
+     "tr": "Gölge kurabiyeyi alıyor. Çok da kibarca."
+    },
+    {
+     "en": "Then it starts the song again, with its mouth full.",
+     "de": "Und startet das Lied erneut, mit vollem Mund.",
+     "tr": "Sonra ağzı dolu dolu şarkıyı yeniden başlatıyor."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "proud"}, {"on": 0, "add": 2, "pose": "scared", "do": "shake"}, {"on": 1, "pose": "hum", "do": "nod"}, {"on": 2, "pose": "wince", "do": ""}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "invite"
+      },
+      {
+       "on": 1,
+       "add": 0.6,
+       "pose": "proud"
+      },
+      {
+       "on": 2,
+       "add": 1,
+       "pose": "unimpressed",
+       "look": 0.9
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1250,
+    "acts": [
+     {
+      "pose": "curious"
+     },
+     {
+      "on": 1,
+      "pose": "show"
+     },
+     {
+      "on": 1,
+      "add": 1.4,
+      "pose": "proud",
+      "do": "nod"
+     },
+     {
+      "on": 2,
+      "pose": "laugh",
+      "do": "dance"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "cookie",
+     "x": 900,
+     "y": 640,
+     "size": 150,
+     "mid": true,
+     "front": true,
+     "acts": [
+      {
+       "on": 1,
+       "add": 0.3,
+       "x": 1250,
+       "y": 480,
+       "r": 360,
+       "dur": 0.8
+      },
+      {
+       "on": 1,
+       "add": 1.9,
+       "do": "gone"
+      }
+     ]
+    },
+    {
+     "n": "radio",
+     "x": 1500,
+     "size": 230,
+     "acts": [
+      {
+       "on": 2,
+       "add": 0.5,
+       "do": "beat"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 2,
+     "add": 0.6,
+     "x": 1250,
+     "y": 430,
+     "size": 100
+    }
+   ],
+   "word": {
+    "on": 1,
+    "add": 1.9,
+    "dur": 1.4,
+    "x": 0.7,
+    "y": 0.18,
+    "size": 0.6,
+    "text": {
+     "en": "MUNCH!",
+     "de": "MAMPF!"
+    }
+   },
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1050,
+      560
+     ],
+     "zoom": 1.3
+    },
+    {
+     "on": 2,
+     "add": 1,
+     "at": [
+      1000,
+      560
+     ],
+     "zoom": 1.25,
+     "cut": true
+    }
+   ],
+   "tune": [
+    {
+     "on": 2,
+     "add": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "story",
+   "set": "bathroom",
+   "enter": "iris",
+   "lines": [
+    {
+     "en": "Plan two: wash it out. A long, cold shower.",
+     "de": "Plan zwei: rauswaschen. Eine lange, kalte Dusche.",
+     "tr": "İkinci plan: yıkayıp çıkarmak. Uzun, soğuk bir duş."
+    },
+    {
+     "en": "Sadly, the bathroom has excellent acoustics.",
+     "de": "Leider hat das Bad eine hervorragende Akustik.",
+     "tr": "Ne yazık ki banyonun akustiği harika."
+    },
+    {
+     "en": "Now the shoe has an echo. Shoe, shoe, shoe.",
+     "de": "Jetzt hat der Schuh ein Echo. Schuh, Schuh, Schuh.",
+     "tr": "Artık pabucun yankısı var. Pabuç, pabuç, pabuç."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 0,
+       "add": 2,
+       "pose": "scared",
+       "do": "shake"
+      },
+      {
+       "on": 1,
+       "pose": "hum",
+       "do": "nod"
+      },
+      {
+       "on": 2,
+       "pose": "wince",
+       "do": ""
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "shower", "x": 700, "y": 330, "size": 260, "mid": true}, {"n": "bathtub", "x": 1320, "size": 380}, {"n": "sponge", "x": 1050, "size": 120}],
-   "fx": [{"kind": "rain", "n": "droplet", "on": 0, "add": 1.6, "dur": 3, "x": 700, "count": 5, "size": 40}, {"kind": "waves", "on": 2, "x": 700, "y": 460}],
-   "word": {"on": 2, "add": 1, "text": {"en": "SHOE… shoe…", "de": "SCHUH… schuh…"}, "x": 0.7, "y": 0.62, "size": 0.72},
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": "moti", "zoom": 1.5}, {"on": 2, "at": [900, 575], "zoom": 1.05}]},
-
-  {"id": "p4", "type": "story", "set": "park", "enter": "whip", "music": "tense",
-   "lines": [
-    {"en": "Plan three: outrun it.", "de": "Plan drei: davonlaufen.", "tr": "Üçüncü plan: ondan kaçmak."},
-    {"en": "He sprints around the park until his legs give up.", "de": "Er rennt durch den Park, bis die Beine aufgeben.", "tr": "Bacakları pes edene kadar parkta koşuyor."},
-    {"en": "The song has no legs. It keeps up just fine.", "de": "Das Lied hat keine Beine. Es kommt trotzdem mit.", "tr": "Şarkının bacağı yok. Yine de gayet güzel yetişiyor."}
+   "things": [
+    {
+     "n": "shower",
+     "x": 700,
+     "y": 330,
+     "size": 260,
+     "mid": true
+    },
+    {
+     "n": "bathtub",
+     "x": 1320,
+     "size": 380
+    },
+    {
+     "n": "sponge",
+     "x": 1050,
+     "size": 120
+    }
    ],
-   "cast": [{"who": "moti", "x": 250, "acts": [{"pose": "scared", "do": "run"}, {"on": 0, "add": 0.2, "x": 900, "dur": 2}, {"on": 1, "x": 1450, "dur": 3}, {"on": 1, "add": 3, "pose": "sleepy", "do": "lie"}]}],
-   "shadow": "eyes",
-   "things": [{"n": "worm", "x": -200, "size": 220, "acts": [{"on": 0, "add": 0.8, "x": 500, "dur": 2, "do": "bounce"}, {"on": 1, "add": 0.6, "x": 900, "dur": 3}, {"on": 2, "x": 1650, "dur": 1.2, "size": 300}]}],
-   "say": [{"who": "worm", "on": 2, "add": 1.4, "text": {"en": "doo-bi doo!", "de": "dubi-du!"}}],
-   "camera": [{"at": [800, 575]}, {"on": 1, "at": [1200, 640], "zoom": 1.15, "dur": 3}, {"on": 2, "add": 1.2, "at": [1220, 720], "zoom": 1.5}]},
-
-  {"id": "p5", "type": "story", "set": "bus", "enter": "wipe", "music": "play",
-   "lines": [
-    {"en": "Plan four: fight a song with a song.", "de": "Plan vier: ein Lied mit einem Lied vertreiben.", "tr": "Dördüncü plan: şarkıyı şarkıyla kovmak."},
-    {"en": "Mia lends him her headphones. Strong stuff. Polka.", "de": "Mia leiht ihm ihre Kopfhörer. Starkes Zeug. Polka.", "tr": "Mia kulaklığını veriyor. Ağır ilaç: polka."}
+   "fx": [
+    {
+     "kind": "rain",
+     "n": "droplet",
+     "on": 0,
+     "add": 1.6,
+     "dur": 3,
+     "x": 700,
+     "count": 5,
+     "size": 40
+    },
+    {
+     "kind": "waves",
+     "on": 2,
+     "x": 700,
+     "y": 460
+    }
    ],
-   "cast": [{"who": "mia", "x": 1320, "acts": [{"pose": "neutral", "do": "sit"}, {"on": 1, "pose": "show", "do": "talk", "hold": "headphone", "look": -0.8}, {"on": 1, "add": 2.2, "pose": "neutral", "hold": null, "do": "sit"}]}, {"who": "moti", "x": 640, "acts": [{"pose": "think"}, {"on": 1, "add": 2.2, "pose": "plug", "hold": "headphone"}]}],
-   "shadow": "eyes",
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [1000, 560], "zoom": 1.3}]},
-
-  {"id": "p5b", "type": "story", "set": "bus", "enter": "cut",
+   "word": {
+    "on": 2,
+    "add": 1,
+    "text": {
+     "en": "SHOE… shoe…",
+     "de": "SCHUH… schuh…"
+    },
+    "x": 0.7,
+    "y": 0.62,
+    "size": 0.72
+   },
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.5
+    },
+    {
+     "on": 2,
+     "at": [
+      900,
+      575
+     ],
+     "zoom": 1.05
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "story",
+   "set": "park",
+   "enter": "whip",
+   "music": "tense",
    "lines": [
-    {"en": "It works! The shoe is gone for six whole seconds.", "de": "Es klappt! Der Schuh ist ganze sechs Sekunden weg.", "tr": "İşe yaradı! Pabuç tam altı saniyeliğine yok."},
-    {"en": "Then it marches back in, now with an accordion.", "de": "Dann marschiert er zurück, jetzt mit Akkordeon.", "tr": "Sonra uygun adım geri dönüyor, üstelik akordeonla."}
+    {
+     "en": "Plan three: outrun it.",
+     "de": "Plan drei: davonlaufen.",
+     "tr": "Üçüncü plan: ondan kaçmak."
+    },
+    {
+     "en": "He sprints around the park until his legs give up.",
+     "de": "Er rennt durch den Park, bis die Beine aufgeben.",
+     "tr": "Bacakları pes edene kadar parkta koşuyor."
+    },
+    {
+     "en": "The song has no legs. It keeps up just fine.",
+     "de": "Das Lied hat keine Beine. Es kommt trotzdem mit.",
+     "tr": "Şarkının bacağı yok. Yine de gayet güzel yetişiyor."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "plug", "hold": "headphone"}, {"on": 0, "add": 0.3, "pose": "laugh", "do": "dance"}, {"on": 1, "add": 0.8, "pose": "scared", "do": "shake"}]}, {"who": "mia", "x": 1320, "acts": [{"pose": "neutral", "do": "sit"}, {"on": 1, "add": 1, "pose": "surprised", "do": "sit"}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 250,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "run"
+      },
+      {
+       "on": 0,
+       "add": 0.2,
+       "x": 900,
+       "dur": 2
+      },
+      {
+       "on": 1,
+       "x": 1450,
+       "dur": 3
+      },
+      {
+       "on": 1,
+       "add": 3,
+       "pose": "sleepy",
+       "do": "lie"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "accordion", "x": 1000, "y": 500, "size": 260, "mid": true, "from": {"on": 1, "add": 0.9}, "acts": [{"on": 1, "add": 1, "do": "beat"}]}],
-   "word": {"on": 0, "add": 0.6, "dur": 2.5, "x": 0.18, "y": 0.2, "text": {"en": "SILENCE!", "de": "RUHE!"}},
-   "camera": [{"at": "moti", "zoom": 1.5}, {"on": 1, "add": 0.9, "at": [900, 560], "zoom": 1.1, "cut": true}]},
-
-  {"id": "n1", "type": "story", "set": "bedroomnight", "enter": "blink", "music": "think",
+   "things": [
+    {
+     "n": "worm",
+     "x": -200,
+     "size": 220,
+     "acts": [
+      {
+       "on": 0,
+       "add": 0.8,
+       "x": 500,
+       "dur": 2,
+       "do": "bounce"
+      },
+      {
+       "on": 1,
+       "add": 0.6,
+       "x": 900,
+       "dur": 3
+      },
+      {
+       "on": 2,
+       "x": 1650,
+       "dur": 1.2,
+       "size": 300
+      }
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "worm",
+     "on": 2,
+     "add": 1.4,
+     "text": {
+      "en": "doo-bi doo!",
+      "de": "dubi-du!"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      800,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1200,
+      640
+     ],
+     "zoom": 1.15,
+     "dur": 3
+    },
+    {
+     "on": 2,
+     "add": 1.2,
+     "at": [
+      1220,
+      720
+     ],
+     "zoom": 1.5
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "story",
+   "set": "bus",
+   "enter": "wipe",
+   "music": "play",
    "lines": [
-    {"en": "Eleven at night. Moti has no speech, only shoe.", "de": "Elf Uhr nachts. Moti hat keine Rede, nur Schuh.", "tr": "Gece on bir. Moti'de konuşma yok, sadece pabuç var."},
-    {"en": "Plan five is gentle: the same song, without words, as a lullaby.", "de": "Plan fünf ist sanft: dasselbe Lied ohne Worte, als Schlaflied.", "tr": "Beşinci plan yumuşak: aynı şarkı, sözsüz, ninni niyetine."},
-    {"en": "No words, no problem. Right?", "de": "Ohne Text kein Problem. Oder?", "tr": "Söz yoksa sorun da yok. Değil mi?"}
+    {
+     "en": "Plan four: fight a song with a song.",
+     "de": "Plan vier: ein Lied mit einem Lied vertreiben.",
+     "tr": "Dördüncü plan: şarkıyı şarkıyla kovmak."
+    },
+    {
+     "en": "Mia lends him her headphones. Strong stuff. Polka.",
+     "de": "Mia leiht ihm ihre Kopfhörer. Starkes Zeug. Polka.",
+     "tr": "Mia kulaklığını veriyor. Ağır ilaç: polka."
+    }
    ],
-   "cast": [{"who": "moti", "x": 860, "acts": [{"pose": "sleepy"}, {"on": 1, "pose": "hum", "hold": "mobile-phone"}, {"on": 2, "pose": "curious", "look": 0.8}]}],
+   "cast": [
+    {
+     "who": "mia",
+     "x": 1320,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "pose": "show",
+       "do": "talk",
+       "hold": "headphone",
+       "look": -0.8
+      },
+      {
+       "on": 1,
+       "add": 2.2,
+       "pose": "neutral",
+       "hold": null,
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 640,
+     "acts": [
+      {
+       "pose": "think"
+      },
+      {
+       "on": 1,
+       "add": 2.2,
+       "pose": "surprised",
+       "wear": [
+        "headphone"
+       ]
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "bed", "x": 1420, "size": 520, "y": 985}, {"n": "alarm-clock", "x": 380, "size": 190, "acts": [{"on": 0, "do": "wiggle"}]}],
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 1, "add": 2, "x": 960, "y": 450, "size": 80}],
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": "moti", "zoom": 1.4}, {"on": 2, "add": 0.5, "at": "moti", "zoom": 1.8}]},
-
-  {"id": "n2", "type": "story", "set": "lab", "enter": "wipe",
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1000,
+      560
+     ],
+     "zoom": 1.3
+    }
+   ]
+  },
+  {
+   "id": "p5b",
+   "type": "story",
+   "set": "bus",
+   "enter": "cut",
+   "lines": [
+    {
+     "en": "It works! The shoe is gone for six whole seconds.",
+     "de": "Es klappt! Der Schuh ist ganze sechs Sekunden weg.",
+     "tr": "İşe yaradı! Pabuç tam altı saniyeliğine yok."
+    },
+    {
+     "en": "Then it marches back in, now with an accordion.",
+     "de": "Dann marschiert er zurück, jetzt mit Akkordeon.",
+     "tr": "Sonra uygun adım geri dönüyor, üstelik akordeonla."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "hum",
+       "wear": [
+        "headphone"
+       ]
+      },
+      {
+       "on": 0,
+       "add": 0.3,
+       "pose": "laugh",
+       "do": "dance"
+      },
+      {
+       "on": 1,
+       "add": 0.8,
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1320,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "add": 1,
+       "pose": "surprised",
+       "do": "sit"
+      }
+     ]
+    }
+   ],
+   "shadow": "eyes",
+   "things": [
+    {
+     "n": "accordion",
+     "x": 1000,
+     "y": 500,
+     "size": 260,
+     "mid": true,
+     "from": {
+      "on": 1,
+      "add": 0.9
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 1,
+       "do": "beat"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "on": 0,
+    "add": 0.6,
+    "dur": 2.5,
+    "x": 0.18,
+    "y": 0.2,
+    "text": {
+     "en": "SILENCE!",
+     "de": "RUHE!"
+    }
+   },
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.5
+    },
+    {
+     "on": 1,
+     "add": 0.9,
+     "at": [
+      900,
+      560
+     ],
+     "zoom": 1.1,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "type": "story",
+   "set": "bedroomnight",
+   "enter": "blink",
+   "music": "think",
+   "lines": [
+    {
+     "en": "Eleven at night. Moti has no speech, only shoe.",
+     "de": "Elf Uhr nachts. Moti hat keine Rede, nur Schuh.",
+     "tr": "Gece on bir. Moti'de konuşma yok, sadece pabuç var."
+    },
+    {
+     "en": "Plan five is gentle: the same song, without words, as a lullaby.",
+     "de": "Plan fünf ist sanft: dasselbe Lied ohne Worte, als Schlaflied.",
+     "tr": "Beşinci plan yumuşak: aynı şarkı, sözsüz, ninni niyetine."
+    },
+    {
+     "en": "No words, no problem. Right?",
+     "de": "Ohne Text kein Problem. Oder?",
+     "tr": "Söz yoksa sorun da yok. Değil mi?"
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 860,
+     "acts": [
+      {
+       "pose": "sleepy"
+      },
+      {
+       "on": 1,
+       "pose": "hum",
+       "hold": "mobile-phone"
+      },
+      {
+       "on": 2,
+       "pose": "curious",
+       "look": 0.8
+      }
+     ]
+    }
+   ],
+   "shadow": "eyes",
+   "things": [
+    {
+     "n": "bed",
+     "x": 1420,
+     "size": 520,
+     "y": 985
+    },
+    {
+     "n": "alarm-clock",
+     "x": 380,
+     "size": 190,
+     "acts": [
+      {
+       "on": 0,
+       "do": "wiggle"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 1,
+     "add": 2,
+     "x": 960,
+     "y": 450,
+     "size": 80
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.4
+    },
+    {
+     "on": 2,
+     "add": 0.5,
+     "at": "moti",
+     "zoom": 1.8
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "type": "story",
+   "set": "lab",
+   "enter": "wipe",
    "source": "Scullin et al., Psychological Science 2021",
    "lines": [
-    {"en": "A sleep lab in the United States tested almost exactly that.", "de": "Ein Schlaflabor in den USA hat fast genau das getestet.", "tr": "ABD'de bir uyku laboratuvarı neredeyse tam bunu denedi."},
-    {"en": "Fifty young adults heard three pop songs before going to sleep.", "de": "Fünfzig junge Leute hörten vor dem Schlafen drei Popsongs.", "tr": "Elli genç yetişkin, uyumadan önce üç pop şarkısı dinledi."},
-    {"en": "Some got the originals. Others got them with the words removed.", "de": "Manche im Original. Andere ohne jeden Gesang.", "tr": "Kimi asıllarını, kimi sözleri çıkarılmış hâlini dinledi."}
+    {
+     "en": "A sleep lab in the United States tested almost exactly that.",
+     "de": "Ein Schlaflabor in den USA hat fast genau das getestet.",
+     "tr": "ABD'de bir uyku laboratuvarı neredeyse tam bunu denedi."
+    },
+    {
+     "en": "Fifty young adults heard three pop songs before going to sleep.",
+     "de": "Fünfzig junge Leute hörten vor dem Schlafen drei Popsongs.",
+     "tr": "Elli genç yetişkin, uyumadan önce üç pop şarkısı dinledi."
+    },
+    {
+     "en": "Some got the originals. Others got them with the words removed.",
+     "de": "Manche im Original. Andere ohne jeden Gesang.",
+     "tr": "Kimi asıllarını, kimi sözleri çıkarılmış hâlini dinledi."
+    }
    ],
-   "cast": [{"who": "doc", "x": 520, "acts": [{"pose": "show", "do": "talk"}, {"on": 2, "pose": "invite"}]}, {"who": "ben", "x": 1340, "acts": [{"pose": "neutral", "do": "sit"}, {"on": 1, "pose": "plug", "do": "nod", "hold": "headphone"}, {"on": 2, "pose": "sleepy", "do": "sit"}]}],
-   "things": [{"n": "bed", "x": 1360, "size": 420, "y": 1000}, {"n": "musical-notes", "x": 930, "y": 440, "size": 210, "mid": true, "from": {"on": 1, "add": 1.5}, "acts": [{"on": 1, "add": 1.5, "do": "float"}, {"on": 2, "add": 1.6, "to": "musical-score"}]}],
-   "camera": [{"at": [930, 575]}, {"on": 1, "at": "ben", "zoom": 1.3}, {"on": 2, "at": [930, 575], "zoom": 1.05}]},
-
-  {"id": "n3", "type": "story", "set": "lab", "enter": "cut", "music": "tense",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 520,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      },
+      {
+       "on": 2,
+       "pose": "invite"
+      }
+     ]
+    },
+    {
+     "who": "ben",
+     "x": 1340,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "pose": "hum",
+       "do": "nod",
+       "wear": [
+        "headphone"
+       ]
+      },
+      {
+       "on": 2,
+       "pose": "sleepy",
+       "do": "sit"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "bed",
+     "x": 1360,
+     "size": 420,
+     "y": 1000
+    },
+    {
+     "n": "musical-notes",
+     "x": 930,
+     "y": 440,
+     "size": 210,
+     "mid": true,
+     "from": {
+      "on": 1,
+      "add": 1.5
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.5,
+       "do": "float"
+      },
+      {
+       "on": 2,
+       "add": 1.6,
+       "to": "musical-score"
+      }
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      930,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "ben",
+     "zoom": 1.3
+    },
+    {
+     "on": 2,
+     "at": [
+      930,
+      575
+     ],
+     "zoom": 1.05
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "type": "story",
+   "set": "lab",
+   "enter": "cut",
+   "music": "tense",
    "source": "Scullin et al., Psychological Science 2021",
    "lines": [
-    {"en": "The wordless versions led to more earworms, not fewer.", "de": "Ohne Text gab es mehr Ohrwürmer, nicht weniger.", "tr": "Sözsüz hâlleri daha az değil, daha çok kulak kurdu yaptı."},
-    {"en": "And people who caught one took longer to fall asleep.", "de": "Und wer einen erwischte, schlief schlechter ein.", "tr": "Kulak kurduna yakalananların uykuya dalması daha uzun sürdü."},
-    {"en": "They also woke up more often during the night.", "de": "Außerdem wachte man nachts öfter auf.", "tr": "Gece boyunca daha sık da uyandılar."}
+    {
+     "en": "The wordless versions led to more earworms, not fewer.",
+     "de": "Ohne Text gab es mehr Ohrwürmer, nicht weniger.",
+     "tr": "Sözsüz hâlleri daha az değil, daha çok kulak kurdu yaptı."
+    },
+    {
+     "en": "And people who caught one took longer to fall asleep.",
+     "de": "Und wer einen erwischte, schlief schlechter ein.",
+     "tr": "Kulak kurduna yakalananların uykuya dalması daha uzun sürdü."
+    },
+    {
+     "en": "They also woke up more often during the night.",
+     "de": "Außerdem wachte man nachts öfter auf.",
+     "tr": "Gece boyunca daha sık da uyandılar."
+    }
    ],
-   "cast": [{"who": "ben", "x": 1200, "acts": [{"pose": "sleepy", "do": "lie"}, {"on": 1, "add": 0.5, "pose": "unimpressed", "do": "lie"}, {"on": 2, "add": 0.5, "pose": "surprised", "do": "sit"}]}],
+   "cast": [
+    {
+     "who": "ben",
+     "x": 1230,
+     "acts": [
+      {
+       "pose": "sleepy",
+       "do": "lie"
+      },
+      {
+       "on": 1,
+       "add": 0.5,
+       "pose": "unimpressed",
+       "do": "lie"
+      },
+      {
+       "on": 2,
+       "add": 0.5,
+       "pose": "surprised",
+       "do": "sit",
+       "x": 900,
+       "dur": 0.4
+      }
+     ],
+     "y": -235
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "worm", "x": 1420, "y": 640, "size": 200, "mid": true, "from": {"on": 0, "add": 1.4}, "acts": [{"on": 0, "add": 1.4, "do": "float"}, {"on": 1, "add": 1.6, "x": 1150, "do": "bounce"}]}, {"n": "alarm-clock", "x": 420, "y": 620, "size": 220, "mid": true, "from": {"on": 1}, "acts": [{"on": 2, "do": "shake"}]}],
-   "fx": [{"kind": "shock", "on": 2, "add": 0.5, "x": 960, "y": 520}],
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [930, 650], "zoom": 1.2}, {"on": 2, "at": [960, 575], "zoom": 1.15, "cut": true}]},
-
-  {"id": "n4", "type": "story", "set": "bedroomnight", "enter": "cut",
-   "lines": [
-    {"en": "Moti switches off the lullaby. Too late.", "de": "Moti macht das Schlaflied aus. Zu spät.", "tr": "Moti ninniyi kapatıyor. Artık çok geç."},
-    {"en": "Now the worm has a soft, dreamy version.", "de": "Jetzt hat der Wurm auch eine Kuschelfassung.", "tr": "Kulak kurdunun artık yumuşacık, rüya gibi bir sürümü de var."},
-    {"en": "Midnight. One o'clock. Two o'clock. Shoe o'clock.", "de": "Mitternacht. Ein Uhr. Zwei Uhr. Schuh Uhr.", "tr": "Gece yarısı. Bir. İki. Pabucu çeyrek geçiyor."}
+   "things": [
+    {
+     "n": "bed",
+     "x": 900,
+     "y": 1000,
+     "size": 760
+    },
+    {
+     "n": "worm",
+     "x": 1500,
+     "y": 640,
+     "size": 200,
+     "mid": true,
+     "from": {
+      "on": 0,
+      "add": 1.4
+     },
+     "acts": [
+      {
+       "on": 0,
+       "add": 1.4,
+       "do": "float"
+      },
+      {
+       "on": 1,
+       "add": 1.6,
+       "x": 1150,
+       "do": "bounce"
+      }
+     ]
+    },
+    {
+     "n": "alarm-clock",
+     "x": 420,
+     "y": 620,
+     "size": 220,
+     "mid": true,
+     "from": {
+      "on": 1
+     },
+     "acts": [
+      {
+       "on": 2,
+       "do": "shake"
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 560, "acts": [{"pose": "curious", "hold": "mobile-phone-off"}, {"on": 1, "pose": "unimpressed", "hold": null, "look": 0.8}, {"on": 2, "pose": "wince", "do": "shake"}]}],
+   "fx": [
+    {
+     "kind": "shock",
+     "on": 2,
+     "add": 0.5,
+     "x": 960,
+     "y": 520
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      930,
+      650
+     ],
+     "zoom": 1.2
+    },
+    {
+     "on": 2,
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 1.15,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "type": "story",
+   "set": "bedroomnight",
+   "enter": "cut",
+   "lines": [
+    {
+     "en": "Moti switches off the lullaby. Too late.",
+     "de": "Moti macht das Schlaflied aus. Zu spät.",
+     "tr": "Moti ninniyi kapatıyor. Artık çok geç."
+    },
+    {
+     "en": "Now the worm has a soft, dreamy version.",
+     "de": "Jetzt hat der Wurm auch eine Kuschelfassung.",
+     "tr": "Kulak kurdunun artık yumuşacık, rüya gibi bir sürümü de var."
+    },
+    {
+     "en": "Midnight. One o'clock. Two o'clock. Shoe o'clock.",
+     "de": "Mitternacht. Ein Uhr. Zwei Uhr. Schuh Uhr.",
+     "tr": "Gece yarısı. Bir. İki. Pabucu çeyrek geçiyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 560,
+     "acts": [
+      {
+       "pose": "curious",
+       "hold": "mobile-phone-off"
+      },
+      {
+       "on": 1,
+       "pose": "unimpressed",
+       "hold": null,
+       "look": 0.8
+      },
+      {
+       "on": 2,
+       "pose": "wince",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "worm", "x": 1300, "size": 300, "from": {"on": 1}, "acts": [{"on": 1, "do": "float"}, {"on": 2, "do": "bounce"}]}, {"n": "one-oclock", "x": 1130, "y": 400, "size": 190, "mid": true, "from": {"on": 2, "add": 0.8}, "acts": [{"on": 2, "add": 1.8, "to": "two-oclock"}, {"on": 2, "add": 3, "do": "spin"}]}],
-   "say": [{"who": "worm", "on": 1, "add": 1, "text": {"en": "dooo… biii…", "de": "duuu… biii…"}}],
-   "camera": [{"at": "moti", "zoom": 1.45}, {"on": 1, "at": [960, 600], "zoom": 1.05}, {"on": 2, "add": 0.8, "at": [880, 540], "zoom": 1.12}]},
-
-  {"id": "n5", "type": "story", "set": "dream", "enter": "iris", "music": "play",
-   "lines": [
-    {"en": "He finally dozes off and dreams about the party.", "de": "Endlich nickt er ein und träumt von der Feier.", "tr": "Sonunda dalıyor ve rüyasında partiyi görüyor."},
-    {"en": "Oma is a giant purple shoe, and she wants her speech.", "de": "Oma ist ein riesiger lila Schuh und will ihre Rede.", "tr": "Ninesi kocaman mor bir pabuç olmuş ve konuşmasını istiyor."},
-    {"en": "Moti wakes up with a yell. It is three in the morning.", "de": "Moti wacht mit einem Schrei auf. Es ist drei Uhr.", "tr": "Moti bağırarak uyanıyor. Saat gecenin üçü."}
+   "things": [
+    {
+     "n": "worm",
+     "x": 1300,
+     "size": 300,
+     "from": {
+      "on": 1
+     },
+     "acts": [
+      {
+       "on": 1,
+       "do": "float"
+      },
+      {
+       "on": 2,
+       "do": "bounce"
+      }
+     ]
+    },
+    {
+     "n": "one-oclock",
+     "x": 1130,
+     "y": 400,
+     "size": 190,
+     "mid": true,
+     "from": {
+      "on": 2,
+      "add": 0.8
+     },
+     "acts": [
+      {
+       "on": 2,
+       "add": 1.8,
+       "to": "two-oclock"
+      },
+      {
+       "on": 2,
+       "add": 3,
+       "do": "spin"
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 560, "acts": [{"pose": "sleepy", "do": "float"}, {"on": 1, "pose": "scared", "do": "float"}, {"on": 2, "pose": "surprised", "do": "fall"}]}],
+   "say": [
+    {
+     "who": "worm",
+     "on": 1,
+     "add": 1,
+     "text": {
+      "en": "dooo… biii…",
+      "de": "duuu… biii…"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.45
+    },
+    {
+     "on": 1,
+     "at": [
+      960,
+      600
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 2,
+     "add": 0.8,
+     "at": [
+      880,
+      540
+     ],
+     "zoom": 1.12
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "type": "story",
+   "set": "dream",
+   "enter": "iris",
+   "music": "play",
+   "lines": [
+    {
+     "en": "He finally dozes off and dreams about the party.",
+     "de": "Endlich nickt er ein und träumt von der Feier.",
+     "tr": "Sonunda dalıyor ve rüyasında partiyi görüyor."
+    },
+    {
+     "en": "Oma is a giant purple shoe, and she wants her speech.",
+     "de": "Oma ist ein riesiger lila Schuh und will ihre Rede.",
+     "tr": "Ninesi kocaman mor bir pabuç olmuş ve konuşmasını istiyor."
+    },
+    {
+     "en": "Moti wakes up with a yell. It is three in the morning.",
+     "de": "Moti wacht mit einem Schrei auf. Es ist drei Uhr.",
+     "tr": "Moti bağırarak uyanıyor. Saat gecenin üçü."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 560,
+     "acts": [
+      {
+       "pose": "sleepy",
+       "do": "float"
+      },
+      {
+       "on": 1,
+       "pose": "scared",
+       "do": "float"
+      },
+      {
+       "on": 2,
+       "pose": "surprised",
+       "do": "fall"
+      }
+     ]
+    }
+   ],
    "shadow": "none",
-   "things": [{"n": "mans-shoe", "x": 1300, "size": 260, "acts": [{"on": 1, "size": 640, "do": "swing"}, {"on": 2, "add": 0.4, "do": "gone"}]}, {"n": "wrapped-gift", "x": 900, "y": 420, "size": 160, "mid": true, "acts": [{"on": 0, "do": "float"}]}],
-   "say": [{"who": "mans-shoe", "on": 1, "add": 1, "text": {"en": "MY SPEECH?", "de": "MEINE REDE?"}}],
-   "fx": [{"kind": "quake", "on": 2, "add": 0.3}],
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": [1100, 540], "zoom": 1.15}, {"on": 2, "at": "moti", "zoom": 1.5, "cut": true}]},
-
-  {"id": "n6", "type": "story", "set": "kitchen", "enter": "blink", "music": "think",
-   "lines": [
-    {"en": "He sits in the kitchen, completely defeated.", "de": "Er hockt in der Küche, völlig geschlagen.", "tr": "Mutfakta oturuyor, tamamen yenilmiş."},
-    {"en": "His shadow is having the best night of its life.", "de": "Sein Schatten erlebt die beste Nacht seines Lebens.", "tr": "Gölgesi ise hayatının en güzel gecesini yaşıyor."}
+   "things": [
+    {
+     "n": "mans-shoe",
+     "x": 1300,
+     "size": 260,
+     "acts": [
+      {
+       "on": 1,
+       "size": 640,
+       "do": "swing"
+      },
+      {
+       "on": 2,
+       "add": 0.4,
+       "do": "gone"
+      }
+     ],
+     "paint": "#8B5CC6"
+    },
+    {
+     "n": "wrapped-gift",
+     "x": 900,
+     "y": 420,
+     "size": 160,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "float"
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 620, "acts": [{"pose": "sad", "do": "sit"}, {"on": 1, "add": 1.4, "pose": "unimpressed", "look": 0.9, "do": "sit"}]}],
-   "shadow": {"x": 1220, "acts": [{"pose": "neutral"}, {"on": 1, "pose": "laugh", "do": "dance"}]},
-   "things": [{"n": "glass-of-milk", "x": 880, "y": 800, "size": 140}, {"n": "party-popper", "x": 1500, "y": 520, "size": 180, "mid": true, "from": {"on": 1, "add": 1}}],
-   "fx": [{"kind": "burst", "on": 1, "add": 1.2, "x": 1300, "y": 320, "dur": 2.5, "count": 22}],
-   "camera": [{"at": "moti", "zoom": 1.5}, {"on": 1, "at": [1000, 575], "zoom": 1}]},
-
-  {"id": "k1", "type": "story", "set": "shop", "enter": "wipe", "music": "warm",
-   "lines": [
-    {"en": "Morning. Mia finds him asleep in front of the corner shop.", "de": "Morgens findet Mia ihn schlafend vor dem Laden.", "tr": "Sabah. Mia onu bakkalın önünde uyurken buluyor."},
-    {"en": "She has a tip straight from a laboratory: chewing gum.", "de": "Sie hat einen Tipp direkt aus der Forschung: Kaugummi.", "tr": "Elinde doğrudan laboratuvardan bir öneri var: sakız."},
-    {"en": "Moti thinks she is joking. She is not.", "de": "Moti hält das für einen Witz. Ist es nicht.", "tr": "Moti şaka sanıyor. Şaka değil."}
+   "say": [
+    {
+     "who": "mans-shoe",
+     "on": 1,
+     "add": 1,
+     "text": {
+      "en": "MY SPEECH?",
+      "de": "MEINE REDE?"
+     }
+    }
    ],
-   "cast": [{"who": "moti", "x": 760, "acts": [{"pose": "sleepy", "do": "sit"}, {"on": 1, "add": 0.3,"pose": "curious", "do": "sit"}, {"on": 2, "pose": "laugh", "do": ""}, {"on": 2, "add": 1.8, "pose": "surprised"}]}, {"who": "mia", "x": 1420, "acts": [{"pose": "neutral"}, {"on": 0, "add": 0.3, "x": 1230, "pose": "curious", "look": -0.8}, {"on": 1, "pose": "show", "do": "talk", "hold": "candy"}, {"on": 2, "add": 1.6, "pose": "proud", "do": "nod"}]}],
+   "fx": [
+    {
+     "kind": "quake",
+     "on": 2,
+     "add": 0.3
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1100,
+      540
+     ],
+     "zoom": 1.15
+    },
+    {
+     "on": 2,
+     "at": "moti",
+     "zoom": 1.5,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "blink",
+   "music": "think",
+   "lines": [
+    {
+     "en": "He sits in the kitchen, completely defeated.",
+     "de": "Er hockt in der Küche, völlig geschlagen.",
+     "tr": "Mutfakta oturuyor, tamamen yenilmiş."
+    },
+    {
+     "en": "His shadow is having the best night of its life.",
+     "de": "Sein Schatten erlebt die beste Nacht seines Lebens.",
+     "tr": "Gölgesi ise hayatının en güzel gecesini yaşıyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 620,
+     "acts": [
+      {
+       "pose": "sad",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "add": 1.4,
+       "pose": "unimpressed",
+       "look": 0.9,
+       "do": "sit"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1220,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "pose": "laugh",
+      "do": "dance"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "glass-of-milk",
+     "x": 880,
+     "y": 800,
+     "size": 140
+    },
+    {
+     "n": "party-popper",
+     "x": 1500,
+     "y": 520,
+     "size": 180,
+     "mid": true,
+     "from": {
+      "on": 1,
+      "add": 1
+     }
+    }
+   ],
+   "fx": [
+    {
+     "kind": "burst",
+     "on": 1,
+     "add": 1.2,
+     "x": 1300,
+     "y": 320,
+     "dur": 2.5,
+     "count": 22
+    }
+   ],
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.5
+    },
+    {
+     "on": 1,
+     "at": [
+      1000,
+      575
+     ],
+     "zoom": 1
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "type": "story",
+   "set": "shop",
+   "enter": "wipe",
+   "music": "warm",
+   "lines": [
+    {
+     "en": "Morning. Mia finds him asleep in front of the corner shop.",
+     "de": "Morgens findet Mia ihn schlafend vor dem Laden.",
+     "tr": "Sabah. Mia onu bakkalın önünde uyurken buluyor."
+    },
+    {
+     "en": "She has a tip straight from a laboratory: chewing gum.",
+     "de": "Sie hat einen Tipp direkt aus der Forschung: Kaugummi.",
+     "tr": "Elinde doğrudan laboratuvardan bir öneri var: sakız."
+    },
+    {
+     "en": "Moti thinks she is joking. She is not.",
+     "de": "Moti hält das für einen Witz. Ist es nicht.",
+     "tr": "Moti şaka sanıyor. Şaka değil."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "sleepy",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "add": 0.3,
+       "pose": "curious",
+       "do": "sit"
+      },
+      {
+       "on": 2,
+       "pose": "laugh",
+       "do": ""
+      },
+      {
+       "on": 2,
+       "add": 1.8,
+       "pose": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1420,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 0,
+       "add": 0.3,
+       "x": 1230,
+       "pose": "curious",
+       "look": -0.8
+      },
+      {
+       "on": 1,
+       "pose": "show",
+       "do": "talk",
+       "hold": "candy"
+      },
+      {
+       "on": 2,
+       "add": 1.6,
+       "pose": "proud",
+       "do": "nod"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "shopping-cart", "x": 300, "size": 250}],
-   "say": [{"who": "mia", "on": 1, "add": 2, "text": {"en": "Gum!", "de": "Kaugummi!"}}],
-   "camera": [{"at": [900, 620], "zoom": 1.1}, {"on": 1, "at": "mia", "zoom": 1.45}, {"on": 2, "at": [940, 575], "zoom": 1.1}]},
-
-  {"id": "k2", "type": "custom", "component": "earworm-mouth", "seconds": 23, "enter": "zoom", "music": "think",
-   "source": "Beaman et al., QJEP 2015",
-   "sfx": [{"at": 1.0, "s": "pop"}, {"at": 6.2, "s": "tick"}, {"at": 12.4, "s": "boing"}, {"at": 18.0, "s": "tick"}],
-   "lines": [
-    {"en": "When a tune plays in your head, part of you is quietly singing along.", "de": "Läuft ein Lied im Kopf, singt ein Teil von dir heimlich mit.", "tr": "Kafanda bir ezgi çalarken bir yanın sessizce eşlik ediyor.", "at": 0.3},
-    {"en": "Researchers suspect your speech system is silently planning the tune.", "de": "Vermutlich plant dein Sprechapparat die Melodie heimlich mit.", "tr": "Araştırmacılara göre konuşma sistemin ezgiyi sessizce planlıyor.", "at": 6.0},
-    {"en": "So give those muscles another job, and the little singer struggles.", "de": "Gib den Muskeln was anderes zu tun, und der Sänger stockt.", "tr": "O kaslara başka iş verirsen küçük şarkıcı zorlanıyor.", "at": 11.8},
-    {"en": "A boring, busy job. Like chewing, and chewing, and chewing.", "de": "Etwas Langweiliges, Ständiges. Kauen, kauen, kauen.", "tr": "Sıkıcı ama oyalayan bir iş. Mesela çiğne, çiğne, çiğne.", "at": 17.6}
-   ]},
-
-  {"id": "k3", "type": "story", "set": "cafe", "enter": "cut", "music": "play",
-   "source": "Beaman et al., QJEP 2015",
-   "lines": [
-    {"en": "In experiments, people heard catchy tunes and then chewed gum.", "de": "In Versuchen hörten Leute Ohrwurmlieder und kauten dann.", "tr": "Deneylerde insanlar akılda kalan şarkılar dinleyip sakız çiğnedi."},
-    {"en": "Chewers noticed the tune in their heads less often.", "de": "Wer kaute, hatte das Lied seltener im Kopf.", "tr": "Çiğneyenler şarkıyı kafalarında daha seyrek duydu."},
-    {"en": "Tapping a finger helped less. The jaw seems to matter.", "de": "Mit dem Finger klopfen half weniger. Der Kiefer zählt wohl.", "tr": "Parmakla tempo tutmak daha az işe yaradı. Mesele çenede galiba."}
+   "things": [
+    {
+     "n": "shopping-cart",
+     "x": 300,
+     "size": 250
+    }
    ],
-   "cast": [{"who": "ben", "x": 560, "acts": [{"pose": "plug", "do": "nod"}, {"on": 0, "add": 2.6, "pose": "curious", "do": "talk"}, {"on": 1, "pose": "proud"}]}, {"who": "kid", "x": 1330, "acts": [{"pose": "plug", "do": "nod"}, {"on": 1, "pose": "unimpressed"}, {"on": 2, "add": 0.3, "pose": "think", "do": "shake"}]}],
-   "things": [{"n": "candy", "x": 800, "y": 600, "size": 170, "mid": true, "front": true, "from": {"on": 0, "add": 2}, "acts": [{"on": 0, "add": 2.6, "x": 560, "y": 515, "size": 70, "dur": 0.6}, {"on": 0, "add": 3.2, "do": "gone"}]}, {"n": "musical-note", "x": 1500, "y": 420, "size": 170, "mid": true, "acts": [{"on": 0, "do": "float"}, {"on": 1, "size": 90}, {"on": 2, "size": 250}]}],
-   "word": {"on": 0, "add": 3.2, "dur": 3, "x": 0.5, "y": 0.2, "size": 0.7, "text": {"en": "CHEW. CHEW.", "de": "KAU. KAU."}},
-   "camera": [{"at": [940, 600], "zoom": 1.05}, {"on": 1, "at": "ben", "zoom": 1.5}, {"on": 2, "at": "kid", "zoom": 1.6, "cut": true}]},
-
-  {"id": "k4", "type": "story", "set": "park", "enter": "whip", "music": "warm",
-   "lines": [
-    {"en": "Moti chews. And the song turns quieter.", "de": "Moti kaut. Und das Lied wird leiser.", "tr": "Moti çiğniyor. Ve şarkının sesi kısılıyor."},
-    {"en": "Not switched off. Just further away.", "de": "Nicht ganz aus. Nur weiter weg.", "tr": "Tamamen kapanmadı. Sadece uzaklaştı."},
-    {"en": "Dear Oma! The words are back!", "de": "Liebe Oma! Die Wörter sind wieder da!", "tr": "Sevgili nineciğim! Kelimeler geri geldi!"}
+   "say": [
+    {
+     "who": "mia",
+     "on": 1,
+     "add": 2,
+     "text": {
+      "en": "Gum!",
+      "de": "Kaugummi!"
+     }
+    }
    ],
-   "cast": [{"who": "moti", "x": 640, "acts": [{"pose": "hum", "do": "nod"}, {"on": 1, "pose": "curious", "do": "nod", "look": 0.9}, {"on": 2, "pose": "invite", "do": "jump", "hold": "memo"}]}, {"who": "mia", "x": 1180, "acts": [{"pose": "proud"}, {"on": 2, "add": 0.8, "pose": "laugh", "do": "jump"}]}],
+   "camera": [
+    {
+     "at": [
+      900,
+      620
+     ],
+     "zoom": 1.1
+    },
+    {
+     "on": 1,
+     "at": "mia",
+     "zoom": 1.45
+    },
+    {
+     "on": 2,
+     "at": [
+      940,
+      575
+     ],
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "type": "custom",
+   "component": "earworm-mouth",
+   "seconds": 23,
+   "enter": "zoom",
+   "music": "think",
+   "source": "Beaman et al., QJEP 2015",
+   "sfx": [
+    {
+     "at": 1.0,
+     "s": "pop"
+    },
+    {
+     "at": 6.2,
+     "s": "tick"
+    },
+    {
+     "at": 12.4,
+     "s": "boing"
+    },
+    {
+     "at": 18.0,
+     "s": "tick"
+    }
+   ],
+   "lines": [
+    {
+     "en": "When a tune plays in your head, part of you is quietly singing along.",
+     "de": "Läuft ein Lied im Kopf, singt ein Teil von dir heimlich mit.",
+     "tr": "Kafanda bir ezgi çalarken bir yanın sessizce eşlik ediyor.",
+     "at": 0.3
+    },
+    {
+     "en": "Researchers suspect your speech system is silently planning the tune.",
+     "de": "Vermutlich plant dein Sprechapparat die Melodie heimlich mit.",
+     "tr": "Araştırmacılara göre konuşma sistemin ezgiyi sessizce planlıyor.",
+     "at": 6.0
+    },
+    {
+     "en": "So give those muscles another job, and the little singer struggles.",
+     "de": "Gib den Muskeln was anderes zu tun, und der Sänger stockt.",
+     "tr": "O kaslara başka iş verirsen küçük şarkıcı zorlanıyor.",
+     "at": 11.8
+    },
+    {
+     "en": "A boring, busy job. Like chewing, and chewing, and chewing.",
+     "de": "Etwas Langweiliges, Ständiges. Kauen, kauen, kauen.",
+     "tr": "Sıkıcı ama oyalayan bir iş. Mesela çiğne, çiğne, çiğne.",
+     "at": 17.6
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "type": "story",
+   "set": "cafe",
+   "enter": "cut",
+   "music": "play",
+   "source": "Beaman et al., QJEP 2015",
+   "lines": [
+    {
+     "en": "In experiments, people heard catchy tunes and then chewed gum.",
+     "de": "In Versuchen hörten Leute Ohrwurmlieder und kauten dann.",
+     "tr": "Deneylerde insanlar akılda kalan şarkılar dinleyip sakız çiğnedi."
+    },
+    {
+     "en": "Chewers noticed the tune in their heads less often.",
+     "de": "Wer kaute, hatte das Lied seltener im Kopf.",
+     "tr": "Çiğneyenler şarkıyı kafalarında daha seyrek duydu."
+    },
+    {
+     "en": "Tapping a finger helped less. The jaw seems to matter.",
+     "de": "Mit dem Finger klopfen half weniger. Der Kiefer zählt wohl.",
+     "tr": "Parmakla tempo tutmak daha az işe yaradı. Mesele çenede galiba."
+    }
+   ],
+   "cast": [
+    {
+     "who": "ben",
+     "x": 560,
+     "acts": [
+      {
+       "pose": "plug",
+       "do": "nod"
+      },
+      {
+       "on": 0,
+       "add": 2.6,
+       "pose": "curious",
+       "do": "talk"
+      },
+      {
+       "on": 1,
+       "pose": "proud"
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1330,
+     "acts": [
+      {
+       "pose": "plug",
+       "do": "nod"
+      },
+      {
+       "on": 1,
+       "pose": "unimpressed"
+      },
+      {
+       "on": 2,
+       "add": 0.3,
+       "pose": "think",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "candy",
+     "x": 800,
+     "y": 600,
+     "size": 170,
+     "mid": true,
+     "front": true,
+     "from": {
+      "on": 0,
+      "add": 2
+     },
+     "acts": [
+      {
+       "on": 0,
+       "add": 2.6,
+       "x": 560,
+       "y": 515,
+       "size": 70,
+       "dur": 0.6
+      },
+      {
+       "on": 0,
+       "add": 3.2,
+       "do": "gone"
+      }
+     ]
+    },
+    {
+     "n": "musical-note",
+     "x": 1500,
+     "y": 420,
+     "size": 170,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "float"
+      },
+      {
+       "on": 1,
+       "size": 90
+      },
+      {
+       "on": 2,
+       "size": 250
+      }
+     ]
+    }
+   ],
+   "word": {
+    "on": 0,
+    "add": 3.2,
+    "dur": 3,
+    "x": 0.5,
+    "y": 0.2,
+    "size": 0.7,
+    "text": {
+     "en": "CHEW. CHEW.",
+     "de": "KAU. KAU."
+    }
+   },
+   "camera": [
+    {
+     "at": [
+      940,
+      600
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 1,
+     "at": "ben",
+     "zoom": 1.5
+    },
+    {
+     "on": 2,
+     "at": "kid",
+     "zoom": 1.6,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "type": "story",
+   "set": "park",
+   "enter": "whip",
+   "music": "warm",
+   "lines": [
+    {
+     "en": "Moti chews. And the song turns quieter.",
+     "de": "Moti kaut. Und das Lied wird leiser.",
+     "tr": "Moti çiğniyor. Ve şarkının sesi kısılıyor."
+    },
+    {
+     "en": "Not switched off. Just further away.",
+     "de": "Nicht ganz aus. Nur weiter weg.",
+     "tr": "Tamamen kapanmadı. Sadece uzaklaştı."
+    },
+    {
+     "en": "Dear Oma! The words are back!",
+     "de": "Liebe Oma! Die Wörter sind wieder da!",
+     "tr": "Sevgili nineciğim! Kelimeler geri geldi!"
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 640,
+     "acts": [
+      {
+       "pose": "hum",
+       "do": "nod"
+      },
+      {
+       "on": 1,
+       "pose": "curious",
+       "do": "nod",
+       "look": 0.9
+      },
+      {
+       "on": 2,
+       "pose": "invite",
+       "do": "jump",
+       "hold": "memo"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1180,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 2,
+       "add": 0.8,
+       "pose": "laugh",
+       "do": "jump"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "candy", "x": 900, "y": 560, "size": 150, "mid": true, "front": true, "acts": [{"on": 0, "add": 0.1, "x": 640, "y": 515, "size": 60, "dur": 0.6}, {"on": 0, "add": 0.7, "do": "gone"}]}, {"n": "worm", "x": 900, "size": 360, "front": true, "acts": [{"on": 0, "add": 1, "size": 170, "x": 920, "dur": 2}, {"on": 1, "size": 90, "x": 980, "dur": 1.5}]}],
-   "word": {"on": 0, "add": 0.8, "dur": 3.5, "x": 0.5, "y": 0.09, "size": 0.7, "text": {"en": "CHEW. CHEW.", "de": "KAU. KAU."}},
-   "say": [{"who": "moti", "on": 2, "add": 0.3, "text": {"en": "Dear Oma!", "de": "Liebe Oma!"}}],
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": [1100, 620], "zoom": 1.15}, {"on": 2, "at": "moti", "zoom": 1.45, "cut": true}]},
-
-  {"id": "k5", "type": "story", "set": "kitchen", "enter": "wipe", "music": "tense",
-   "lines": [
-    {"en": "He sits down to write it all out clean, and reaches for more gum.", "de": "Er will alles sauber abschreiben und greift nach Kaugummi.", "tr": "Konuşmayı temize çekmeye oturuyor ve bir sakız daha arıyor."},
-    {"en": "The pack is empty. His shadow is blowing an enormous bubble.", "de": "Die Packung ist leer. Sein Schatten macht eine Riesenblase.", "tr": "Paket boş. Gölgesi kocaman bir balon yapıyor."},
-    {"en": "The bubble pops. The shoe is back.", "de": "Die Blase platzt. Der Schuh ist zurück.", "tr": "Balon patlıyor. Pabuç geri dönüyor."}
+   "things": [
+    {
+     "n": "candy",
+     "x": 900,
+     "y": 560,
+     "size": 150,
+     "mid": true,
+     "front": true,
+     "acts": [
+      {
+       "on": 0,
+       "add": 0.1,
+       "x": 640,
+       "y": 515,
+       "size": 60,
+       "dur": 0.6
+      },
+      {
+       "on": 0,
+       "add": 0.7,
+       "do": "gone"
+      }
+     ]
+    },
+    {
+     "n": "worm",
+     "x": 900,
+     "size": 360,
+     "front": true,
+     "acts": [
+      {
+       "on": 0,
+       "add": 1,
+       "size": 170,
+       "x": 920,
+       "dur": 2
+      },
+      {
+       "on": 1,
+       "size": 90,
+       "x": 980,
+       "dur": 1.5
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 620, "acts": [{"pose": "think", "do": "sit", "hold": "pencil"}, {"on": 0, "add": 2.8, "pose": "curious", "hold": null, "do": "sit"}, {"on": 1, "pose": "surprised", "look": 0.9, "do": ""}, {"on": 2, "add": 1, "pose": "wince", "do": "shake"}]}],
-   "shadow": {"x": 1250, "acts": [{"pose": "neutral"}, {"on": 1, "pose": "hum", "do": "sneak"}, {"on": 2, "add": 0.3, "pose": "surprised", "do": "hop"}]},
-   "things": [{"n": "memo", "x": 840, "y": 930, "size": 130}, {"n": "bubbles", "id": "bubble", "x": 1190, "y": 470, "size": 90, "mid": true, "front": true, "from": {"on": 1, "add": 1.4}, "acts": [{"on": 1, "add": 1.6, "size": 430, "x": 1100, "dur": 2.4}, {"on": 2, "add": 0.1, "do": "gone"}]}],
-   "fx": [{"kind": "burst", "on": 2, "add": 0.1, "x": 1250, "y": 500, "dur": 1.4}, {"kind": "rise", "n": "musical-note", "on": 2, "add": 1, "x": 640, "y": 500, "size": 90}],
-   "camera": [{"at": "moti", "zoom": 1.4}, {"on": 1, "at": [950, 575], "zoom": 1.05}, {"on": 2, "add": 0.9, "at": "moti", "zoom": 1.7, "cut": true}]},
-
-  {"id": "w1", "type": "story", "set": "livingroom", "enter": "cut", "music": "tense",
-   "lines": [
-    {"en": "Moti has had enough. This is war.", "de": "Jetzt reicht es Moti. Das ist Krieg.", "tr": "Moti'nin sabrı tükendi. Artık savaş."},
-    {"en": "He covers his ears. He shouts. He bans all shoes from the house.", "de": "Er hält sich die Ohren zu, brüllt und verbannt alle Schuhe.", "tr": "Kulaklarını kapatıyor, bağırıyor, bütün pabuçları evden kovuyor."}
+   "word": {
+    "on": 0,
+    "add": 0.8,
+    "dur": 3.5,
+    "x": 0.5,
+    "y": 0.09,
+    "size": 0.7,
+    "text": {
+     "en": "CHEW. CHEW.",
+     "de": "KAU. KAU."
+    }
+   },
+   "say": [
+    {
+     "who": "moti",
+     "on": 2,
+     "add": 0.3,
+     "text": {
+      "en": "Dear Oma!",
+      "de": "Liebe Oma!"
+     }
+    }
    ],
-   "cast": [{"who": "moti", "x": 880, "acts": [{"pose": "unimpressed"}, {"on": 0, "add": 1.2, "pose": "proud", "do": "shake"}, {"on": 1, "pose": "plug"}, {"on": 1, "add": 1.4, "pose": "wince", "do": "jump"}]}],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      1100,
+      620
+     ],
+     "zoom": 1.15
+    },
+    {
+     "on": 2,
+     "at": "moti",
+     "zoom": 1.45,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "wipe",
+   "music": "tense",
+   "lines": [
+    {
+     "en": "He sits down to write it all out clean, and reaches for more gum.",
+     "de": "Er will alles sauber abschreiben und greift nach Kaugummi.",
+     "tr": "Konuşmayı temize çekmeye oturuyor ve bir sakız daha arıyor."
+    },
+    {
+     "en": "The pack is empty. His shadow is blowing an enormous bubble.",
+     "de": "Die Packung ist leer. Sein Schatten macht eine Riesenblase.",
+     "tr": "Paket boş. Gölgesi kocaman bir balon yapıyor."
+    },
+    {
+     "en": "The bubble pops. The shoe is back.",
+     "de": "Die Blase platzt. Der Schuh ist zurück.",
+     "tr": "Balon patlıyor. Pabuç geri dönüyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 620,
+     "acts": [
+      {
+       "pose": "think",
+       "do": "sit",
+       "hold": "pencil"
+      },
+      {
+       "on": 0,
+       "add": 2.8,
+       "pose": "curious",
+       "hold": null,
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "pose": "surprised",
+       "look": 0.9,
+       "do": ""
+      },
+      {
+       "on": 2,
+       "add": 1,
+       "pose": "wince",
+       "do": "shake"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1250,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "pose": "hum",
+      "do": "sneak"
+     },
+     {
+      "on": 2,
+      "add": 0.3,
+      "pose": "surprised",
+      "do": "hop"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "memo",
+     "x": 840,
+     "y": 930,
+     "size": 130
+    },
+    {
+     "n": "bubbles",
+     "id": "bubble",
+     "x": 1150,
+     "y": 490,
+     "size": 90,
+     "mid": true,
+     "front": true,
+     "from": {
+      "on": 1,
+      "add": 1.4
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.6,
+       "size": 330,
+       "x": 1010,
+       "dur": 2.4
+      },
+      {
+       "on": 2,
+       "add": 0.1,
+       "do": "gone"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "burst",
+     "on": 2,
+     "add": 0.1,
+     "x": 1250,
+     "y": 500,
+     "dur": 1.4
+    },
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 2,
+     "add": 1,
+     "x": 640,
+     "y": 500,
+     "size": 90
+    }
+   ],
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.4
+    },
+    {
+     "on": 1,
+     "at": [
+      950,
+      575
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 2,
+     "add": 0.9,
+     "at": "moti",
+     "zoom": 1.7,
+     "cut": true
+    }
+   ],
+   "tune": [
+    {
+     "on": 2,
+     "add": 1.1
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "cut",
+   "music": "tense",
+   "lines": [
+    {
+     "en": "Moti has had enough. This is war.",
+     "de": "Jetzt reicht es Moti. Das ist Krieg.",
+     "tr": "Moti'nin sabrı tükendi. Artık savaş."
+    },
+    {
+     "en": "He covers his ears. He shouts. He bans all shoes from the house.",
+     "de": "Er hält sich die Ohren zu, brüllt und verbannt alle Schuhe.",
+     "tr": "Kulaklarını kapatıyor, bağırıyor, bütün pabuçları evden kovuyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 880,
+     "acts": [
+      {
+       "pose": "unimpressed"
+      },
+      {
+       "on": 0,
+       "add": 1.2,
+       "pose": "unimpressed",
+       "do": "shake"
+      },
+      {
+       "on": 1,
+       "pose": "plug"
+      },
+      {
+       "on": 1,
+       "add": 1.4,
+       "pose": "wince",
+       "do": "jump"
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "mans-shoe", "x": 1300, "size": 200, "acts": [{"on": 1, "add": 3, "x": 2200, "y": 300, "r": 500, "dur": 1}]}, {"n": "running-shoe", "x": 1470, "size": 200, "acts": [{"on": 1, "add": 3.4, "x": -300, "y": 200, "r": -600, "dur": 1.2}]}],
-   "word": {"on": 0, "add": 1.2, "dur": 2.5, "x": 0.2, "y": 0.22, "text": {"en": "WAR!", "de": "KRIEG!"}},
-   "say": [{"who": "moti", "on": 1, "add": 1.5, "text": {"en": "NO SHOES!", "de": "KEINE SCHUHE!"}}],
-   "camera": [{"at": "moti", "zoom": 1.6}, {"on": 1, "at": [1000, 575], "zoom": 1}]},
-
-  {"id": "w2", "type": "custom", "component": "earworm-push", "seconds": 23, "enter": "zoom", "music": "tense",
+   "things": [
+    {
+     "n": "mans-shoe",
+     "x": 1300,
+     "size": 200,
+     "acts": [
+      {
+       "on": 1,
+       "add": 3,
+       "x": 2200,
+       "y": 300,
+       "r": 500,
+       "dur": 1
+      }
+     ],
+     "paint": "#8B5CC6"
+    },
+    {
+     "n": "running-shoe",
+     "x": 1470,
+     "size": 200,
+     "acts": [
+      {
+       "on": 1,
+       "add": 3.4,
+       "x": -300,
+       "y": 200,
+       "r": -600,
+       "dur": 1.2
+      }
+     ]
+    }
+   ],
+   "word": {
+    "on": 0,
+    "add": 1.2,
+    "dur": 2.5,
+    "x": 0.2,
+    "y": 0.22,
+    "text": {
+     "en": "WAR!",
+     "de": "KRIEG!"
+    }
+   },
+   "say": [
+    {
+     "who": "moti",
+     "on": 1,
+     "add": 1.5,
+     "text": {
+      "en": "NO SHOES!",
+      "de": "KEINE SCHUHE!"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.6
+    },
+    {
+     "on": 1,
+     "at": [
+      1000,
+      575
+     ],
+     "zoom": 1
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "type": "custom",
+   "component": "earworm-push",
+   "seconds": 23,
+   "enter": "zoom",
+   "music": "tense",
    "source": "Beaman & Williams, 2010",
-   "sfx": [{"at": 0.8, "s": "thud"}, {"at": 5.6, "s": "up"}, {"at": 11.2, "s": "pop"}, {"at": 18.2, "s": "down"}],
-   "lines": [
-    {"en": "But the harder he shoves, the bigger the worm seems to get.", "de": "Doch je fester er drückt, desto größer wirkt der Wurm.", "tr": "Ama o ittikçe kulak kurdu sanki daha da büyüyor.", "at": 0.3},
-    {"en": "To check whether it is gone, he has to think of it. Oh.", "de": "Um zu prüfen, ob es weg ist, muss er daran denken. Oh.", "tr": "Gitti mi diye bakmak için onu düşünmesi gerek. Eyvah.", "at": 5.4},
-    {"en": "In that British research, fighting a tune worked worse than accepting it.", "de": "In der britischen Studie half Kämpfen weniger als Zulassen.", "tr": "İngiliz araştırmasında savaşmak, kabullenmekten daha az işe yaradı.", "at": 11.0},
-    {"en": "So the better plan looks a lot like giving up.", "de": "Der bessere Plan sieht also sehr nach Aufgeben aus.", "tr": "Yani daha iyi plan pes etmeye çok benziyor.", "at": 17.4}
-   ]},
-
-  {"id": "w3", "type": "story", "set": "beach", "enter": "blink", "music": "warm",
-   "lines": [
-    {"en": "Moti breathes out and lets the song play.", "de": "Moti atmet aus und lässt das Lied laufen.", "tr": "Moti derin bir nefes veriyor ve şarkıyı serbest bırakıyor."},
-    {"en": "It is still there. But it has stopped shouting.", "de": "Es ist noch da. Aber es schreit nicht mehr.", "tr": "Hâlâ orada. Ama artık bağırmıyor."}
+   "sfx": [
+    {
+     "at": 0.8,
+     "s": "thud"
+    },
+    {
+     "at": 5.6,
+     "s": "up"
+    },
+    {
+     "at": 11.2,
+     "s": "pop"
+    },
+    {
+     "at": 18.2,
+     "s": "down"
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "proud"}, {"on": 0, "add": 0.8, "pose": "hum", "do": "sit"}, {"on": 1, "pose": "neutral", "look": 0.8, "do": "sit"}]}],
+   "lines": [
+    {
+     "en": "But the harder he shoves, the bigger the worm seems to get.",
+     "de": "Doch je fester er drückt, desto größer wirkt der Wurm.",
+     "tr": "Ama o ittikçe kulak kurdu sanki daha da büyüyor.",
+     "at": 0.3
+    },
+    {
+     "en": "To check whether it is gone, he has to think of it. Oh.",
+     "de": "Um zu prüfen, ob es weg ist, muss er daran denken. Oh.",
+     "tr": "Gitti mi diye bakmak için onu düşünmesi gerek. Eyvah.",
+     "at": 5.4
+    },
+    {
+     "en": "In that British research, fighting a tune worked worse than accepting it.",
+     "de": "In der britischen Studie half Kämpfen weniger als Zulassen.",
+     "tr": "İngiliz araştırmasında savaşmak, kabullenmekten daha az işe yaradı.",
+     "at": 11.0
+    },
+    {
+     "en": "So the better plan looks a lot like giving up.",
+     "de": "Der bessere Plan sieht also sehr nach Aufgeben aus.",
+     "tr": "Yani daha iyi plan pes etmeye çok benziyor.",
+     "at": 17.4
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "type": "story",
+   "set": "beach",
+   "enter": "blink",
+   "music": "warm",
+   "lines": [
+    {
+     "en": "Moti breathes out and lets the song play.",
+     "de": "Moti atmet aus und lässt das Lied laufen.",
+     "tr": "Moti derin bir nefes veriyor ve şarkıyı serbest bırakıyor."
+    },
+    {
+     "en": "It is still there. But it has stopped shouting.",
+     "de": "Es ist noch da. Aber es schreit nicht mehr.",
+     "tr": "Hâlâ orada. Ama artık bağırmıyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 0,
+       "add": 0.8,
+       "pose": "hum",
+       "do": "sit"
+      },
+      {
+       "on": 1,
+       "pose": "neutral",
+       "look": 0.8,
+       "do": "sit"
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "worm", "x": 1500, "size": 220, "acts": [{"on": 0, "add": 1, "x": 1060, "dur": 2.4}, {"on": 1, "do": "float"}]}, {"n": "umbrella-on-ground", "x": 300, "size": 420}],
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": [880, 700], "zoom": 1.45}]},
-
-  {"id": "w4", "type": "story", "set": "bedroom", "enter": "cut", "music": "think",
-   "lines": [
-    {"en": "Only one problem. The speech he wrote will not stick.", "de": "Nur ein Problem: Die Rede will nicht in seinen Kopf.", "tr": "Tek bir sorun var. Yazdığı konuşma aklında kalmıyor."},
-    {"en": "He reads it. His shadow blows. There go the words.", "de": "Er liest. Sein Schatten pustet. Weg sind die Wörter.", "tr": "O okuyor. Gölgesi üflüyor. Kelimeler uçup gidiyor."},
-    {"en": "The silly song, meanwhile, will not forget one single doo.", "de": "Das alberne Lied dagegen vergisst kein einziges Du.", "tr": "Saçma şarkı ise tek bir dubi bile unutmuyor."}
+   "things": [
+    {
+     "n": "worm",
+     "x": 1500,
+     "size": 220,
+     "acts": [
+      {
+       "on": 0,
+       "add": 1,
+       "x": 1060,
+       "dur": 2.4
+      },
+      {
+       "on": 1,
+       "do": "float"
+      }
+     ]
+    },
+    {
+     "n": "umbrella-on-ground",
+     "x": 300,
+     "size": 420
+    }
    ],
-   "cast": [{"who": "moti", "x": 660, "acts": [{"pose": "neutral", "hold": "memo", "do": "talk"}, {"on": 1, "add": 1.6, "pose": "surprised", "hold": null, "do": ""}, {"on": 2, "pose": "unimpressed", "look": 0.9}]}],
-   "shadow": {"x": 1200, "acts": [{"pose": "neutral"}, {"on": 1, "add": 0.7, "pose": "surprised", "x": 1020, "do": "sneak"}, {"on": 2, "pose": "laugh", "do": "dance", "x": 1200}]},
-   "things": [{"n": "memo", "x": 800, "y": 620, "size": 150, "mid": true, "front": true, "from": {"on": 1, "add": 1.6}, "acts": [{"on": 1, "add": 1.7, "x": -200, "y": 150, "r": -720, "dur": 1.4}]}, {"n": "worm", "x": 1450, "size": 240, "acts": [{"on": 2, "do": "bounce"}]}],
-   "fx": [{"kind": "waves", "on": 1, "add": 1.1, "dur": 1.6, "x": 960, "y": 480}],
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": [920, 520], "zoom": 1.2}, {"on": 2, "at": [1050, 600], "zoom": 1.15}]},
-
-  {"id": "f1", "type": "story", "set": "street", "enter": "wipe", "music": "play",
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      880,
+      700
+     ],
+     "zoom": 1.45
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "type": "story",
+   "set": "bedroom",
+   "enter": "cut",
+   "music": "think",
    "lines": [
-    {"en": "Five o'clock. Time for the party.", "de": "Fünf Uhr. Zeit für die Feier.", "tr": "Saat beş. Parti vakti."},
-    {"en": "He has a clean card, and a tenant in his head.", "de": "Er hat eine saubere Karte und einen Untermieter im Kopf.", "tr": "Elinde temiz bir kâğıt, kafasında bir kiracı var."},
-    {"en": "Left foot, right foot, he walks there exactly on the beat.", "de": "Links, rechts, er läuft genau im Takt hin.", "tr": "Sol, sağ, yolda tam tempoyla yürüyor."}
+    {
+     "en": "Only one problem. The speech he wrote will not stick.",
+     "de": "Nur ein Problem: Die Rede will nicht in seinen Kopf.",
+     "tr": "Tek bir sorun var. Yazdığı konuşma aklında kalmıyor."
+    },
+    {
+     "en": "He reads it. His shadow blows. There go the words.",
+     "de": "Er liest. Sein Schatten pustet. Weg sind die Wörter.",
+     "tr": "O okuyor. Gölgesi üflüyor. Kelimeler uçup gidiyor."
+    },
+    {
+     "en": "The silly song, meanwhile, will not forget one single doo.",
+     "de": "Das alberne Lied dagegen vergisst kein einziges Du.",
+     "tr": "Saçma şarkı ise tek bir dubi bile unutmuyor."
+    }
    ],
-   "cast": [{"who": "moti", "x": 350, "acts": [{"pose": "proud", "hold": "memo"}, {"on": 1, "pose": "curious"}, {"on": 2, "pose": "hum", "do": "nod", "x": 1350, "dur": 4}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 660,
+     "acts": [
+      {
+       "pose": "neutral",
+       "hold": "memo",
+       "do": "talk"
+      },
+      {
+       "on": 1,
+       "add": 1.6,
+       "pose": "surprised",
+       "hold": null,
+       "do": ""
+      },
+      {
+       "on": 2,
+       "pose": "unimpressed",
+       "look": 0.9
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1200,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "add": 0.7,
+      "pose": "surprised",
+      "x": 1020,
+      "do": "sneak"
+     },
+     {
+      "on": 2,
+      "pose": "laugh",
+      "do": "dance",
+      "x": 1200
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "memo",
+     "x": 800,
+     "y": 620,
+     "size": 150,
+     "mid": true,
+     "front": true,
+     "from": {
+      "on": 1,
+      "add": 1.6
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.7,
+       "x": -200,
+       "y": 150,
+       "r": -720,
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "n": "worm",
+     "x": 1450,
+     "size": 240,
+     "acts": [
+      {
+       "on": 2,
+       "do": "bounce"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "waves",
+     "on": 1,
+     "add": 1.1,
+     "dur": 1.6,
+     "x": 960,
+     "y": 480
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": [
+      920,
+      520
+     ],
+     "zoom": 1.2
+    },
+    {
+     "on": 2,
+     "at": [
+      1050,
+      600
+     ],
+     "zoom": 1.15
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "story",
+   "set": "street",
+   "enter": "wipe",
+   "music": "play",
+   "lines": [
+    {
+     "en": "Five o'clock. Time for the party.",
+     "de": "Fünf Uhr. Zeit für die Feier.",
+     "tr": "Saat beş. Parti vakti."
+    },
+    {
+     "en": "He has a clean card, and a tenant in his head.",
+     "de": "Er hat eine saubere Karte und einen Untermieter im Kopf.",
+     "tr": "Elinde temiz bir kâğıt, kafasında bir kiracı var."
+    },
+    {
+     "en": "Left foot, right foot, he walks there exactly on the beat.",
+     "de": "Links, rechts, er läuft genau im Takt hin.",
+     "tr": "Sol, sağ, yolda tam tempoyla yürüyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 350,
+     "acts": [
+      {
+       "pose": "proud",
+       "hold": "memo"
+      },
+      {
+       "on": 1,
+       "pose": "curious"
+      },
+      {
+       "on": 2,
+       "pose": "hum",
+       "do": "nod",
+       "x": 1350,
+       "dur": 4
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "five-oclock", "x": 800, "y": 420, "size": 240, "mid": true, "acts": [{"on": 0, "do": "wiggle"}, {"on": 1, "do": "gone"}]}, {"n": "balloon", "x": 1620, "y": 640, "size": 260, "mid": true, "acts": [{"on": 2, "do": "float"}]}],
-   "camera": [{"at": [800, 575]}, {"on": 1, "at": "moti", "zoom": 1.45}, {"on": 2, "at": [1100, 575], "zoom": 1, "dur": 3}]},
-
-  {"id": "f2", "type": "story", "set": "livingroom", "enter": "iris", "music": "warm",
-   "lines": [
-    {"en": "Oma sits in the middle, with a cake and the whole family.", "de": "Oma sitzt in der Mitte, mit Torte und ganzer Familie.", "tr": "Ninesi tam ortada, önünde pasta, etrafında bütün aile."}
+   "things": [
+    {
+     "n": "five-oclock",
+     "x": 800,
+     "y": 420,
+     "size": 240,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "wiggle"
+      },
+      {
+       "on": 1,
+       "do": "gone"
+      }
+     ]
+    },
+    {
+     "n": "balloon",
+     "x": 1620,
+     "y": 640,
+     "size": 260,
+     "mid": true,
+     "acts": [
+      {
+       "on": 2,
+       "do": "float"
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "oma", "x": 960, "acts": [{"pose": "proud", "do": "sit"}]}, {"who": "opa", "x": 1360, "acts": [{"pose": "wave"}]}, {"who": "kid", "x": 1600, "acts": [{"pose": "laugh", "do": "jump"}]}, {"who": "moti", "x": 420, "acts": [{"pose": "neutral", "do": "sit", "hold": "memo"}]}],
-   "things": [{"n": "birthday-cake", "x": 960, "y": 1010, "size": 230, "front": true, "acts": [{"on": 0, "do": "beat"}]}, {"n": "balloon", "x": 180, "y": 430, "size": 230, "mid": true, "acts": [{"on": 0, "do": "float"}]}],
-   "camera": [{"at": [960, 575]}, {"on": 0, "add": 2, "at": [920, 575], "zoom": 1.1, "dur": 2}]},
-
-  {"id": "f2b", "type": "story", "set": "livingroom", "enter": "cut",
+   "camera": [
+    {
+     "at": [
+      800,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.45
+    },
+    {
+     "on": 2,
+     "at": [
+      1100,
+      575
+     ],
+     "zoom": 1,
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "iris",
+   "music": "warm",
    "lines": [
-    {"en": "Everyone goes quiet. Moti stands up.", "de": "Alle werden still. Moti steht auf.", "tr": "Herkes susuyor. Moti ayağa kalkıyor."}
+    {
+     "en": "Oma sits in the middle, with a cake and the whole family.",
+     "de": "Oma sitzt in der Mitte, mit Torte und ganzer Familie.",
+     "tr": "Ninesi tam ortada, önünde pasta, etrafında bütün aile."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "neutral", "do": "sit", "hold": "memo"}, {"on": 0, "add": 1.2, "pose": "proud", "do": ""}]}, {"who": "oma", "x": 1180, "acts": [{"pose": "invite", "do": "sit", "look": -0.8}]}],
+   "cast": [
+    {
+     "who": "oma",
+     "x": 960,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1360,
+     "acts": [
+      {
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1590,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": "jump"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 420,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit",
+       "hold": "memo"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "birthday-cake",
+     "x": 960,
+     "y": 1010,
+     "size": 230,
+     "front": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "beat"
+      }
+     ]
+    },
+    {
+     "n": "balloon",
+     "x": 180,
+     "y": 430,
+     "size": 230,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "float"
+      }
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 1.12
+    },
+    {
+     "on": 0,
+     "add": 1.4,
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 0.97,
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "f2b",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "cut",
+   "lines": [
+    {
+     "en": "Everyone goes quiet. Moti stands up.",
+     "de": "Alle werden still. Moti steht auf.",
+     "tr": "Herkes susuyor. Moti ayağa kalkıyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": "sit",
+       "hold": "memo"
+      },
+      {
+       "on": 0,
+       "add": 1.2,
+       "pose": "proud",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1180,
+     "acts": [
+      {
+       "pose": "invite",
+       "do": "sit",
+       "look": -0.8
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "camera": [{"at": [940, 575], "zoom": 1.2}, {"on": 0, "add": 1.2, "at": "moti", "zoom": 1.45}]},
-
-  {"id": "f3", "type": "story", "set": "stage", "enter": "cut", "music": "off",
+   "camera": [
+    {
+     "at": [
+      940,
+      575
+     ],
+     "zoom": 1.2
+    },
+    {
+     "on": 0,
+     "add": 1.2,
+     "at": "moti",
+     "zoom": 1.45
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "story",
+   "set": "stage",
+   "enter": "cut",
+   "music": "off",
    "lines": [
-    {"en": "Dear Oma, he says. And then: nothing.", "de": "Liebe Oma, sagt er. Und dann: nichts.", "tr": "Sevgili nineciğim, diyor. Sonrası: hiç."},
-    {"en": "The card swims. Opa coughs. A candle drips.", "de": "Die Karte verschwimmt. Opa hustet. Eine Kerze tropft.", "tr": "Harfler yüzüyor. Dedesi öksürüyor. Bir mum damlıyor."},
-    {"en": "The only thing left in there is a shoe.", "de": "Das Einzige, was noch drin ist, ist ein Schuh.", "tr": "İçeride kalan tek şey bir pabuç."}
+    {
+     "en": "Dear Oma, he says. And then: nothing.",
+     "de": "Liebe Oma, sagt er. Und dann: nichts.",
+     "tr": "Sevgili nineciğim, diyor. Sonrası: hiç."
+    },
+    {
+     "en": "The card swims. Opa coughs. A candle drips.",
+     "de": "Die Karte verschwimmt. Opa hustet. Eine Kerze tropft.",
+     "tr": "Harfler yüzüyor. Dedesi öksürüyor. Bir mum damlıyor."
+    },
+    {
+     "en": "The only thing left in there is a shoe.",
+     "de": "Das Einzige, was noch drin ist, ist ein Schuh.",
+     "tr": "İçeride kalan tek şey bir pabuç."
+    }
    ],
-   "cast": [{"who": "moti", "x": 760, "acts": [{"pose": "invite", "do": "talk", "hold": "memo"}, {"on": 0, "add": 1.8, "pose": "surprised", "do": "", "hold": null}, {"on": 2, "pose": "scared", "do": "shrink"}]}, {"who": "opa", "x": 1420, "acts": [{"pose": "neutral"}, {"on": 1, "add": 1, "pose": "yawn", "do": "hop"}, {"on": 2, "pose": "curious", "look": -0.9, "do": ""}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "invite",
+       "do": "talk",
+       "hold": "memo"
+      },
+      {
+       "on": 0,
+       "add": 1.8,
+       "pose": "surprised",
+       "do": "",
+       "hold": null
+      },
+      {
+       "on": 2,
+       "pose": "scared",
+       "do": "shrink"
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1420,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 1,
+       "add": 1,
+       "pose": "yawn",
+       "do": "hop"
+      },
+      {
+       "on": 2,
+       "pose": "curious",
+       "look": -0.9,
+       "do": ""
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "candle", "x": 1160, "size": 200, "acts": [{"on": 1, "add": 2.2, "do": "wiggle"}]}, {"n": "mans-shoe", "x": 760, "y": 210, "size": 190, "mid": true, "from": {"on": 2, "add": 0.6}, "acts": [{"on": 2, "add": 0.6, "do": "swing"}]}],
-   "camera": [{"at": [960, 575]}, {"on": 0, "add": 1.8, "at": "moti", "zoom": 1.6, "cut": true}, {"on": 1, "at": [1100, 575], "zoom": 1.1}, {"on": 2, "at": "moti", "zoom": 1.2}]},
-
-  {"id": "f4", "type": "story", "set": "stage", "enter": "cut", "music": "think",
-   "lines": [
-    {"en": "Then, very softly, his shadow starts humming it.", "de": "Da beginnt sein Schatten ganz leise zu summen.", "tr": "Derken gölgesi usulca şarkıyı mırıldanmaya başlıyor."},
-    {"en": "Moti glares. Then he hears it: a steady beat, short lines.", "de": "Moti funkelt ihn an. Dann hört er: fester Takt, kurze Zeilen.", "tr": "Moti ters ters bakıyor. Sonra fark ediyor: düzgün tempo, kısa dizeler."},
-    {"en": "Room for words. He stops fighting and puts Oma inside.", "de": "Platz für Wörter. Er kämpft nicht mehr und setzt Oma hinein.", "tr": "Sözlere yer var. Savaşmayı bırakıp ninesini içine yerleştiriyor."}
+   "things": [
+    {
+     "n": "candle",
+     "x": 1160,
+     "size": 200,
+     "acts": [
+      {
+       "on": 1,
+       "add": 2.2,
+       "do": "wiggle"
+      }
+     ]
+    },
+    {
+     "n": "mans-shoe",
+     "x": 760,
+     "y": 430,
+     "size": 230,
+     "mid": true,
+     "from": {
+      "on": 2,
+      "add": 0.6
+     },
+     "acts": [
+      {
+       "on": 2,
+       "add": 0.6,
+       "do": "swing"
+      }
+     ],
+     "paint": "#8B5CC6"
+    }
    ],
-   "cast": [{"who": "moti", "x": 660, "acts": [{"pose": "scared"}, {"on": 1, "pose": "unimpressed", "look": 0.9}, {"on": 1, "add": 1.8, "pose": "curious", "do": "nod", "look": 0}, {"on": 2, "add": 1, "pose": "proud", "do": "nod"}]}],
-   "shadow": {"x": 1220, "acts": [{"pose": "neutral"}, {"on": 0, "add": 0.8, "pose": "hum", "do": "nod"}, {"on": 2, "pose": "invite", "do": "dance"}]},
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 0, "add": 1.2, "x": 1220, "y": 430, "size": 90}],
-   "say": [{"who": "shadow", "on": 0, "add": 1, "text": {"en": "hm hm hmm…", "de": "hm hm hmm…"}}],
-   "camera": [{"at": [1100, 550], "zoom": 1.25}, {"on": 1, "at": "moti", "zoom": 1.6}, {"on": 2, "add": 0.8, "at": [940, 575], "zoom": 1}]},
-
-  {"id": "f5", "type": "story", "set": "stage", "enter": "zoom", "music": "play",
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 0,
+     "add": 1.8,
+     "at": "moti",
+     "zoom": 1.6,
+     "cut": true
+    },
+    {
+     "on": 1,
+     "at": [
+      1100,
+      575
+     ],
+     "zoom": 1.1
+    },
+    {
+     "on": 2,
+     "at": [
+      930,
+      650
+     ],
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "type": "story",
+   "set": "stage",
+   "enter": "cut",
+   "music": "think",
    "lines": [
-    {"en": "Doo-bi doo, my Oma dear, best of bakers, eighty years.", "de": "Dubi-du, du Oma mein, bäckst die besten Kuchen fein.", "tr": "Dubi-du, canım ninem, en güzel pasta senden."},
-    {"en": "You patched my knees, you burned one stew,", "de": "Du klebtest Pflaster, dein Brei brannt' an im Nu,", "tr": "Dizimi sardın hep, bir kez yaktın yemeği,"},
-    {"en": "and not one time you laughed at my shoe.", "de": "doch niemals lachtest du bei meinem Schuh.", "tr": "ama hiç gülmedin o mor pabuca."}
+    {
+     "en": "Then, very softly, his shadow starts humming it.",
+     "de": "Da beginnt sein Schatten ganz leise zu summen.",
+     "tr": "Derken gölgesi usulca şarkıyı mırıldanmaya başlıyor."
+    },
+    {
+     "en": "Moti glares. Then he hears it: a steady beat, short lines.",
+     "de": "Moti funkelt ihn an. Dann hört er: fester Takt, kurze Zeilen.",
+     "tr": "Moti ters ters bakıyor. Sonra fark ediyor: düzgün tempo, kısa dizeler."
+    },
+    {
+     "en": "Room for words. He stops fighting and puts Oma inside.",
+     "de": "Platz für Wörter. Er kämpft nicht mehr und setzt Oma hinein.",
+     "tr": "Sözlere yer var. Savaşmayı bırakıp ninesini içine yerleştiriyor."
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "invite", "do": "dance"}, {"on": 1, "pose": "show", "do": "dance"}, {"on": 2, "pose": "proud", "do": "jump"}]}, {"who": "oma", "x": 1230, "acts": [{"pose": "surprised", "do": "sit", "look": -0.8}, {"on": 1, "pose": "laugh", "do": "sit"}, {"on": 2, "add": 1, "pose": "proud", "do": "sit"}]}],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 660,
+     "acts": [
+      {
+       "pose": "scared"
+      },
+      {
+       "on": 1,
+       "pose": "unimpressed",
+       "look": 0.9
+      },
+      {
+       "on": 1,
+       "add": 1.8,
+       "pose": "curious",
+       "do": "nod",
+       "look": 0
+      },
+      {
+       "on": 2,
+       "add": 1,
+       "pose": "proud",
+       "do": "nod"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1220,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 0,
+      "add": 0.8,
+      "pose": "hum",
+      "do": "nod"
+     },
+     {
+      "on": 2,
+      "pose": "invite",
+      "do": "dance"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 0,
+     "add": 1.2,
+     "x": 1220,
+     "y": 430,
+     "size": 90
+    }
+   ],
+   "say": [
+    {
+     "who": "shadow",
+     "on": 0,
+     "add": 1,
+     "text": {
+      "en": "hm hm hmm…",
+      "de": "hm hm hmm…"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      1100,
+      550
+     ],
+     "zoom": 1.25
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.6
+    },
+    {
+     "on": 2,
+     "add": 0.8,
+     "at": [
+      940,
+      575
+     ],
+     "zoom": 1
+    }
+   ],
+   "tune": [
+    {
+     "on": 0,
+     "add": 0.8
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "type": "story",
+   "set": "stage",
+   "enter": "zoom",
+   "music": "play",
+   "lines": [
+    {
+     "en": "Doo-bi doo, my Oma dear, best of bakers, eighty years.",
+     "de": "Dubi-du, du Oma mein, bäckst die besten Kuchen fein.",
+     "tr": "Dubi-du, canım ninem, en güzel pasta senden."
+    },
+    {
+     "en": "You patched my knees, you burned one stew,",
+     "de": "Mein Knie geflickt, der Eintopf brennt dazu,",
+     "tr": "Dizimi sardın hep, bir kez yaktın yemeği,"
+    },
+    {
+     "en": "and not one time you laughed at my shoe.",
+     "de": "doch nie lachst du bei meinem Schuh.",
+     "tr": "ama hiç gülmedin o mor pabuca."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "invite",
+       "do": "dance"
+      },
+      {
+       "on": 1,
+       "pose": "show",
+       "do": "dance"
+      },
+      {
+       "on": 2,
+       "pose": "proud",
+       "do": "jump"
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1230,
+     "acts": [
+      {
+       "pose": "surprised",
+       "do": "sit",
+       "look": -0.8
+      },
+      {
+       "on": 1,
+       "pose": "laugh",
+       "do": "sit"
+      },
+      {
+       "on": 2,
+       "add": 1,
+       "pose": "proud",
+       "do": "sit"
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "mans-shoe", "x": 990, "y": 310, "size": 250, "mid": true, "from": {"on": 2}, "acts": [{"on": 2, "do": "swing"}]}, {"n": "birthday-cake", "x": 1520, "size": 220, "acts": [{"on": 0, "do": "beat"}]},{"n": "adhesive-bandage", "x": 960, "y": 420, "size": 160, "mid": true, "from": {"on": 1}, "acts": [{"on": 2, "do": "gone"}]}, {"n": "pot-of-food", "x": 420, "size": 200, "from": {"on": 1, "add": 1.4}}],
-   "fx": [{"kind": "rise", "n": "musical-notes", "on": 0, "x": 700, "y": 420, "size": 90}, {"kind": "rise", "n": "red-heart", "on": 2, "add": 1.2, "x": 1230, "y": 480, "size": 100}],
-   "camera": [{"at": [960, 575]}, {"on": 1, "at": "moti", "zoom": 1.35}, {"on": 2, "add": 0.8, "at": [1100, 560], "zoom": 1.3, "cut": true}]},
-
-  {"id": "f5b", "type": "story", "set": "stage", "enter": "cut",
-   "lines": [
-    {"en": "He sings the whole card, verse after verse, without a single miss.", "de": "Er singt die ganze Karte, Strophe um Strophe, ohne Fehler.", "tr": "Kâğıdın tamamını kıta kıta, hiç şaşırmadan söylüyor."},
-    {"en": "His shadow keeps the beat with a spoon. A helpful spoon, for once.", "de": "Sein Schatten schlägt mit dem Löffel den Takt. Endlich nützlich.", "tr": "Gölgesi kaşıkla tempo tutuyor. İlk kez işe yarayan bir kaşık."}
+   "things": [
+    {
+     "n": "mans-shoe",
+     "x": 990,
+     "y": 310,
+     "size": 250,
+     "mid": true,
+     "from": {
+      "on": 2
+     },
+     "acts": [
+      {
+       "on": 2,
+       "do": "swing"
+      }
+     ],
+     "paint": "#8B5CC6"
+    },
+    {
+     "n": "birthday-cake",
+     "x": 1520,
+     "size": 220,
+     "acts": [
+      {
+       "on": 0,
+       "do": "beat"
+      }
+     ]
+    },
+    {
+     "n": "adhesive-bandage",
+     "x": 960,
+     "y": 420,
+     "size": 160,
+     "mid": true,
+     "from": {
+      "on": 1
+     },
+     "acts": [
+      {
+       "on": 2,
+       "do": "gone"
+      }
+     ]
+    },
+    {
+     "n": "pot-of-food",
+     "x": 420,
+     "size": 200,
+     "from": {
+      "on": 1,
+      "add": 1.4
+     }
+    }
    ],
-   "cast": [{"who": "kid", "x": 1350, "acts": [{"pose": "surprised"}, {"on": 1, "pose": "laugh", "do": "dance"}]}, {"who": "moti", "x": 720, "acts": [{"pose": "invite", "do": "dance", "hold": "memo"}, {"on": 1, "pose": "surprised", "look": 0.9, "do": "dance"}]}],
-   "shadow": {"x": 1050, "acts": [{"pose": "proud", "do": "nod"}, {"on": 1, "pose": "show", "do": "dance"}]},
-   "things": [{"n": "spoon", "x": 1200, "y": 500, "size": 200, "mid": true, "front": true, "from": {"on": 1}, "acts": [{"on": 1, "do": "swing"}]}],
-   "fx": [{"kind": "rise", "n": "musical-notes", "on": 0, "x": 720, "y": 420, "size": 90}, {"kind": "waves", "on": 1, "x": 1050, "y": 560}],
-   "camera": [{"at": "moti", "zoom": 1.3}, {"on": 1, "at": [1000, 575], "zoom": 1.05}]},
-
-  {"id": "f6", "type": "story", "set": "livingroom", "enter": "blink", "music": "warm",
-   "lines": [
-    {"en": "Oma wipes her eyes. Then she asks him to do it again.", "de": "Oma wischt sich die Augen. Dann will sie es noch mal.", "tr": "Ninesi gözlerini siliyor. Sonra bir daha istiyor."},
-    {"en": "Opa claps on the wrong beat. Nobody cares.", "de": "Opa klatscht völlig daneben. Egal.", "tr": "Dedesi ters tempoda alkışlıyor. Kimsenin umurunda değil."}
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-notes",
+     "on": 0,
+     "x": 700,
+     "y": 420,
+     "size": 90
+    },
+    {
+     "kind": "rise",
+     "n": "red-heart",
+     "on": 2,
+     "add": 1.2,
+     "x": 1230,
+     "y": 480,
+     "size": 100
+    }
    ],
-   "cast": [{"who": "oma", "x": 620, "acts": [{"pose": "sad"}, {"on": 0, "add": 2, "pose": "invite", "do": "talk"}, {"on": 1, "pose": "laugh", "do": "dance"}]}, {"who": "moti", "x": 1020, "acts": [{"pose": "proud"}, {"on": 0, "add": 2.4, "pose": "surprised"}, {"on": 1, "pose": "laugh", "do": "dance"}]}, {"who": "opa", "x": 1450, "acts": [{"pose": "neutral"}, {"on": 1, "pose": "wave", "do": "jump"}]}],
-   "say": [{"who": "oma", "on": 0, "add": 2.2, "text": {"en": "Again!", "de": "Noch mal!"}}],
-   "fx": [{"kind": "burst", "on": 1, "x": 1450, "y": 420, "dur": 2}],
-   "camera": [{"at": "oma", "zoom": 1.5}, {"on": 0, "add": 2, "at": [1000, 575], "zoom": 1.05}, {"on": 1, "at": "opa", "zoom": 1.35, "cut": true}]},
-
-  {"id": "e1", "type": "story", "set": "bedroom", "enter": "wipe",
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.35
+    },
+    {
+     "on": 2,
+     "add": 0.8,
+     "at": [
+      1100,
+      560
+     ],
+     "zoom": 1.3,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "f5b",
+   "type": "story",
+   "set": "stage",
+   "enter": "cut",
    "lines": [
-    {"en": "Next morning, Moti wakes up to silence. Lovely silence.", "de": "Am nächsten Morgen: Stille. Herrliche Stille.", "tr": "Ertesi sabah Moti sessizliğe uyanıyor. Mis gibi sessizlik."},
-    {"en": "No beat. No bit. Not one single shoe.", "de": "Kein Takt, keine Zeile, kein einziger Schuh.", "tr": "Ne tempo var, ne dize, ne de tek bir pabuç."}
+    {
+     "en": "He sings the whole card, verse after verse, without a single miss.",
+     "de": "Er singt die ganze Karte, Strophe um Strophe, ohne Fehler.",
+     "tr": "Kâğıdın tamamını kıta kıta, hiç şaşırmadan söylüyor."
+    },
+    {
+     "en": "His shadow keeps the beat with a spoon. A helpful spoon, for once.",
+     "de": "Sein Schatten schlägt mit dem Löffel den Takt. Endlich nützlich.",
+     "tr": "Gölgesi kaşıkla tempo tutuyor. İlk kez işe yarayan bir kaşık."
+    }
    ],
-   "cast": [{"who": "moti", "x": 800, "acts": [{"pose": "yawn", "do": ""}, {"on": 0, "add": 2, "pose": "surprised"}, {"on": 1, "pose": "proud", "do": "jump"}]}],
+   "cast": [
+    {
+     "who": "kid",
+     "x": 1480,
+     "acts": [
+      {
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "pose": "laugh",
+       "do": "dance"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 720,
+     "acts": [
+      {
+       "pose": "invite",
+       "do": "dance",
+       "hold": "memo"
+      },
+      {
+       "on": 1,
+       "pose": "surprised",
+       "look": 0.9,
+       "do": "dance"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1050,
+    "acts": [
+     {
+      "pose": "proud",
+      "do": "nod"
+     },
+     {
+      "on": 1,
+      "pose": "show",
+      "do": "dance",
+      "hold": "spoon"
+     }
+    ]
+   },
+   "things": [],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-notes",
+     "on": 0,
+     "x": 720,
+     "y": 420,
+     "size": 90
+    },
+    {
+     "kind": "waves",
+     "on": 1,
+     "x": 1050,
+     "y": 560
+    }
+   ],
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.3
+    },
+    {
+     "on": 1,
+     "at": [
+      1000,
+      575
+     ],
+     "zoom": 1.05
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "blink",
+   "music": "warm",
+   "lines": [
+    {
+     "en": "Oma wipes her eyes. Then she asks him to do it again.",
+     "de": "Oma wischt sich die Augen. Dann will sie es noch mal.",
+     "tr": "Ninesi gözlerini siliyor. Sonra bir daha istiyor."
+    },
+    {
+     "en": "Opa claps on the wrong beat. Nobody cares.",
+     "de": "Opa klatscht völlig daneben. Egal.",
+     "tr": "Dedesi ters tempoda alkışlıyor. Kimsenin umurunda değil."
+    }
+   ],
+   "cast": [
+    {
+     "who": "oma",
+     "x": 620,
+     "acts": [
+      {
+       "pose": "sad"
+      },
+      {
+       "on": 0,
+       "add": 2,
+       "pose": "invite",
+       "do": "talk"
+      },
+      {
+       "on": 1,
+       "pose": "laugh",
+       "do": "dance"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 1020,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 0,
+       "add": 2.4,
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "pose": "laugh",
+       "do": "dance"
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1450,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 1,
+       "pose": "wave",
+       "do": "jump"
+      }
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "add": 2.2,
+     "text": {
+      "en": "Again!",
+      "de": "Noch mal!"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "kind": "burst",
+     "on": 1,
+     "x": 1450,
+     "y": 420,
+     "dur": 2
+    }
+   ],
+   "camera": [
+    {
+     "at": "oma",
+     "zoom": 1.5
+    },
+    {
+     "on": 0,
+     "add": 2,
+     "at": [
+      1000,
+      575
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 1,
+     "at": "opa",
+     "zoom": 1.35,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "type": "story",
+   "set": "bedroom",
+   "enter": "wipe",
+   "lines": [
+    {
+     "en": "Next morning, Moti wakes up to silence. Lovely silence.",
+     "de": "Am nächsten Morgen: Stille. Herrliche Stille.",
+     "tr": "Ertesi sabah Moti sessizliğe uyanıyor. Mis gibi sessizlik."
+    },
+    {
+     "en": "No beat. No bit. Not one single shoe.",
+     "de": "Kein Takt, keine Zeile, kein einziger Schuh.",
+     "tr": "Ne tempo var, ne dize, ne de tek bir pabuç."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 800,
+     "acts": [
+      {
+       "pose": "yawn",
+       "do": ""
+      },
+      {
+       "on": 0,
+       "add": 2,
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "pose": "proud",
+       "do": "jump"
+      }
+     ]
+    }
+   ],
    "shadow": "eyes",
-   "things": [{"n": "sun", "x": 1250, "y": 340, "size": 190, "mid": true, "from": {"on": 0}}, {"n": "bed", "x": 1430, "size": 500, "y": 985}],
-   "camera": [{"at": "moti", "zoom": 1.5}, {"on": 1, "at": [960, 575], "zoom": 1}]},
-
-  {"id": "e2", "type": "story", "set": "kitchen", "enter": "cut", "music": "play",
-   "lines": [
-    {"en": "Then he hears something from the kitchen.", "de": "Dann hört er etwas aus der Küche.", "tr": "Derken mutfaktan bir ses duyuyor."},
-    {"en": "Oma is washing up. Doo-bi doo, the purple shoe.", "de": "Oma spült ab. Dubi-du, der lila Schuh.", "tr": "Ninesi bulaşık yıkıyor. Dubi-du, mor pabuç."}
+   "things": [
+    {
+     "n": "sun",
+     "x": 1250,
+     "y": 340,
+     "size": 190,
+     "mid": true,
+     "from": {
+      "on": 0
+     }
+    },
+    {
+     "n": "bed",
+     "x": 1430,
+     "size": 500,
+     "y": 985
+    }
    ],
-   "cast": [{"who": "oma", "x": 1100, "acts": [{"pose": "neutral"}, {"on": 1, "pose": "hum", "do": "dance", "hold": "sponge"}]}, {"who": "moti", "x": 300, "acts": [{"pose": "curious"}, {"on": 0, "add": 0.4, "x": 640, "look": 0.9}, {"on": 1, "add": 1.2, "pose": "surprised"}]}],
-   "things": [{"n": "fork-and-knife-with-plate", "x": 1420, "y": 780, "size": 150}],
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 1, "x": 1150, "y": 420, "size": 80}],
-   "camera": [{"at": [800, 575]}, {"on": 1, "at": "oma", "zoom": 1.4}]},
-
-  {"id": "e2b", "type": "story", "set": "park", "enter": "whip",
+   "camera": [
+    {
+     "at": "moti",
+     "zoom": 1.5
+    },
+    {
+     "on": 1,
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 1
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "cut",
+   "music": "play",
    "lines": [
-    {"en": "Opa is whistling it. Mia is humming it. So is the dog.", "de": "Opa pfeift es. Mia summt es. Sogar der Hund.", "tr": "Dedesi ıslıkla çalıyor. Mia mırıldanıyor. Köpek bile."},
-    {"en": "Moti traded one earworm for one very good speech.", "de": "Moti hat einen Ohrwurm gegen eine tolle Rede getauscht.", "tr": "Moti bir kulak kurdunu çok güzel bir konuşmayla takas etti."}
+    {
+     "en": "Then he hears something from the kitchen.",
+     "de": "Dann hört er etwas aus der Küche.",
+     "tr": "Derken mutfaktan bir ses duyuyor."
+    },
+    {
+     "en": "Oma is washing up. Doo-bi doo, the purple shoe.",
+     "de": "Oma spült ab. Dubi-du, der lila Schuh.",
+     "tr": "Ninesi bulaşık yıkıyor. Dubi-du, mor pabuç."
+    }
    ],
-   "cast": [{"who": "opa", "x": 1050, "acts": [{"pose": "hum", "do": "nod"}]}, {"who": "mia", "x": 1520, "acts": [{"pose": "neutral"}, {"on": 0, "add": 1.4, "pose": "hum", "do": "dance"}]}, {"who": "moti", "x": 300, "acts": [{"pose": "surprised"}, {"on": 1, "pose": "shrug"}, {"on": 1, "add": 2, "pose": "proud"}]}],
+   "cast": [
+    {
+     "who": "oma",
+     "x": 1100,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 1,
+       "pose": "hum",
+       "do": "dance",
+       "hold": "sponge"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 300,
+     "acts": [
+      {
+       "pose": "curious"
+      },
+      {
+       "on": 0,
+       "add": 0.4,
+       "x": 640,
+       "look": 0.9
+      },
+      {
+       "on": 1,
+       "add": 1.2,
+       "pose": "surprised"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "fork-and-knife-with-plate",
+     "x": 1420,
+     "y": 780,
+     "size": 150
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 1,
+     "x": 1150,
+     "y": 420,
+     "size": 80
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      800,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "oma",
+     "zoom": 1.4
+    }
+   ],
+   "tune": [
+    {
+     "on": 0,
+     "add": 0.6
+    }
+   ]
+  },
+  {
+   "id": "e2b",
+   "type": "story",
+   "set": "park",
+   "enter": "whip",
+   "lines": [
+    {
+     "en": "Opa is whistling it. Mia is humming it. So is the dog.",
+     "de": "Opa pfeift es. Mia summt es. Sogar der Hund.",
+     "tr": "Dedesi ıslıkla çalıyor. Mia mırıldanıyor. Köpek bile."
+    },
+    {
+     "en": "Moti traded one earworm for one very good speech.",
+     "de": "Moti hat einen Ohrwurm gegen eine tolle Rede getauscht.",
+     "tr": "Moti bir kulak kurdunu çok güzel bir konuşmayla takas etti."
+    }
+   ],
+   "cast": [
+    {
+     "who": "opa",
+     "x": 1050,
+     "acts": [
+      {
+       "pose": "hum",
+       "do": "nod"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1520,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 0,
+       "add": 1.4,
+       "pose": "hum",
+       "do": "dance"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 300,
+     "acts": [
+      {
+       "pose": "surprised"
+      },
+      {
+       "on": 1,
+       "pose": "shrug"
+      },
+      {
+       "on": 1,
+       "add": 2,
+       "pose": "proud"
+      }
+     ]
+    }
+   ],
    "shadow": "copy",
-   "things": [{"n": "dog", "x": 680, "size": 240, "flip": true, "acts": [{"on": 0, "add": 2.6, "do": "beat"}]}],
-   "fx": [{"kind": "rise", "n": "musical-note", "on": 0, "x": 1100, "y": 420, "size": 80}],
-   "say": [{"who": "dog", "on": 0, "add": 2.8, "text": {"en": "wuff-bi woof", "de": "wuff-bi-wu"}}],
-   "camera": [{"at": [900, 575]}, {"on": 1, "at": "moti", "zoom": 1.45, "cut": true}]},
-
-  {"id": "e3", "type": "story", "set": "bedroomnight", "enter": "iris", "music": "warm",
-   "lines": [
-    {"en": "That night the phone rings. Oma: how do I switch this off?", "de": "Nachts klingelt es. Oma: Wie schaltet man das ab?", "tr": "Gece telefon çalıyor. Ninesi: Bunu nasıl kapatıyoruz?"},
-    {"en": "Chew some gum, says Moti. And hide it from your shadow.", "de": "Kau Kaugummi, sagt Moti. Und versteck ihn vor deinem Schatten.", "tr": "Sakız çiğne, diyor Moti. Ve gölgenden sakla."}
+   "things": [
+    {
+     "n": "dog",
+     "x": 680,
+     "size": 240,
+     "flip": true,
+     "acts": [
+      {
+       "on": 0,
+       "add": 2.6,
+       "do": "beat"
+      }
+     ]
+    }
    ],
-   "cast": [{"who": "moti", "x": 700, "acts": [{"pose": "sleepy"}, {"on": 0, "add": 1.4, "pose": "curious", "hold": "mobile-phone"}, {"on": 1, "pose": "talk", "do": "talk"}, {"on": 1, "add": 2.4, "pose": "unimpressed", "look": 0.9, "do": ""}]}],
-   "shadow": {"x": 1220, "acts": [{"pose": "sleepy"}, {"on": 1, "add": 2.2, "pose": "curious", "do": "sneak", "x": 1100}]},
-   "things": [{"n": "candy", "x": 930, "y": 930, "size": 110, "from": {"on": 1}, "acts": [{"on": 1, "add": 3.2, "x": 1150, "y": 620, "dur": 0.5}]}, {"n": "telephone", "x": 380, "size": 220, "acts": [{"on": 0, "do": "shake"}, {"on": 0, "add": 1.6, "do": ""}]}],
-   "say": [{"who": "moti", "on": 1, "add": 0.4, "text": {"en": "Gum, Oma.", "de": "Kaugummi, Oma."}}],
-   "camera": [{"at": [800, 575], "zoom": 1.1}, {"on": 1, "at": "moti", "zoom": 1.45}, {"on": 1, "add": 2.6, "at": [960, 620], "zoom": 1.2}]},
-
-  {"id": "out", "type": "outro", "icon": "music", "music": "play", "tail": 3.5,
-   "kicker": {"en": "MotiveShade", "de": "MotiveShade"},
-   "text": {"en": "Which song is stuck in yours?", "de": "Welches Lied steckt in deinem?"},
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "on": 0,
+     "x": 1100,
+     "y": 420,
+     "size": 80
+    }
+   ],
+   "say": [
+    {
+     "who": "dog",
+     "on": 0,
+     "add": 2.8,
+     "text": {
+      "en": "wuff-bi woof",
+      "de": "wuff-bi-wu"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.45,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "story",
+   "set": "bedroomnight",
+   "enter": "iris",
+   "music": "warm",
    "lines": [
-    {"en": "So if a song moves into your head, don't declare war.", "de": "Zieht ein Lied in deinen Kopf ein, erklär ihm nicht den Krieg.", "tr": "Kafana bir şarkı taşınırsa ona savaş açma."},
-    {"en": "Let it play, or try some gum. And tell us: which song is yours?", "de": "Lass es laufen oder kau Kaugummi. Und welches Lied ist deins?", "tr": "Bırak çalsın ya da bir sakız çiğne. Senin şarkın hangisi?"}
-   ]}
+    {
+     "en": "That night the phone rings. Oma: how do I switch this off?",
+     "de": "Nachts klingelt es. Oma: Wie schaltet man das ab?",
+     "tr": "Gece telefon çalıyor. Ninesi: Bunu nasıl kapatıyoruz?"
+    },
+    {
+     "en": "Chew some gum, says Moti. And hide it from your shadow.",
+     "de": "Kau Kaugummi, sagt Moti. Und versteck ihn vor deinem Schatten.",
+     "tr": "Sakız çiğne, diyor Moti. Ve gölgenden sakla."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 700,
+     "acts": [
+      {
+       "pose": "sleepy"
+      },
+      {
+       "on": 0,
+       "add": 1.4,
+       "pose": "curious",
+       "hold": "mobile-phone"
+      },
+      {
+       "on": 1,
+       "pose": "talk",
+       "do": "talk"
+      },
+      {
+       "on": 1,
+       "add": 2.4,
+       "pose": "unimpressed",
+       "look": 0.9,
+       "do": ""
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1220,
+    "acts": [
+     {
+      "pose": "sleepy"
+     },
+     {
+      "on": 1,
+      "add": 2.2,
+      "pose": "curious",
+      "do": "sneak",
+      "x": 1100
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "candy",
+     "x": 930,
+     "y": 930,
+     "size": 110,
+     "from": {
+      "on": 1
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 3.2,
+       "x": 1150,
+       "y": 620,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "n": "telephone",
+     "x": 380,
+     "size": 220,
+     "acts": [
+      {
+       "on": 0,
+       "do": "shake"
+      },
+      {
+       "on": 0,
+       "add": 1.6,
+       "do": ""
+      }
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "moti",
+     "on": 1,
+     "add": 0.4,
+     "text": {
+      "en": "Gum, Oma.",
+      "de": "Kaugummi, Oma."
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      800,
+      575
+     ],
+     "zoom": 1.1
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.45
+    },
+    {
+     "on": 1,
+     "add": 2.6,
+     "at": [
+      960,
+      620
+     ],
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "type": "outro",
+   "icon": "music",
+   "music": "play",
+   "tail": 3.5,
+   "kicker": {
+    "en": "MotiveShade",
+    "de": "MotiveShade"
+   },
+   "text": {
+    "en": "Which song is stuck in yours?",
+    "de": "Welches Lied steckt in deinem?"
+   },
+   "lines": [
+    {
+     "en": "So if a song moves into your head, don't declare war.",
+     "de": "Zieht ein Lied in deinen Kopf ein, erklär ihm nicht den Krieg.",
+     "tr": "Kafana bir şarkı taşınırsa ona savaş açma."
+    },
+    {
+     "en": "Let it play, or try some gum. And tell us: which song is yours?",
+     "de": "Lass es laufen oder kau Kaugummi. Und welches Lied ist deins?",
+     "tr": "Bırak çalsın ya da bir sakız çiğne. Senin şarkın hangisi?"
+    }
+   ]
+  }
  ],
  "shorts": [
-  {"id": "a", "title": {"en": "How your brain plays music by itself", "de": "So spielt dein Gehirn allein Musik"}, "scenes": ["a1", "g1", "g2"]},
-  {"id": "b", "title": {"en": "The lullaby that backfires", "de": "Das Schlaflied, das nach hinten losgeht"}, "scenes": ["n1", "n2", "n3", "n4"]},
-  {"id": "c", "title": {"en": "Chew your earworm away?", "de": "Ohrwurm einfach wegkauen?"}, "scenes": ["k2", "k3", "k4"]}
+  {
+   "id": "a",
+   "title": {
+    "en": "How your brain plays music by itself",
+    "de": "So spielt dein Gehirn allein Musik"
+   },
+   "scenes": [
+    "a1",
+    "g1",
+    "g2"
+   ]
+  },
+  {
+   "id": "b",
+   "title": {
+    "en": "The lullaby that backfires",
+    "de": "Das Schlaflied, das nach hinten losgeht"
+   },
+   "scenes": [
+    "n1",
+    "n2",
+    "n3",
+    "n4"
+   ]
+  },
+  {
+   "id": "c",
+   "title": {
+    "en": "Chew your earworm away?",
+    "de": "Ohrwurm einfach wegkauen?"
+   },
+   "scenes": [
+    "k2",
+    "k3",
+    "k4"
+   ]
+  }
  ],
  "thumb": {
-  "text": {"en": "NOT THE SHOE!", "de": "NICHT DER SCHUH!"},
-  "side": "left", "y": 0.24, "time": 1.8,
+  "text": {
+   "en": "NOT THE SHOE!",
+   "de": "NICHT DER SCHUH!"
+  },
+  "side": "left",
+  "y": 0.24,
+  "time": 1.8,
   "scene": {
    "set": "livingroom",
-   "cast": [{"who": "moti", "x": 1060, "acts": [{"pose": "scared", "look": 0.8}]}],
-   "shadow": {"x": 1420, "acts": [{"pose": "laugh", "do": "dance"}]},
-   "things": [{"n": "mans-shoe", "x": 990, "y": 260, "size": 280, "mid": true, "r": -24, "front": true}],
-   "fx": [{"kind": "rise", "n": "musical-note", "x": 1420, "y": 420, "size": 100}],
-   "camera": [{"at": [1070, 460], "zoom": 1.35}]
+   "cast": [
+    {
+     "who": "moti",
+     "x": 1060,
+     "acts": [
+      {
+       "pose": "scared",
+       "look": 0.8
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1420,
+    "acts": [
+     {
+      "pose": "laugh",
+      "do": "dance"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "mans-shoe",
+     "x": 990,
+     "y": 260,
+     "size": 280,
+     "mid": true,
+     "r": -24,
+     "front": true,
+     "paint": "#8B5CC6"
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "x": 1420,
+     "y": 420,
+     "size": 100
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      1070,
+      460
+     ],
+     "zoom": 1.35
+    }
+   ]
   }
  },
  "youtube": {
@@ -545,6 +5093,13 @@
    "en": "Moti has to give a speech for Oma, but a silly song has moved into his head. Why does that happen, and what helps?\n\nSimplified drawings: the worm and the little singer are pictures, not anatomy. The gum finding comes from earworms started in a lab; it turns the song down, not off. The singing-muscle explanation is the researchers' suggestion.\n\nSources:\nKraemer et al., Nature 2005\nBeaman & Williams, British Journal of Psychology 2010\nScullin et al., Psychological Science 2021\nBeaman et al., Quarterly Journal of Experimental Psychology 2015",
    "de": "Moti soll eine Rede für Oma halten, doch ein albernes Lied ist in seinen Kopf gezogen. Warum passiert das, und was hilft?\n\nVereinfacht gezeichnet: Wurm und kleiner Sänger sind Bilder, keine Anatomie. Der Kaugummi-Befund stammt von im Labor ausgelösten Ohrwürmern; er macht das Lied leiser, nicht aus. Die Erklärung mit den Sprechmuskeln ist eine Vermutung der Forschenden.\n\nQuellen:\nKraemer et al., Nature 2005\nBeaman & Williams, British Journal of Psychology 2010\nScullin et al., Psychological Science 2021\nBeaman et al., Quarterly Journal of Experimental Psychology 2015"
   },
-  "tags": ["earworm", "ohrwurm", "music and brain", "why", "psychology", "animation"]
+  "tags": [
+   "earworm",
+   "ohrwurm",
+   "music and brain",
+   "why",
+   "psychology",
+   "animation"
+  ]
  }
 }

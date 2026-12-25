@@ -33,7 +33,7 @@ export const SceneMouth: React.FC = () => {
         <path d={`M${sx - 10},${sy + 210} q${-60},${-90 - bite * 30} ${20},${-130} q90,${-40 + bite * 30} 190,10 q60,70 -10,120 Z`} fill="#8FD0B4" opacity={0.8} />
         <ellipse cx={mx} cy={my - 446 * ms} rx={16 + bite * 16} ry={10 + bite * 10} fill="#8FD0B4" />
       </g>}
-      <Pill x={sx} y={tall ? 220 : 110} text={de ? 'LEISE MITSINGEN' : 'SILENT SINGING ALONG'} size={tall ? 52 : 48} k={pop(t, 1.0) * (1 - gum)} />
+      <Pill x={sx} y={tall ? 220 : 110} text={de ? 'LEISE MITSINGEN' : 'SILENT SINGING ALONG'} size={tall ? 44 : 48} k={pop(t, 1.0) * (1 - gum)} />
       <Pill x={sx} y={tall ? 220 : 110} text={de ? 'MUSKELN BESETZT' : 'MUSCLES BUSY'} size={tall ? 58 : 52} k={pop(t, 12.4)} fill="#FFD66B" color="#23152F" />
       {chew > 0 && <Pill x={tall ? W / 2 + 230 : mx + 430} y={tall ? 1200 : 950} text={de ? 'KAU. KAU.' : 'CHEW. CHEW.'} size={48} k={pop(t, 18) * (1 + bite * 0.08)} />}
     </Frame>
