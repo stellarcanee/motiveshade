@@ -15,7 +15,7 @@ type When = {on?: number; add?: number};
 type Act = When & {pose?: string; do?: string; x?: number; y?: number; look?: number; dur?: number; hold?: string | null; wear?: string[]};
 type Person = {who: string; id?: string; x: number; y?: number; k?: number; wear?: string[]; acts?: Act[]; behind?: boolean};
 type Thing = {n: string; id?: string; x: number; y?: number; size?: number; r?: number; paint?: string; flip?: boolean; front?: boolean; mid?: boolean; acts?: (When & {x?: number; y?: number; size?: number; r?: number; do?: string; dur?: number; to?: string})[]; from?: When};
-const HATS: Record<string, [number, number, number]> = {'top-hat': [0, -690, 220], crown: [0, -676, 170], headphone: [0, -560, 290], 'graduation-cap': [0, -660, 250], 'billed-cap': [10, -640, 220], 'womans-hat': [0, -640, 280], sunglasses: [0, -512, 190], glasses: [0, -512, 190], goggles: [0, -512, 200], 'military-helmet': [0, -640, 250], 'rescue-workers-helmet': [0, -640, 250], scarf: [0, -370, 190], ribbon: [70, -640, 110], 'cowboy-hat-face': [0, -520, 300], 'party-popper': [0, -690, 120]};
+const HATS: Record<string, [number, number, number]> = {'top-hat': [0, -690, 220], crown: [0, -676, 170], headphone: [0, -572, 290], 'graduation-cap': [0, -660, 250], 'billed-cap': [10, -640, 220], 'womans-hat': [0, -640, 280], sunglasses: [0, -512, 190], glasses: [0, -512, 190], goggles: [0, -512, 200], 'military-helmet': [0, -640, 250], 'rescue-workers-helmet': [0, -640, 250], scarf: [0, -370, 190], ribbon: [70, -640, 110], 'cowboy-hat-face': [0, -520, 300], 'party-popper': [0, -690, 120]};
 
 const Sil: React.FC<{p: Pose; color: string; id: string; t: number; look: number; eyes: number; prop?: React.ReactNode}> = ({p, color, id, t, look, eyes, prop}) => {
   const lid = 1 - blinks(t % 3.7, [2.4]);
@@ -97,12 +97,13 @@ const Bubble: React.FC<{x: number; y: number; face?: {x: number; y: number; r: n
   const box = (max: number) => { const f = fit(text, max, 58, 3); return {f, w: Math.max(...f.lines.map((l) => textW(l, f.size))) + 90, h: f.lines.length * f.size * 1.12 + 62}; };
   let {f, w, h} = box(Math.min(560, hi - lo - 140)), cx = Math.max(lo + w / 2 + 20, Math.min(hi - w / 2 - 20, x)), cy = y - h / 2 - 50, side = 0;
   if (cy - h / 2 < top + 16) {
-    if (face) {
+    if (face && Math.max(face.x - lo, hi - face.x) - face.r > 400) {
       const L = face.x - face.r - lo, R = hi - face.x - face.r, crowd = (d: number) => avoid.filter((v) => Math.sign(v - face.x) === d && Math.abs(v - face.x) < face.r + 420).length;
       side = crowd(1) !== crowd(-1) && Math.min(L, R) > 230 ? (crowd(1) < crowd(-1) ? 1 : -1) : R > L ? 1 : -1;
       ({f, w, h} = box(Math.max(170, (side > 0 ? R : L) - 150))); cx = face.x + side * (face.r + 50 + w / 2); cy = Math.max(top + h / 2 + 24, face.y - h * 0.2);
     } else { cy = top + h / 2 + 24; }
   }
+  cx = Math.max(lo + w / 2 + 14, Math.min(hi - w / 2 - 14, cx));
   const px = side && face ? face.x + side * face.r : x, py = side && face ? face.y + 30 : Math.max(y, cy + h / 2 + 36);
   return <g transform={`translate(${px} ${py}) scale(${k}) translate(${-px} ${-py})`}>
     {think ? <><circle cx={side ? px + side * 8 : px + 6} cy={py - 4} r={12} fill="#FFFAF0" /><circle cx={side ? px + side * 32 : px + 2} cy={side ? py - 14 : py - 34} r={20} fill="#FFFAF0" /></>
@@ -138,7 +139,7 @@ export const Story: React.FC<{s?: any; still?: number}> = ({still}) => {
   const person = (q: (typeof P)[number], i: number) => { const lie = Math.abs(q.rot) > 45; return <g key={i}>
     {q.y > -40 || lie ? <ellipse cx={q.x + (lie ? Math.sign(q.rot) * 300 * q.k : 12)} cy={GY + Math.min(0, q.c.y ?? 0) + 4} rx={(lie ? 330 : 125) * q.k} ry={15} fill="#1B1030" opacity={0.38} /> : null}
     <g transform={`translate(${q.x} ${GY + q.y}) rotate(${q.rot}) scale(${q.k})`}><Character pose={q.p} look={LOOKS[q.c.who]} id={`c${i}`} prop={held(q)}>
-      {q.wear.map((n) => { const [hx, hy, hs] = HATS[n] ?? [0, -680, 190]; return <Obj key={n} n={n} x={hx} y={hy} size={hs} mid />; })}</Character></g></g>; };
+      {q.wear.map((n) => { const [hx, hy, hs] = HATS[n] ?? [0, -680, 190]; return <Obj key={n} n={n} x={hx} y={hy} size={hs} sx={n === 'headphone' ? 1.4 : 1} mid />; })}</Character></g></g>; };
   const obj = (q: (typeof T)[number], i: number) => <g key={i}>{!q.o.mid && Math.abs(q.y - GY) < 90 && <ellipse cx={q.x} cy={q.y} rx={q.size * 0.42 * Math.abs(q.sx)} ry={12} fill="#1B1030" opacity={0.28} />}<Obj n={q.n} x={q.x} y={q.y} size={q.size} r={q.r} flip={q.o.flip} mid={q.o.mid} sx={q.sx} sy={q.sy} paint={q.o.paint} /></g>;
   const lo = x0, hi = x0 + w, ink = set.dark || ['stage', 'plain', 'livingroom', 'underwater', 'bedroom', 'head', 'cafe'].includes(s.set) ? COL.cream : COL.ink;
   return <AbsoluteFill><svg width={W} height={H} viewBox={`${x0} ${y0} ${w} ${h}`}>
