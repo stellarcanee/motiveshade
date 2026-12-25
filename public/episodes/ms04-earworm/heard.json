@@ -1,0 +1,1682 @@
+[
+ {
+  "scene": "a1-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Dear Oma, for eighty years you have been… doo-bi doo!",
+  "heard": "Dear Omar, for 80 years you have been dooby -doo."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "That was not in the speech.",
+  "heard": "That was not in the speech."
+ },
+ {
+  "scene": "a1-3",
+  "lang": "en",
+  "score": 0.96,
+  "script": "The party is tomorrow, and Moti's mouth has a new boss.",
+  "heard": "The party is tomorrow and Morty's mouth has a new boss."
+ },
+ {
+  "scene": "a2-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "It started at lunch. A radio in a café played one silly song.",
+  "heard": "it started at lunch. A radio in a cafe played one silly song."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Doo-bi doo, the purple shoe. His shadow turned it up.",
+  "heard": "dooby -doo the purple shoe his shadow turned it up"
+ },
+ {
+  "scene": "a2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Three minutes later the radio stopped. Moti did not.",
+  "heard": "3 minutes later the radio stopped, Moti did not."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He hummed it at the crossing. He hummed it at the bus stop.",
+  "heard": "He hummed it at the crossing. He hummed it at the bus stop."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A dog looked at him. Then it looked again.",
+  "heard": "A dog looked at him. Then it looked again."
+ },
+ {
+  "scene": "a4-1",
+  "lang": "en",
+  "score": 0.95,
+  "script": "Then Oma calls. She cannot wait to hear his speech.",
+  "heard": "Then Oma calls. She cannot wait to hear the speech."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Is it a good one? she asks. Moti says: doo-bi.",
+  "heard": "Is it a good one? She asks. Moti says, Doobie."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "She thinks the line is bad. It is not the line.",
+  "heard": "she thinks the line is bad. It is not the line."
+ },
+ {
+  "scene": "lp-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So why won't it leave? Let's look inside.",
+  "heard": "So why won't it leave? Let's look inside."
+ },
+ {
+  "scene": "lp-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "This is an earworm: music that plays in your head uninvited.",
+  "heard": "This is an earworm, music that plays in your head uninvited."
+ },
+ {
+  "scene": "lp-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Researchers call it involuntary musical imagery. Very fancy worm.",
+  "heard": "Researchers call it involuntary musical imagery. Very fancy worm."
+ },
+ {
+  "scene": "lp-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And Moti did not even get the whole song. Just four words, in a circle.",
+  "heard": "And Moti did not even get the whole song, just four words in a circle."
+ },
+ {
+  "scene": "g1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Can a brain really play music with no radio?",
+  "heard": "Can a brain really play music with no radio?"
+ },
+ {
+  "scene": "g1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Scientists had people listen to songs inside a brain scanner.",
+  "heard": "Scientists had people listen to songs inside a brain scanner"
+ },
+ {
+  "scene": "g1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then, without warning, they switched off little pieces of the sound.",
+  "heard": "Then, without warning, they switched off little pieces of the sound."
+ },
+ {
+  "scene": "g1-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "With songs they knew, the hearing areas carried right on.",
+  "heard": "with songs they knew. The hearing areas carried right on."
+ },
+ {
+  "scene": "g2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So throw out the radio. A brain can play a familiar song alone.",
+  "heard": "So throw out the radio. A brain can play a familiar song alone."
+ },
+ {
+  "scene": "g2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And sometimes it presses play without asking you.",
+  "heard": "and sometimes it presses play without asking you."
+ },
+ {
+  "scene": "s0-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He tries writing the speech in big letters on a blackboard.",
+  "heard": "He tries writing the speech in big letters on a blackboard."
+ },
+ {
+  "scene": "s0-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Word one: Oma. Word two: you. Word three: shoe.",
+  "heard": "Word 1, OMA Word 2, YOU Word 3, SHOE"
+ },
+ {
+  "scene": "s0-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The hand is his. The words are not.",
+  "heard": "The hand is his, the words are not."
+ },
+ {
+  "scene": "g3-1",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Is something broken in there? Moti runs straight to a doctor.",
+  "heard": "something broken in there. Moti runs straight to a doctor."
+ },
+ {
+  "scene": "g3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Good news from British research: very common, mostly not a problem.",
+  "heard": "Good news from British Research, very common, mostly not a problem."
+ },
+ {
+  "scene": "g3-3",
+  "lang": "en",
+  "score": 0.98,
+  "script": "And the stuck tunes were always ones people already knew.",
+  "heard": "and the Stuck tunes were always, once people already knew."
+ },
+ {
+  "scene": "g4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In their diaries, a song rarely stayed longer than a day.",
+  "heard": "In their diaries, a song rarely stayed longer than a day."
+ },
+ {
+  "scene": "g4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Great news! Except that Moti's party is in one day.",
+  "heard": "Great news, except that Moti's party is in one day."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan one: finish the song. If it ends, it has to leave.",
+  "heard": "Plan one, finish the song. If it ends, it has to leave."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sings it carefully. Verse, chorus, verse, big chorus.",
+  "heard": "He sings it carefully verse chorus verse big chorus"
+ },
+ {
+  "scene": "p1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "One last line to go. Freedom is very close.",
+  "heard": "One last line to go. Freedom is very close."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then his shadow hits rewind.",
+  "heard": "Then, his shadow hits rewind."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Doo-bi doo. From the top.",
+  "heard": "Dooby -doo from the top"
+ },
+ {
+  "scene": "p2-3",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Moti tries three times. The shadow has very fast fingers.",
+  "heard": "Morty tries three times. The shadow has very fast fingers."
+ },
+ {
+  "scene": "p2b-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti offers his shadow a deal: one cookie for one quiet hour.",
+  "heard": "Moti offers his shadow a deal. One cookie for one quiet hour."
+ },
+ {
+  "scene": "p2b-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The shadow takes the cookie. Very politely.",
+  "heard": "The shadow takes the cookie, very politely."
+ },
+ {
+  "scene": "p2b-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then it starts the song again, with its mouth full.",
+  "heard": "Then it starts the song again, with it's mouth full."
+ },
+ {
+  "scene": "p3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan two: wash it out. A long, cold shower.",
+  "heard": "Plan 2, wash it out. A long cold shower."
+ },
+ {
+  "scene": "p3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Sadly, the bathroom has excellent acoustics.",
+  "heard": "Sadly, the bathroom has excellent acoustics."
+ },
+ {
+  "scene": "p3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Now the shoe has an echo. Shoe, shoe, shoe.",
+  "heard": "Now the shoe has an echo. Shoe, shoe, shoe."
+ },
+ {
+  "scene": "p4-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Plan three: outrun it.",
+  "heard": "Plan tree, outrun it."
+ },
+ {
+  "scene": "p4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sprints around the park until his legs give up.",
+  "heard": "He sprints around the park until his legs give up."
+ },
+ {
+  "scene": "p4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The song has no legs. It keeps up just fine.",
+  "heard": "The song has no legs, it keeps up just fine."
+ },
+ {
+  "scene": "p5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan four: fight a song with a song.",
+  "heard": "Plan 4. Fight a song with a song."
+ },
+ {
+  "scene": "p5-2",
+  "lang": "en",
+  "score": 0.88,
+  "script": "Mia lends him her headphones. Strong stuff. Polka.",
+  "heard": "Mia Lensimer headphones. Strong stuff. Porco."
+ },
+ {
+  "scene": "p5b-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It works! The shoe is gone for six whole seconds.",
+  "heard": "It works. The shoe is gone for six whole seconds."
+ },
+ {
+  "scene": "p5b-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then it marches back in, now with an accordion.",
+  "heard": "Then it marches back in now with an accordion."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Eleven at night. Moti has no speech, only shoe.",
+  "heard": "11 at night. Moti has no speech, only shoe."
+ },
+ {
+  "scene": "n1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Plan five is gentle: the same song, without words, as a lullaby.",
+  "heard": "Plan 5 is gentle, the same song, without words, as a lullaby."
+ },
+ {
+  "scene": "n1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "No words, no problem. Right?",
+  "heard": "No words, no problem, right?"
+ },
+ {
+  "scene": "n2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A sleep lab in the United States tested almost exactly that.",
+  "heard": "A sleep lab in the United States tested almost exactly that."
+ },
+ {
+  "scene": "n2-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Fifty young adults heard three pop songs before going to sleep.",
+  "heard": "50 young adults heard T -pop songs before going to sleep."
+ },
+ {
+  "scene": "n2-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Some got the originals. Others got them with the words removed.",
+  "heard": "Some got the originals, others got them with the word removed."
+ },
+ {
+  "scene": "n3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The wordless versions led to more earworms, not fewer.",
+  "heard": "The wordless versions led to more earworms, not fewer."
+ },
+ {
+  "scene": "n3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "And people who caught one took longer to fall asleep.",
+  "heard": "and people who caught one took longer to fall asleep."
+ },
+ {
+  "scene": "n3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "They also woke up more often during the night.",
+  "heard": "They also woke up more often during the night."
+ },
+ {
+  "scene": "n4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti switches off the lullaby. Too late.",
+  "heard": "Moti switches off the lullaby too late"
+ },
+ {
+  "scene": "n4-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Now the worm has a soft, dreamy version.",
+  "heard": "Now the worm has a soft creamy version."
+ },
+ {
+  "scene": "n4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Midnight. One o'clock. Two o'clock. Shoe o'clock.",
+  "heard": "Midnight. One o 'clock. Two o 'clock. Shoe o 'clock."
+ },
+ {
+  "scene": "n5-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "He finally dozes off and dreams about the party.",
+  "heard": "He finally doses off and dreams about the party."
+ },
+ {
+  "scene": "n5-2",
+  "lang": "en",
+  "score": 0.95,
+  "script": "Oma is a giant purple shoe, and she wants her speech.",
+  "heard": "Omar has a giant purple shoe, and she wants her speech."
+ },
+ {
+  "scene": "n5-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti wakes up with a yell. It is three in the morning.",
+  "heard": "Moti wakes up with a yell. It is three in the morning."
+ },
+ {
+  "scene": "n6-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sits in the kitchen, completely defeated.",
+  "heard": "He sits in the kitchen, completely defeated."
+ },
+ {
+  "scene": "n6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow is having the best night of its life.",
+  "heard": "His shadow is having the best night of its life."
+ },
+ {
+  "scene": "k1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Morning. Mia finds him asleep in front of the corner shop.",
+  "heard": "Morning. Mia finds him asleep in front of the corner shop."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "She has a tip straight from a laboratory: chewing gum.",
+  "heard": "She has a tip straight from a laboratory. Chewing gum."
+ },
+ {
+  "scene": "k1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti thinks she is joking. She is not.",
+  "heard": "Moti thinks she is joking. She is not."
+ },
+ {
+  "scene": "k2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "When a tune plays in your head, part of you is quietly singing along.",
+  "heard": "When a tune plays in your head part of you is quietly singing along"
+ },
+ {
+  "scene": "k2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Researchers suspect your speech system is silently planning the tune.",
+  "heard": "Researchers suspect your speech system is silently planning the tune."
+ },
+ {
+  "scene": "k2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So give those muscles another job, and the little singer struggles.",
+  "heard": "So give those muscles another job and the little singer struggles."
+ },
+ {
+  "scene": "k2-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "A boring, busy job. Like chewing, and chewing, and chewing.",
+  "heard": "a boring busy job like chewing and chewing and chewing."
+ },
+ {
+  "scene": "k3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In experiments, people heard catchy tunes and then chewed gum.",
+  "heard": "In experiments, people heard catchy tunes and then chewed gum."
+ },
+ {
+  "scene": "k3-2",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Chewers noticed the tune in their heads less often.",
+  "heard": "Chewers notice the tune in their heads less often."
+ },
+ {
+  "scene": "k3-3",
+  "lang": "en",
+  "score": 0.98,
+  "script": "Tapping a finger helped less. The jaw seems to matter.",
+  "heard": "Tapping a finger helpless, the jaw seems to matter."
+ },
+ {
+  "scene": "k4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti chews. And the song turns quieter.",
+  "heard": "Moti chews, and the song turns quieter."
+ },
+ {
+  "scene": "k4-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Not switched off. Just further away.",
+  "heard": "not smitched off, just further away."
+ },
+ {
+  "scene": "k4-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Dear Oma! The words are back!",
+  "heard": "Dear Oma, the words are back."
+ },
+ {
+  "scene": "k5-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sits down to write it all out clean, and reaches for more gum.",
+  "heard": "He sits down to write it all out clean and reaches for more gum."
+ },
+ {
+  "scene": "k5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The pack is empty. His shadow is blowing an enormous bubble.",
+  "heard": "The pack is empty. His shadow is blowing an enormous bubble."
+ },
+ {
+  "scene": "k5-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The bubble pops. The shoe is back.",
+  "heard": "The bubble pops the shoe is back"
+ },
+ {
+  "scene": "w1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti has had enough. This is war.",
+  "heard": "Moti has had enough, this is war."
+ },
+ {
+  "scene": "w1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He covers his ears. He shouts. He bans all shoes from the house.",
+  "heard": "He covers his ears, he shouts, he bans all shoes from the house."
+ },
+ {
+  "scene": "w2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "But the harder he shoves, the bigger the worm seems to get.",
+  "heard": "But the harder he shoves, the bigger the worm seems to get."
+ },
+ {
+  "scene": "w2-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "To check whether it is gone, he has to think of it. Oh.",
+  "heard": "To check whether it is gone, he has to think of it. Oh."
+ },
+ {
+  "scene": "w2-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "In that British research, fighting a tune worked worse than accepting it.",
+  "heard": "In that British research, fighting a tune worked worse than accepting it."
+ },
+ {
+  "scene": "w2-4",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So the better plan looks a lot like giving up.",
+  "heard": "So the better plan looks a lot like giving up."
+ },
+ {
+  "scene": "w3-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Moti breathes out and lets the song play.",
+  "heard": "Modi breathes out and lets the song play."
+ },
+ {
+  "scene": "w3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "It is still there. But it has stopped shouting.",
+  "heard": "It is still there, but it has stopped shouting."
+ },
+ {
+  "scene": "w4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Only one problem. The speech he wrote will not stick.",
+  "heard": "Only one problem, the speech he wrote will not stick."
+ },
+ {
+  "scene": "w4-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He reads it. His shadow blows. There go the words.",
+  "heard": "He reads it, his shadow blows, there go the words."
+ },
+ {
+  "scene": "w4-3",
+  "lang": "en",
+  "score": 0.97,
+  "script": "The silly song, meanwhile, will not forget one single doo.",
+  "heard": "The silly song meanwhile, we'll not forget one single do."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Five o'clock. Time for the party.",
+  "heard": "Five o 'clock, time for the party."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He has a clean card, and a tenant in his head.",
+  "heard": "He has a clean card and a tenant in his head."
+ },
+ {
+  "scene": "f1-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Left foot, right foot, he walks there exactly on the beat.",
+  "heard": "left foot, right foot, he walks there exactly on the beat."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Oma sits in the middle, with a cake and the whole family.",
+  "heard": "Alma sits in the middle with a cake and the whole family."
+ },
+ {
+  "scene": "f2b-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Everyone goes quiet. Moti stands up.",
+  "heard": "Everyone goes quiet, Moti stands up."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Dear Oma, he says. And then: nothing.",
+  "heard": "dear Oma, he says, and then nothing."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "en",
+  "score": 0.96,
+  "script": "The card swims. Opa coughs. A candle drips.",
+  "heard": "The card swims, open coughs, a candle drips."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "The only thing left in there is a shoe.",
+  "heard": "The only thing left in there is a shoe."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then, very softly, his shadow starts humming it.",
+  "heard": "Then very softly his shadow starts humming it."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "en",
+  "score": 0.97,
+  "script": "Moti glares. Then he hears it: a steady beat, short lines.",
+  "heard": "multi glares. Then he hears it, a steady beat, short lines."
+ },
+ {
+  "scene": "f4-3",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Room for words. He stops fighting and puts Oma inside.",
+  "heard": "Room for words. He stops fighting and puts Omar inside."
+ },
+ {
+  "scene": "f5-1",
+  "lang": "en",
+  "score": 0.96,
+  "script": "Doo-bi doo, my Oma dear, best of bakers, eighty years.",
+  "heard": "Dooby -doo, my oh -my -dear, best of bakers, 80 years."
+ },
+ {
+  "scene": "f5-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "You patched my knees, you burned one stew,",
+  "heard": "You patched my knees, you burned one stew."
+ },
+ {
+  "scene": "f5-3",
+  "lang": "en",
+  "score": 1.0,
+  "script": "and not one time you laughed at my shoe.",
+  "heard": "And not one time you laughed at my shoe."
+ },
+ {
+  "scene": "f5b-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "He sings the whole card, verse after verse, without a single miss.",
+  "heard": "He sings the whole card, verse after verse, without a single miss."
+ },
+ {
+  "scene": "f5b-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "His shadow keeps the beat with a spoon. A helpful spoon, for once.",
+  "heard": "His shadow keeps the beat with a spoon, a helpful spoon for once."
+ },
+ {
+  "scene": "f6-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Oma wipes her eyes. Then she asks him to do it again.",
+  "heard": "Omar wipes her eyes, then she asks him to do it again."
+ },
+ {
+  "scene": "f6-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Opa claps on the wrong beat. Nobody cares.",
+  "heard": "OpaClaps on the wrong beat, nobody cares!"
+ },
+ {
+  "scene": "e1-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Next morning, Moti wakes up to silence. Lovely silence.",
+  "heard": "Next morning, Moti wakes up to silence. Lovely silence."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "No beat. No bit. Not one single shoe.",
+  "heard": "No beat, no bit, not one single shoe."
+ },
+ {
+  "scene": "e2-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Then he hears something from the kitchen.",
+  "heard": "Then he hears something from the kitchen."
+ },
+ {
+  "scene": "e2-2",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Oma is washing up. Doo-bi doo, the purple shoe.",
+  "heard": "Oma is washing up. Doobie -doo, the purple shoe."
+ },
+ {
+  "scene": "e2b-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "Opa is whistling it. Mia is humming it. So is the dog.",
+  "heard": "Oppa is whistling it, Mia is humming it, so is the dog."
+ },
+ {
+  "scene": "e2b-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Moti traded one earworm for one very good speech.",
+  "heard": "Moti traded one earworm for one very good speech."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "en",
+  "score": 0.99,
+  "script": "That night the phone rings. Oma: how do I switch this off?",
+  "heard": "That night, the phone rings. Omar, how do I switch this off?"
+ },
+ {
+  "scene": "e3-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Chew some gum, says Moti. And hide it from your shadow.",
+  "heard": "Chew some gum, says Moti, and hide it from your shadow."
+ },
+ {
+  "scene": "out-1",
+  "lang": "en",
+  "score": 1.0,
+  "script": "So if a song moves into your head, don't declare war.",
+  "heard": "So if a song moves into your head, don't declare war."
+ },
+ {
+  "scene": "out-2",
+  "lang": "en",
+  "score": 1.0,
+  "script": "Let it play, or try some gum. And tell us: which song is yours?",
+  "heard": "Let it play or try some gum and tell us which song is yours."
+ },
+ {
+  "scene": "a1-1",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Liebe Oma, seit achtzig Jahren bist du… dubi-du!",
+  "heard": "Liebe Oma, seit 80 Jahren bist du Dubidou."
+ },
+ {
+  "scene": "a1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das stand nicht in der Rede.",
+  "heard": "Das stand nicht in der Rede."
+ },
+ {
+  "scene": "a1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Morgen ist die Feier, und Motis Mund hat einen neuen Chef.",
+  "heard": "Morgen ist die Feier und Motis Mund hat einen neuen Chef."
+ },
+ {
+  "scene": "a2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Es begann mittags. Im Café lief ein albernes Lied.",
+  "heard": "Es begann mittags. Im Café lief ein albernes Lied."
+ },
+ {
+  "scene": "a2-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Dubi-du, der lila Schuh. Sein Schatten drehte lauter.",
+  "heard": "Dubidou, der lila Schuh, Sein Schatten drehte lauter."
+ },
+ {
+  "scene": "a2-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Drei Minuten später war das Radio still. Moti nicht.",
+  "heard": "Drei Minuten später war das Radio still. Mutti nicht."
+ },
+ {
+  "scene": "a3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er summte es an der Ampel. Er summte es an der Haltestelle.",
+  "heard": "Er summte es an der Ampel. Er summte es an der Haltestelle."
+ },
+ {
+  "scene": "a3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Hund sah ihn an. Und dann noch einmal.",
+  "heard": "Ein Hund sah ihn an. Und dann noch einmal."
+ },
+ {
+  "scene": "a4-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Dann ruft Oma an. Sie freut sich so auf seine Rede.",
+  "heard": "Dann ruft Oma an. Sie freut sich so auf seine Wehde."
+ },
+ {
+  "scene": "a4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wird sie gut?, fragt sie. Moti sagt: Dubi.",
+  "heard": "Wird sie gut, fragt sie. Moti sagt, dubi."
+ },
+ {
+  "scene": "a4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sie glaubt, die Leitung spinnt. Die Leitung ist es nicht.",
+  "heard": "Sie glaubt, die Leitung spinnt. Die Leitung ist es nicht."
+ },
+ {
+  "scene": "lp-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Warum geht es nicht weg? Schauen wir mal rein.",
+  "heard": "Darum geht es nicht weg. Schauen wir mal rein."
+ },
+ {
+  "scene": "lp-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das ist ein Ohrwurm: Musik im Kopf, die niemand bestellt hat.",
+  "heard": "Das ist ein Ohrwurm. Musik im Kopf, die niemand bestellt hat."
+ },
+ {
+  "scene": "lp-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Forschung nennt das unfreiwillige Musikvorstellung. Sehr vornehm.",
+  "heard": "Die Forschung nennt das unfreiwillige Musikvorstellung sehr vornehm."
+ },
+ {
+  "scene": "lp-4",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Und Moti hat nicht mal das ganze Lied. Nur vier Wörter, im Kreis.",
+  "heard": "Und Moji hat nicht mal das ganze Lied, nur vier Wörter im Kreis."
+ },
+ {
+  "scene": "g1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Kann ein Gehirn wirklich ohne Radio Musik spielen?",
+  "heard": "Kann ein Gehirn wirklich ohne Radio Musik spielen?"
+ },
+ {
+  "scene": "g1-2",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Im Hirnscanner bekamen Leute Lieder vorgespielt.",
+  "heard": "Im Hirnskenner bekamen Leute Lieder vorgespielt."
+ },
+ {
+  "scene": "g1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann wurde ohne Vorwarnung kurz der Ton abgestellt.",
+  "heard": "Dann wurde ohne Vorwarnung kurz der Ton abgestellt."
+ },
+ {
+  "scene": "g1-4",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Bei bekannten Liedern machten die Hörareale einfach weiter.",
+  "heard": "Bei bekannten Liedern machten die Hörerreale einfach weiter."
+ },
+ {
+  "scene": "g2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Also raus mit dem Radio. Das Gehirn spielt Bekanntes auch allein.",
+  "heard": "Also raus mit dem Radio. Das Gehirn spielt bekanntes auch allein."
+ },
+ {
+  "scene": "g2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und manchmal drückt es auf Start, ohne dich zu fragen.",
+  "heard": "Und manchmal drückt es auf Start, ohne dich zu fragen."
+ },
+ {
+  "scene": "s0-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Er schreibt die Rede groß an eine Tafel.",
+  "heard": "Er schreibt die Rede groß an seine Tafel."
+ },
+ {
+  "scene": "s0-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wort eins: Oma. Wort zwei: du. Wort drei: Schuh.",
+  "heard": "Wort 1 Oma, Wort 2 Du, Wort 3 Schuh"
+ },
+ {
+  "scene": "s0-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Hand gehört ihm. Die Wörter nicht.",
+  "heard": "Die Hand gehört ihm, die Wörter nicht."
+ },
+ {
+  "scene": "g3-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Ist da drin was kaputt? Moti rennt sofort zum Arzt.",
+  "heard": "Ist da drin was kaputt? Mutti rennt sofort zum Arzt."
+ },
+ {
+  "scene": "g3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Gute Nachricht aus Britannien: sehr häufig, meist kein Problem.",
+  "heard": "Gute Nachricht aus Britannien, sehr häufig, meist kein Problem."
+ },
+ {
+  "scene": "g3-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Und hängen blieben immer Lieder, die man schon kannte.",
+  "heard": "Und hängen Bieben, immer Lieder, die man schon kannte."
+ },
+ {
+  "scene": "g4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Laut Tagebüchern blieb ein Lied selten länger als einen Tag.",
+  "heard": "Laut Tagebüchern blieb ein Lied selten länger als einen Tag."
+ },
+ {
+  "scene": "g4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Super! Nur ist Motis Feier in genau einem Tag.",
+  "heard": "Super. Nur ist Motis Feier in genau einem Tag."
+ },
+ {
+  "scene": "p1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Plan eins: das Lied zu Ende singen. Dann muss es gehen.",
+  "heard": "Plan 1, das Lied zu Ende singen. Dann muss es gehen."
+ },
+ {
+  "scene": "p1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er singt sorgfältig. Strophe, Refrain, Strophe, Riesenrefrain.",
+  "heard": "Er singt sorgfältig. Strophe, Refrain, Strophe, Riesenrefrain."
+ },
+ {
+  "scene": "p1-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Nur noch eine Zeile. Die Freiheit ist ganz nah.",
+  "heard": "Nur noch eine Zeit. Die Freiheit ist ganz nah."
+ },
+ {
+  "scene": "p2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Da drückt sein Schatten auf Zurück.",
+  "heard": "Da drückt sein Schattenauf zurück."
+ },
+ {
+  "scene": "p2-2",
+  "lang": "de",
+  "score": 0.82,
+  "script": "Dubi-du. Alles von vorn.",
+  "heard": "Doobie Doo, alles von vorn."
+ },
+ {
+  "scene": "p2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti versucht es dreimal. Der Schatten ist einfach schneller.",
+  "heard": "Moti versucht es dreimal. Der Schatten ist einfach schneller."
+ },
+ {
+  "scene": "p2b-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Moti bietet einen Handel an: ein Keks für eine Stunde Ruhe.",
+  "heard": "Moti bietet einen Handel an. Ein Keks für eine Stunde hohe."
+ },
+ {
+  "scene": "p2b-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der Schatten nimmt den Keks. Sehr höflich.",
+  "heard": "Der Schatten nimmt den Keks. Sehr höflich."
+ },
+ {
+  "scene": "p2b-3",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Und startet das Lied erneut, mit vollem Mund.",
+  "heard": "und starte das Lied erneut mit vollem Mund."
+ },
+ {
+  "scene": "p3-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Plan zwei: rauswaschen. Eine lange, kalte Dusche.",
+  "heard": "Plan zwei, rauslaschen, eine lange kalte Dusche."
+ },
+ {
+  "scene": "p3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Leider hat das Bad eine hervorragende Akustik.",
+  "heard": "Leider hat das Bad eine hervorragende Akustik."
+ },
+ {
+  "scene": "p3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Jetzt hat der Schuh ein Echo. Schuh, Schuh, Schuh.",
+  "heard": "Jetzt hat der Schuh ein Echo. Schuh, Schuh, Schuh."
+ },
+ {
+  "scene": "p4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Plan drei: davonlaufen.",
+  "heard": "Plan 3 davonlaufen."
+ },
+ {
+  "scene": "p4-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Er rennt durch den Park, bis die Beine aufgeben.",
+  "heard": "Ihr rennt durch den Park, bis die Beine aufgeben."
+ },
+ {
+  "scene": "p4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Lied hat keine Beine. Es kommt trotzdem mit.",
+  "heard": "Das Lied hat keine Beine, es kommt trotzdem mit."
+ },
+ {
+  "scene": "p5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Plan vier: ein Lied mit einem Lied vertreiben.",
+  "heard": "Plan 4. Ein Lied mit einem Lied vertreiben."
+ },
+ {
+  "scene": "p5-2",
+  "lang": "de",
+  "score": 0.9,
+  "script": "Mia leiht ihm ihre Kopfhörer. Starkes Zeug. Polka.",
+  "heard": "Mir leid ihm ihre Kopfhörer. Starkes Zeug, Polker."
+ },
+ {
+  "scene": "p5b-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Es klappt! Der Schuh ist ganze sechs Sekunden weg.",
+  "heard": "Es klappt. Der Schuh ist ganz zu sechs Sekunden weg."
+ },
+ {
+  "scene": "p5b-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann marschiert er zurück, jetzt mit Akkordeon.",
+  "heard": "Dann marschiert er zurück, jetzt mit Akkordeon."
+ },
+ {
+  "scene": "n1-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Elf Uhr nachts. Moti hat keine Rede, nur Schuh.",
+  "heard": "11 Uhr nachts. Mutti hat keine Rede, nur Schuh."
+ },
+ {
+  "scene": "n1-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Plan fünf ist sanft: dasselbe Lied ohne Worte, als Schlaflied.",
+  "heard": "Ah, Plan! Fünf ist sanft, Dasselbe Lied ohne Worte als Schlaflied."
+ },
+ {
+  "scene": "n1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ohne Text kein Problem. Oder?",
+  "heard": "Ohne Text kein Problem, oder?"
+ },
+ {
+  "scene": "n2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ein Schlaflabor in den USA hat fast genau das getestet.",
+  "heard": "Ein Schlaflabor in den USA hat fast genau das getestet."
+ },
+ {
+  "scene": "n2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Fünfzig junge Leute hörten vor dem Schlafen drei Popsongs.",
+  "heard": "50 junge Leute hörten vor dem Schlafen drei Pop -Songs."
+ },
+ {
+  "scene": "n2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Manche im Original. Andere ohne jeden Gesang.",
+  "heard": "Manche im Original, andere ohne jeden Gesang."
+ },
+ {
+  "scene": "n3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Ohne Text gab es mehr Ohrwürmer, nicht weniger.",
+  "heard": "Ohne Text gab es mehr Ohrwürmer, nicht weniger."
+ },
+ {
+  "scene": "n3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Und wer einen erwischte, schlief schlechter ein.",
+  "heard": "Und wer einen erwischte, schlief schlechter ein."
+ },
+ {
+  "scene": "n3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Außerdem wachte man nachts öfter auf.",
+  "heard": "Außerdem wachte man nachts öfter auf."
+ },
+ {
+  "scene": "n4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti macht das Schlaflied aus. Zu spät.",
+  "heard": "Moti macht das Schlaflied aus zu spät."
+ },
+ {
+  "scene": "n4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Jetzt hat der Wurm auch eine Kuschelfassung.",
+  "heard": "Jetzt hat der Wurm auch eine Kuschelfassung."
+ },
+ {
+  "scene": "n4-3",
+  "lang": "de",
+  "score": 0.86,
+  "script": "Mitternacht. Ein Uhr. Zwei Uhr. Schuh Uhr.",
+  "heard": "Mitternacht, ein Uhr, zwei Uhr,"
+ },
+ {
+  "scene": "n5-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Endlich nickt er ein und träumt von der Feier.",
+  "heard": "Endlich nickt er ein und träumt von der Feier."
+ },
+ {
+  "scene": "n5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Oma ist ein riesiger lila Schuh und will ihre Rede.",
+  "heard": "Oma ist ein riesiger Lilaschuh und will ihre Rede."
+ },
+ {
+  "scene": "n5-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Moti wacht mit einem Schrei auf. Es ist drei Uhr.",
+  "heard": "Moti wacht mit einem Schrei auf. Es ist drei Uhr."
+ },
+ {
+  "scene": "n6-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er hockt in der Küche, völlig geschlagen.",
+  "heard": "Er hockt in der Küche völlig geschlagen."
+ },
+ {
+  "scene": "n6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sein Schatten erlebt die beste Nacht seines Lebens.",
+  "heard": "Sein Schatten erlebt die beste Nacht seines Lebens."
+ },
+ {
+  "scene": "k1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Morgens findet Mia ihn schlafend vor dem Laden.",
+  "heard": "Morgens findet Mia ihn schlafend vor dem Laden."
+ },
+ {
+  "scene": "k1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Sie hat einen Tipp direkt aus der Forschung: Kaugummi.",
+  "heard": "Sie hat einen Tipp direkt aus der Forschung. Kaugummi."
+ },
+ {
+  "scene": "k1-3",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Moti hält das für einen Witz. Ist es nicht.",
+  "heard": "Moji hält das für einen Witz, ist es nicht."
+ },
+ {
+  "scene": "k2-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Läuft ein Lied im Kopf, singt ein Teil von dir heimlich mit.",
+  "heard": "Läuft ein Lied im Kopf Sinkt ein Teil von dir heimlich mit"
+ },
+ {
+  "scene": "k2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Vermutlich plant dein Sprechapparat die Melodie heimlich mit.",
+  "heard": "Vermutlich plant dein Sprechapparat die Melodie heimlich mit."
+ },
+ {
+  "scene": "k2-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Gib den Muskeln was anderes zu tun, und der Sänger stockt.",
+  "heard": "liebt den Muskeln was anderes zu tun und der Sänger stockt."
+ },
+ {
+  "scene": "k2-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Etwas Langweiliges, Ständiges. Kauen, kauen, kauen.",
+  "heard": "etwas langweiliges, ständiges Kauen, Kauen, Kauen."
+ },
+ {
+  "scene": "k3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In Versuchen hörten Leute Ohrwurmlieder und kauten dann.",
+  "heard": "In Versuchen hörten Leute Ohrwurm -Lieder und kauten dann."
+ },
+ {
+  "scene": "k3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Wer kaute, hatte das Lied seltener im Kopf.",
+  "heard": "Wer kaute, hatte das Lied seltener im Kopf."
+ },
+ {
+  "scene": "k3-3",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Mit dem Finger klopfen half weniger. Der Kiefer zählt wohl.",
+  "heard": "Mit den Fingerklopfen halb weniger. Der Kiefer zählt wohl."
+ },
+ {
+  "scene": "k4-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Moti kaut. Und das Lied wird leiser.",
+  "heard": "Moti kaut und das Lied wird leise."
+ },
+ {
+  "scene": "k4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nicht ganz aus. Nur weiter weg.",
+  "heard": "nicht ganz aus, nur weiter weg."
+ },
+ {
+  "scene": "k4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Liebe Oma! Die Wörter sind wieder da!",
+  "heard": "Liebe Oma, die Wörter sind wieder da."
+ },
+ {
+  "scene": "k5-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Er will alles sauber abschreiben und greift nach Kaugummi.",
+  "heard": "Er wird alles sauber abschreiben und greift nach Kaugummi."
+ },
+ {
+  "scene": "k5-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Packung ist leer. Sein Schatten macht eine Riesenblase.",
+  "heard": "Die Packung ist leer. Sein Schatten macht eine Riesenblase."
+ },
+ {
+  "scene": "k5-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Blase platzt. Der Schuh ist zurück.",
+  "heard": "Die Blase platzt, der Schuh ist zurück."
+ },
+ {
+  "scene": "w1-1",
+  "lang": "de",
+  "score": 0.95,
+  "script": "Jetzt reicht es Moti. Das ist Krieg.",
+  "heard": "Jetzt reicht es Mutti. Das ist Krieg."
+ },
+ {
+  "scene": "w1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er hält sich die Ohren zu, brüllt und verbannt alle Schuhe.",
+  "heard": "Er hält sich die Ohren zu, brüllt und verbannt alle Schuhe."
+ },
+ {
+  "scene": "w2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Doch je fester er drückt, desto größer wirkt der Wurm.",
+  "heard": "Doch je fester er drückt, desto größer wirkt der Wurm."
+ },
+ {
+  "scene": "w2-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Um zu prüfen, ob es weg ist, muss er daran denken. Oh.",
+  "heard": "Um zu prüfen, ob es weg ist, muss er daran denken. Oh!"
+ },
+ {
+  "scene": "w2-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "In der britischen Studie half Kämpfen weniger als Zulassen.",
+  "heard": "In der britischen Studie half Kämpfen weniger als Zulassen."
+ },
+ {
+  "scene": "w2-4",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Der bessere Plan sieht also sehr nach Aufgeben aus.",
+  "heard": "Der bessere Plan sieht also sehr nach aufgeben aus."
+ },
+ {
+  "scene": "w3-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Moti atmet aus und lässt das Lied laufen.",
+  "heard": "Mutti atmet aus und lässt das Lied laufen."
+ },
+ {
+  "scene": "w3-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Es ist noch da. Aber es schreit nicht mehr.",
+  "heard": "Es ist doch da, aber es schreit nicht mehr."
+ },
+ {
+  "scene": "w4-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Nur ein Problem: Die Rede will nicht in seinen Kopf.",
+  "heard": "Nur ein Problem, die Rede will nicht in seinem Kopf."
+ },
+ {
+  "scene": "w4-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er liest. Sein Schatten pustet. Weg sind die Wörter.",
+  "heard": "Er liest, sein Schatten pustet, weg sind die Wörter."
+ },
+ {
+  "scene": "w4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das alberne Lied dagegen vergisst kein einziges Du.",
+  "heard": "Das alberne Lied dagegen vergisst kein einziges Du."
+ },
+ {
+  "scene": "f1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Fünf Uhr. Zeit für die Feier.",
+  "heard": "5 Uhr. Zeit für die Feier."
+ },
+ {
+  "scene": "f1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er hat eine saubere Karte und einen Untermieter im Kopf.",
+  "heard": "Er hat eine saubere Karte und einen Untermieter im Kopf."
+ },
+ {
+  "scene": "f1-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Links, rechts, er läuft genau im Takt hin.",
+  "heard": "Links, rechts, er läuft genau im Takt hin."
+ },
+ {
+  "scene": "f2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Oma sitzt in der Mitte, mit Torte und ganzer Familie.",
+  "heard": "Oma sitzt in der Mitte mit Torte und ganzer Familie."
+ },
+ {
+  "scene": "f2b-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Alle werden still. Moti steht auf.",
+  "heard": "Alle werden still. Moti steht auf."
+ },
+ {
+  "scene": "f3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Liebe Oma, sagt er. Und dann: nichts.",
+  "heard": "Liebe Oma, sagt er, und dann nichts."
+ },
+ {
+  "scene": "f3-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Die Karte verschwimmt. Opa hustet. Eine Kerze tropft.",
+  "heard": "Die Karte verschwimmt, Opa hustet, eine Kerze tropft."
+ },
+ {
+  "scene": "f3-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Das Einzige, was noch drin ist, ist ein Schuh.",
+  "heard": "Das einzige, was noch drin ist, ist ein Schuh."
+ },
+ {
+  "scene": "f4-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Da beginnt sein Schatten ganz leise zu summen.",
+  "heard": "Da beginnt sein Schatten ganz leise zu summen."
+ },
+ {
+  "scene": "f4-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Moti funkelt ihn an. Dann hört er: fester Takt, kurze Zeilen.",
+  "heard": "Mochi funkelt ihn an, dann hört er, fester Takt, kurze Zeilen."
+ },
+ {
+  "scene": "f4-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Platz für Wörter. Er kämpft nicht mehr und setzt Oma hinein.",
+  "heard": "Platz für Wörter. Er kämpft nicht mehr und setzt Oma hinein."
+ },
+ {
+  "scene": "f5-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Dubi-du, du Oma mein, bäckst die besten Kuchen fein.",
+  "heard": "Du wie du, du oma mein, Bäckst die besten Kuchen fein."
+ },
+ {
+  "scene": "f5-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Mein Knie geflickt, der Eintopf brennt dazu,",
+  "heard": "Mein Knie gepflickt, der Eintopf brennt dazu."
+ },
+ {
+  "scene": "f5-3",
+  "lang": "de",
+  "score": 1.0,
+  "script": "doch nie lachst du bei meinem Schuh.",
+  "heard": "Doch nie lachst du bei meinem Schuh."
+ },
+ {
+  "scene": "f5b-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Er singt die ganze Karte, Strophe um Strophe, ohne Fehler.",
+  "heard": "Er singt die ganze Karte Strophe um Strophe, ohne Fehler."
+ },
+ {
+  "scene": "f5b-2",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Sein Schatten schlägt mit dem Löffel den Takt. Endlich nützlich.",
+  "heard": "Sein Schappen schlägt mit dem Löffel den Takt. Endlich nützlich."
+ },
+ {
+  "scene": "f6-1",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Oma wischt sich die Augen. Dann will sie es noch mal.",
+  "heard": "Oma erwischt sich die Augen, dann will sie es nochmal."
+ },
+ {
+  "scene": "f6-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Opa klatscht völlig daneben. Egal.",
+  "heard": "Opa klatscht völlig daneben. Egal."
+ },
+ {
+  "scene": "e1-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Am nächsten Morgen: Stille. Herrliche Stille.",
+  "heard": "Am nächsten Morgen Stille, herrliche Stille."
+ },
+ {
+  "scene": "e1-2",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Kein Takt, keine Zeile, kein einziger Schuh.",
+  "heard": "Kein Takt, keine Zeile, kein einziger Schuh."
+ },
+ {
+  "scene": "e2-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Dann hört er etwas aus der Küche.",
+  "heard": "Dann hört er etwas aus der Küche."
+ },
+ {
+  "scene": "e2-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Oma spült ab. Dubi-du, der lila Schuh.",
+  "heard": "Oma spült ab. Dubidou, der lila Schuh."
+ },
+ {
+  "scene": "e2b-1",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Opa pfeift es. Mia summt es. Sogar der Hund.",
+  "heard": "Opa pfeift es, mir summt es, sogar der Hund."
+ },
+ {
+  "scene": "e2b-2",
+  "lang": "de",
+  "score": 0.98,
+  "script": "Moti hat einen Ohrwurm gegen eine tolle Rede getauscht.",
+  "heard": "Moji hat einen Ohrwurm gegen eine tolle Rede getauscht."
+ },
+ {
+  "scene": "e3-1",
+  "lang": "de",
+  "score": 1.0,
+  "script": "Nachts klingelt es. Oma: Wie schaltet man das ab?",
+  "heard": "Nachts klingelt es. Oma, wie schaltet man das ab?"
+ },
+ {
+  "scene": "e3-2",
+  "lang": "de",
+  "score": 0.97,
+  "script": "Kau Kaugummi, sagt Moti. Und versteck ihn vor deinem Schatten.",
+  "heard": "Kau Kau Gummi, sagt Mutti und versteck ihn vor deinem Schatten."
+ },
+ {
+  "scene": "out-1",
+  "lang": "de",
+  "score": 0.96,
+  "script": "Zieht ein Lied in deinen Kopf ein, erklär ihm nicht den Krieg.",
+  "heard": "Zieh dein Lied in deinem Kopf ein, erklär ihm nicht den Krieg."
+ },
+ {
+  "scene": "out-2",
+  "lang": "de",
+  "score": 0.99,
+  "script": "Lass es laufen oder kau Kaugummi. Und welches Lied ist deins?",
+  "heard": "Lass es laufen oder kauf Kaugummi. Und welches Lied ist deins?"
+ }
+]
