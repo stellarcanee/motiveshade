@@ -2,7 +2,8 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {kf, lerp} from '../anim';
 import {Character} from '../Character';
-import {useScene} from '../ctx';
+import {SceneCtx, useScene} from '../ctx';
+import {Story} from './Story';
 import {Icon} from '../icons';
 import {BG, Bg, COL, fit, Pill, Source, Text, textW} from '../ui';
 import {actPose} from './MotiScene';
@@ -159,6 +160,12 @@ export const Brain: React.FC = () => {
 
 /** YouTube cover, 1280 x 720. ep.thumb: text, pose, icon, bg */
 export const Thumb: React.FC<{ep: any; lang: 'en' | 'de'}> = ({ep, lang}) => {
+  if (ep.thumb.scene) {   // a drawn moment of this episode instead of the standard cover
+    const th = ep.thumb, side = th.side ?? 'left', big = fit(typeof th.text === 'object' ? th.text[lang] : th.text ?? '', 560, 150, 3), at = th.time ?? 1.2;
+    const s = {id: 'thumb', type: 'story', lines: [{en: '', de: '', tr: ''}], ...th.scene, word: undefined, source: undefined}, p = {id: 'thumb', frames: 150, warp: null, lines: [{id: 'thumb-1', start: 0, dur: 5}]};
+    return <AbsoluteFill><SceneCtx.Provider value={{s, p, lang, seed: 0}}><Story still={at} /></SceneCtx.Provider>
+      <AbsoluteFill><svg width={1280} height={720}><g fontFamily="PoppinsB" fontSize={big.size} fill={th.color ?? '#FFD66B'} textAnchor={side === 'left' ? 'start' : 'end'}>{th.text && big.lines.map((l: string, i: number) => <text key={i} x={side === 'left' ? 50 : 1230} y={Math.max(big.lines.length * big.size * 0.525 + 34, Math.min(690 - big.lines.length * big.size * 0.525, (th.y ?? 0.3) * 720)) + (i - (big.lines.length - 1) / 2) * big.size * 1.05 + big.size * 0.35} stroke="#1B1030" strokeWidth={26} paintOrder="stroke" strokeLinejoin="round">{l}</text>)}</g></svg></AbsoluteFill></AbsoluteFill>;
+  }
   const th = ep.thumb, c = BG[th.bg] ?? BG.plum, f = fit(typeof th.text === 'object' ? th.text[lang] : th.text, 640, 150, 3), p = actPose(0.6, [{at: 0, pose: th.pose ?? 'surprised'}], 1);
   return <Svg W={1280} H={720} bg={th.bg ?? 'plum'}>
     <g transform="translate(1090 905) scale(1.42)"><Character pose={p} shade={c.b} id="ts" /></g>

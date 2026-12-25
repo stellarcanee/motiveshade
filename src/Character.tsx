@@ -33,10 +33,23 @@ export const mix = (a: Pose, b: Pose, k: number): Pose => {
   return o;
 };
 
-const C = {
+const BASE = {
   skin: '#D98E63', skinD: '#B96D4A', hair: '#2A1B3D', hairL: '#4A3266',
   knit: '#F4B63F', knitD: '#D98F1F', rib: '#E5A02C', pants: '#33366B', pantsD: '#262852',
   shoe: '#F6EBDD', sole: '#E4572E', white: '#FFFAF0', ink: '#23152F', mouth: '#6B1D34', tongue: '#EE7674',
+};
+
+/** Another person in the same drawing style. */
+export type Look = {colors?: Partial<typeof BASE>; hair?: 'tuft' | 'long' | 'bun' | 'curly' | 'bald' | 'spiky'; glasses?: boolean; beard?: string; k?: number};
+export const LOOKS: Record<string, Look> = {
+  moti: {},
+  mia: {hair: 'long', colors: {skin: '#8C5A3C', skinD: '#6F4229', hair: '#1E1424', hairL: '#3D2A4A', knit: '#F0623A', knitD: '#C24421', rib: '#D9522D', pants: '#2E8A70', pantsD: '#22705A', sole: '#33366B'}},
+  ben: {hair: 'curly', colors: {skin: '#F0BE98', skinD: '#D99C74', hair: '#B5532A', hairL: '#D97845', knit: '#5CB0A6', knitD: '#3A857C', rib: '#4A9A90', pants: '#7A4A5C', pantsD: '#5E3646', sole: '#F4B63F'}},
+  opa: {hair: 'bald', glasses: true, beard: '#E9E4F0', colors: {skin: '#EDB88F', skinD: '#D0946C', hair: '#D8D2E2', hairL: '#FFFFFF', knit: '#7A6FA5', knitD: '#574D80', rib: '#675C93', pants: '#5B4A3E', pantsD: '#463830', sole: '#8A5238'}},
+  oma: {hair: 'bun', glasses: true, colors: {skin: '#C98A64', skinD: '#A96A48', hair: '#C9C2D6', hairL: '#EFEAF6', knit: '#CB92A4', knitD: '#A3657A', rib: '#B77A8E', pants: '#33366B', pantsD: '#262852', sole: '#CB92A4'}},
+  doc: {hair: 'spiky', glasses: true, colors: {skin: '#A86F48', skinD: '#8A5535', hair: '#23152F', hairL: '#4A3266', knit: '#F4F1EA', knitD: '#C9CFD6', rib: '#DEDCD6', pants: '#5CA39B', pantsD: '#47857E', sole: '#5CA39B'}},
+  kid: {k: 0.62, hair: 'spiky', colors: {skin: '#F0BE98', skinD: '#D99C74', hair: '#D9A24A', hairL: '#FFD66B', knit: '#6FBBD3', knitD: '#4893AC', rib: '#5AA7C0', pants: '#E4572E', pantsD: '#B93E1C'}},
+  boss: {hair: 'bun', colors: {skin: '#5E3B2A', skinD: '#47291C', hair: '#171019', hairL: '#3A2A3E', knit: '#33366B', knitD: '#23264F', rib: '#2B2E5C', pants: '#23152F', pantsD: '#190E22', sole: '#FFD66B'}},
 };
 
 const elbow = (sx: number, sy: number, hx: number, hy: number, side: number, L: number) => {
@@ -68,8 +81,9 @@ const HandShape: React.FC<{kind: Hand; skin: string; dark: string; flip: number}
 };
 
 /** `shade` draws the same body as one flat silhouette, so the shadow always matches the rig. */
-export const Character: React.FC<{pose: Pose; shade?: string; id?: string; heldL?: React.ReactNode; heldR?: React.ReactNode; prop?: React.ReactNode; children?: React.ReactNode}> =
-({pose: p, shade, id = 'm', heldL, heldR, prop, children}) => {
+export const Character: React.FC<{pose: Pose; shade?: string; id?: string; heldL?: React.ReactNode; heldR?: React.ReactNode; prop?: React.ReactNode; look?: Look; children?: React.ReactNode}> =
+({pose: p, shade, id = 'm', heldL, heldR, prop, look = {}, children}) => {
+  const C = {...BASE, ...look.colors}, hair = look.hair ?? 'tuft';
   const c = shade ? (Object.fromEntries(Object.keys(C).map((k) => [k, shade])) as typeof C) : C;
   const real = !shade;
   const Arm = ({s}: {s: -1 | 1}) => {
@@ -138,10 +152,14 @@ export const Character: React.FC<{pose: Pose; shade?: string; id?: string; heldL
             <path key={`${x}${y}`} d={`M${x + (r % 2) * 18},${y} l8,10 l8,-10`} stroke={C.rib} strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={0.75} />)))}
         </g>}
         <g transform={`translate(${p.headX} ${p.headY}) rotate(${p.head} 0 -400)`}>
-          <path d="M-122,-500 Q-150,-640 -30,-664 Q100,-680 128,-570 Q138,-500 112,-462 L-104,-452 Z" fill={c.hair} />
-          <g transform={`rotate(${p.hair} 10 -650)`}>
+          {hair === 'long' && <path d="M-124,-540 Q-176,-420 -146,-330 Q-60,-360 0,-356 Q60,-360 146,-330 Q176,-420 124,-540 Z" fill={c.hair} />}
+          {hair === 'bun' && <circle cx={8} cy={-690} r={50} fill={c.hair} />}
+          {hair === 'curly' && [[-108, -560], [-92, -620], [-44, -664], [14, -676], [70, -654], [110, -606], [124, -548]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={42} fill={c.hair} />)}
+          {hair === 'spiky' && <path d="M-122,-560 L-128,-668 L-72,-634 L-46,-712 L-4,-650 L42,-716 L62,-644 L126,-672 L122,-560 Z" fill={c.hair} />}
+          {hair !== 'bald' && <path d="M-122,-500 Q-150,-640 -30,-664 Q100,-680 128,-570 Q138,-500 112,-462 L-104,-452 Z" fill={c.hair} />}
+          {hair === 'tuft' && <g transform={`rotate(${p.hair} 10 -650)`}>
             <path d="M-26,-640 Q-34,-706 14,-722 Q62,-732 66,-696 Q64,-672 40,-680 Q24,-684 30,-640 Z" fill={c.hair} />
-          </g>
+          </g>}
           <ellipse cx={-114} cy={-500} rx={20} ry={27} fill={c.skin} /><ellipse cx={114} cy={-500} rx={20} ry={27} fill={c.skinD} />
           {real && <clipPath id={`${id}h`}><path d="M-112,-520 Q-112,-630 0,-630 Q112,-630 112,-520 Q112,-398 0,-398 Q-112,-398 -112,-520 Z" /></clipPath>}
           <path d="M-112,-520 Q-112,-630 0,-630 Q112,-630 112,-520 Q112,-398 0,-398 Q-112,-398 -112,-520 Z" fill={c.skin} />
@@ -163,8 +181,11 @@ export const Character: React.FC<{pose: Pose; shade?: string; id?: string; heldL
               </> : <path d={`M${-p.mw},0 Q0,${p.mc * 2} ${p.mw},0`} stroke={C.ink} strokeWidth={7} strokeLinecap="round" fill="none" />}
             </g>
           </>}
-          <path d="M-118,-520 Q-128,-650 6,-652 Q122,-650 120,-532 Q104,-590 58,-604 Q-40,-560 -96,-590 Q-112,-566 -118,-520 Z" fill={c.hair} />
-          {real && <path d="M-60,-618 Q-10,-600 40,-622" stroke={C.hairL} strokeWidth={8} strokeLinecap="round" fill="none" />}
+          {hair === 'bald' ? <path d="M-118,-470 Q-132,-560 -104,-590 Q-112,-540 -106,-476 Z M118,-470 Q132,-560 104,-590 Q112,-540 106,-476 Z" fill={c.hair} />
+            : <path d="M-118,-520 Q-128,-650 6,-652 Q122,-650 120,-532 Q104,-590 58,-604 Q-40,-560 -96,-590 Q-112,-566 -118,-520 Z" fill={c.hair} />}
+          {real && look.beard && <path d="M-108,-476 Q-104,-372 0,-364 Q104,-372 108,-476 Q80,-428 34,-440 Q0,-466 -34,-440 Q-80,-428 -108,-476 Z M-34,-416 Q0,-398 34,-416 Q0,-430 -34,-416 Z" fillRule="evenodd" fill={look.beard} />}
+          {real && look.glasses && <g fill="none" stroke={C.ink} strokeWidth={7}><circle cx={-42} cy={-512} r={38} /><circle cx={42} cy={-512} r={38} /><path d="M-6,-516 H6" /></g>}
+          {real && hair !== 'bald' && <path d="M-60,-618 Q-10,-600 40,-622" stroke={C.hairL} strokeWidth={8} strokeLinecap="round" fill="none" />}
           {children}
         </g>
         <path d="M-52,-398 Q0,-374 52,-398" stroke={c.knitD} strokeWidth={30} strokeLinecap="round" fill="none" />

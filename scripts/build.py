@@ -146,6 +146,17 @@ def cues(s, sp):
     if "sfx" in s:
         for c in s["sfx"]: yield (real(sp["warp"], c["at"]) if "at" in c else L[c.get("on", 0)]["start"] + c.get("add", 0)), c["s"]
         return
+    if s["type"] == "story":   # quiet by default: a sound only where something happens
+        if s.get("enter", "cut") != "cut": yield -.18, "whoosh"
+        when = lambda x: L[min(x.get("on", 0), len(L) - 1)]["start"] + x.get("add", 0)
+        ev = [(when(x["from"]), "pop") for x in s.get("things", []) if x.get("from")] + [(when(x), "pop") for x in s.get("say", [])]
+        ev += [(when(a), {"drop": "thud", "bounce": "boing", "gone": "down", "spin": "servo"}[a["do"]]) for x in s.get("things", []) for a in x.get("acts", []) if a.get("do") in ("drop", "bounce", "gone", "spin")]
+        ev += [(when(a), {"fall": "down", "hop": "boing", "jump": "boing", "shrink": "down"}[a["do"]]) for x in s.get("cast", []) for a in x.get("acts", [])[1:] if a.get("do") in ("fall", "hop", "jump", "shrink")]
+        ev += [(when(f), {"burst": "ding", "quake": "thud", "shock": "ding"}[f["kind"]]) for f in s.get("fx", []) if f["kind"] in ("burst", "quake", "shock")]
+        last = -9
+        for t, n in sorted(ev):
+            if t - last > .45: yield t, n; last = t
+        return
     yield 0, "whoosh"
     base = AUTO.get(s["type"])
     if base:

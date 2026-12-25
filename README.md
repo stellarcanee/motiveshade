@@ -15,6 +15,10 @@ Konuyu yaz, onay ver, videoyu indir. Uzun video ve Short, İngilizce ve Almanca.
 | `ses` | Ses ve videolar yeniden üretilir |
 | `video` | Yalnızca videolar yeniden çizilir |
 
+Açıklamaya kendinden bir cümle yaz (başından geçen bir olay ya da fikrin). Bölüm onun etrafında kurulur ve kanalı benzerlerinden ayırır.
+
+Her bölümde denetlenenler: tek bir hikâye, her cümlede görünen bir olay, en az 6 mekân, en fazla 4 araştırma, son 3 bölümden farklı açılış, son ve gölge rolü, bölüme özel kapak. Taslak sana gelmeden önce bir de eleştirmen turundan geçer.
+
 Hataları sen takip etmezsin:
 - Metin kısaysa ya da denetimden geçmezse Claude kendisi düzeltir; sana yalnızca geçen taslak onaya gelir.
 - Kullanım sınırı dolarsa ya da Kaggle, GitHub takılırsa `Bekçi` yaklaşık saatte bir bakar ve işi sürdürür.
@@ -39,3 +43,5 @@ Hazır yazılmış bir bölümü üretmek için başlığa klasör adını yaz: 
 Settings → Secrets and variables → Actions
 - **Secrets:** `CLAUDE_CODE_OAUTH_TOKEN`, `KAGGLE_API_TOKEN`
 - **Variables:** `KAGGLE_KULLANICI`; isteğe bağlı `SES_VERISI` (varsayılan `stellarcane-voice`) ve `CLAUDE_MODEL`
+
+Nesne çizimleri: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), Microsoft, MIT lisansı.

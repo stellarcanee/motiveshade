@@ -27,5 +27,11 @@ for (const lang of only ? [only] : plan.langs) for (const o of plan.outputs) {
   }
   console.log(`✓ ${o.id} ${lang}: ${files.length} resim`);
 }
+// the cover, big and at the size it has in a phone list
+if (JSON.parse(readFileSync(`public/episodes/${ep}/video.json`, 'utf8')).thumb) for (const lang of only ? [only] : plan.langs) {
+  const inputProps = {episode: ep, out: 'thumb', lang}, composition = await selectComposition({serveUrl, id: 'Thumb', inputProps, puppeteerInstance});
+  await renderStill({serveUrl, composition, inputProps, output: `out/resimler/kapak-${lang}.png`, puppeteerInstance});
+  execFileSync('ffmpeg', ['-nostdin', '-y', '-loglevel', 'error', '-i', `out/resimler/kapak-${lang}.png`, '-filter_complex', '[0]split[a][b];[a]scale=960:-1,pad=1180:540:0:0[c];[b]scale=168:-1[d];[c][d]overlay=988:20', '-frames:v', '1', `out/resimler/ozet-kapak-${lang}-1.jpg`]);
+}
 await puppeteerInstance.close({silent: true}).catch(() => {});
 process.exit(0);

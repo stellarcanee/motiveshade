@@ -2,15 +2,18 @@
 
 Channel: the hidden reason behind everyday things. English main language, German second. General audience (never "made for kids"). Faceless 2D animation; narration is the owner's cloned voice (Chatterbox on Kaggle). The owner, Sirac, reads Turkish: every line carries `tr` and he approves the Turkish before anything is produced. Talk to him in short, plain Turkish.
 
-**Signature:** Moti lives the question. His **shadow** knows the hidden reason. The shadow must do something in every episode, and the ending pays it off.
+**Signature:** Moti lives the question. His **shadow** has a will of its own. It must do something that changes the story in every episode, but its part changes: helper, trickster, wrong, rival, scared, teacher, thief, late. Never end again on "the shadow knew it all along".
 
 ## Format
 - Every episode is one long video of 8:20 to 10 minutes (about 110 to 140 lines, 45 to 60 scenes) plus 2 or 3 Shorts cut from it. The checker refuses less than 8 minutes. Length comes from story, never from padding or repetition.
 - Shorts: 30 to 75 s, `shorts: [{id, title, scenes}]`, made only of scenes of the same episode. Plan them while outlining: each needs its own small question, hook in the first second, answer inside, payoff at the end, and must make sense without the rest. Two Shorts share at most one scene.
-- Long story in 5 to 7 chapters. Each chapter answers one question and opens the next. A new surprise at least every 45 seconds. The answer to the title question comes in the first third; the rest makes it bigger.
+- **One story, not a list of studies.** Moti wants something concrete today, something stops him, it gets worse, he turns it around. Facts are the tools he finds on the way. At most four studies on screen (`source`), never two different ones in a row. Test: tell the episode without any study. If nothing is left, it is not a story yet.
+- Something visible happens in every sentence. Three moments must show somebody doing something you would describe to a friend. New trouble or a surprise at least every 30 seconds, a joke at least every 45.
+- The title question is answered in the first third; the rest raises the stakes.
 - `"long": false` makes a stand-alone Short.
-- Story: an action the viewer can try (first 3 s) → question → mechanism → experiment → twist → try it yourself → payoff → next question.
-- Every episode needs at least four `custom` scenes drawn only for it, spread over the whole video (`src/scenes/<topic>/`, register in `src/scenes/index.ts`). The opening should be custom.
+- Top-level `story`: `{want, problem, stakes, turn}` (one English sentence each), `opening` (action, disaster, dare, lie, chase, silence, wrong-answer), `ending` (win, fail, twist, trade, open, role-swap), `shadow` (helper, trickster, wrong, rival, scared, teacher, thief, late). `opening`, `ending` and `shadow` must differ from the last three episodes. This is also what keeps the channel clear of YouTube's rule against template content.
+- Every scene is `story` or `custom`. At most three data cards (`bars`, `fact`, `crowd`, `compare`, `brain`) per episode, plus the `outro`. The old `moti`, `question`, `focus` and `chain` scenes are no longer used.
+- At least three `custom` scenes, six different places and three different transitions. No staging twice.
 
 ## Writing
 - One idea per line, at most ~110 characters. Spoken language, no filler, no rhetorical templates repeated between episodes.
@@ -40,6 +43,27 @@ Any text on screen is `{"en": "...", "de": "..."}`. Every scene: `id`, `type`, `
 | `custom` | `component`, `seconds` (drawn length), every line has `at` (drawn second) |
 
 Poses: src/poses.ts. Icons: src/icons.tsx (add new ones there, 120×120 box, palette colours). Look at `ep00-katalog` for one example of each type.
+
+## Story scenes (`"type": "story"`)
+World units: feet at y = 960, Moti is 720 tall, visible x from 140 to 1780 at zoom 1. Keep what matters between y 280 and 1000. `ep00-sahneler` shows every place and most features.
+
+| field | meaning |
+|---|---|
+| `set` | livingroom bedroom bedroomnight kitchen bathroom classroom office lab cafe shop stage bus cave street streetnight park forest beach desert snow underwater space dream head plain (`head` = inside a mind) |
+| `enter` | transition into the scene: cut (default) wipe iris whip zoom blink. Use it at turns, not everywhere |
+| `cast` | `[{who, x, y?, wear: [object], behind?, acts: [{on, add, pose, do, x, look, hold, dur}]}]`. who: moti mia ben opa oma doc kid boss. `x` makes them walk. `look` -1 to 1. `hold` an object or null. The first act is the starting state |
+| `do` | jump hop shake dance nod no talk run sit lie fall float shrink sneak, "" stops |
+| `shadow` | "copy", "eyes", "none" or `{x, acts}` with its own acting. On the wall indoors, on the ground outdoors |
+| `things` | `[{n, id?, x, y?, size, r?, flip?, front?, mid?, from: {on, add}, acts: [{on, add, x, y, size, r, dur, do, to}]}]`. `n` = one of 1,300 objects (`node scripts/nesne.mjs word`). `size` = height. Stands on y (960); `mid` centres it. `from` = pops up then. do: shake spin float bounce beat swing drop wiggle gone. `to` turns it into another object |
+| `camera` | `[{at: [x, y] or a name, zoom}, {on, add, at, zoom, dur, cut}]`. zoom 1 wide, 1.6 face, 0.9 very wide. Shorts are framed automatically |
+| `say` | `[{who, on, add, dur, text: {en, de}, think?}]`, at most five words |
+| `fx` | `[{kind, on, add, dur, x, y, n?, count, size}]`: burst rain rise orbit (with object `n` or confetti), waves, shock, quake |
+| `word` | one big word: `{on, add, dur, text, x, y, size}` |
+| `source` | small print when a study is shown |
+
+Stage it like a film: wide to show the place, close for a face, a hard `cut` for a joke. Give people distance (about 380 units), keep the shadow visible, let things react to each other. Do not illustrate words with a floating object when somebody could do the thing. Every line needs an event with that `on`.
+
+**Cover:** `thumb: {text, side: left/right, y, time, scene: {set, cast, shadow, things, fx, camera}}`: one funny or worrying moment of this episode, big face, open eyes, at most three words that do not repeat the title. Never the same arrangement twice.
 
 ## Drawing custom scenes
 - Take time only from `useT()` (drawn seconds) and text language from `useScene().lang`. The engine stretches drawn time when a sentence is longer than planned, so never use the frame number directly.

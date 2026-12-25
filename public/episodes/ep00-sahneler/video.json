@@ -1,0 +1,1788 @@
+{
+ "id": "ep00-sahneler",
+ "episode": 0,
+ "title": {
+  "en": "Scene engine test",
+  "de": "Test der Szenen"
+ },
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "type": "story",
+   "set": "bedroomnight",
+   "music": "think",
+   "lines": [
+    {
+     "en": "Three in the morning. Tomorrow is Moti's big day.",
+     "de": "Drei Uhr nachts. Morgen ist Motis großer Tag.",
+     "tr": "Gece üç. Yarın Moti'nin büyük günü."
+    },
+    {
+     "en": "He needs to sleep. His head has other plans.",
+     "de": "Er muss schlafen. Sein Kopf hat andere Pläne.",
+     "tr": "Uyuması lazım. Kafasının başka planı var."
+    }
+   ],
+   "things": [
+    {
+     "n": "bed",
+     "x": 900,
+     "size": 620,
+     "y": 985
+    },
+    {
+     "n": "alarm-clock",
+     "x": 380,
+     "y": 975,
+     "size": 170,
+     "acts": [
+      {
+       "on": 0,
+       "add": 1.2,
+       "do": "wiggle"
+      }
+     ]
+    },
+    {
+     "n": "musical-note",
+     "x": 1180,
+     "y": 560,
+     "size": 150,
+     "mid": true,
+     "from": {
+      "on": 1,
+      "add": 1.2
+     },
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.2,
+       "do": "float"
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 1330,
+     "acts": [
+      {
+       "pose": "sleepy"
+      },
+      {
+       "on": 1,
+       "add": 1.3,
+       "pose": "unimpressed",
+       "look": -0.8
+      }
+     ]
+    }
+   ],
+   "shadow": "eyes",
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 1
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.7,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "story",
+   "set": "head",
+   "enter": "iris",
+   "music": "play",
+   "lines": [
+    {
+     "en": "One silly song is throwing a party in there.",
+     "de": "Ein albernes Lied feiert da drin eine Party.",
+     "tr": "Saçma bir şarkı orada parti veriyor."
+    },
+    {
+     "en": "Same line. Again. And again.",
+     "de": "Dieselbe Zeile. Immer. Und immer wieder.",
+     "tr": "Aynı dize. Bir daha. Bir daha."
+    }
+   ],
+   "cast": [
+    {
+     "who": "mia",
+     "x": 560,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": "dance"
+      }
+     ],
+     "wear": [
+      "sunglasses"
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 960,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": "dance"
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1330,
+     "acts": [
+      {
+       "pose": "wave",
+       "do": "jump"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "radio",
+     "x": 960,
+     "y": 560,
+     "size": 230,
+     "mid": true,
+     "acts": [
+      {
+       "on": 0,
+       "do": "beat"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-notes",
+     "on": 0,
+     "add": 0.2,
+     "x": 960,
+     "y": 250,
+     "size": 100
+    },
+    {
+     "kind": "rain",
+     "on": 1,
+     "count": 16
+    }
+   ],
+   "word": {
+    "on": 1,
+    "add": 0.3,
+    "text": {
+     "en": "AGAIN!",
+     "de": "NOCH MAL!"
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "whip",
+   "lines": [
+    {
+     "en": "Plan one: drown it out with water.",
+     "de": "Plan eins: mit Wasser runterspülen.",
+     "tr": "Birinci plan: suyla boğmak."
+    },
+    {
+     "en": "Now he is wet. And still humming.",
+     "de": "Jetzt ist er nass. Und summt noch immer.",
+     "tr": "Şimdi ıslandı. Hâlâ da mırıldanıyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 520,
+     "acts": [
+      {
+       "pose": "curious"
+      },
+      {
+       "on": 0,
+       "add": 0.3,
+       "x": 860,
+       "pose": "show",
+       "hold": "glass-of-milk"
+      },
+      {
+       "on": 1,
+       "pose": "wince",
+       "hold": null,
+       "do": "shake"
+      },
+      {
+       "on": 1,
+       "add": 1.5,
+       "pose": "hum",
+       "do": "nod"
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1330,
+    "acts": [
+     {
+      "pose": "neutral"
+     },
+     {
+      "on": 1,
+      "add": 1.2,
+      "pose": "proud",
+      "do": "dance"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "kind": "burst",
+     "n": "sweat-droplets",
+     "on": 1,
+     "x": 860,
+     "y": 420,
+     "count": 12,
+     "dur": 1.6
+    }
+   ],
+   "say": [
+    {
+     "who": "moti",
+     "on": 1,
+     "add": 1.6,
+     "text": {
+      "en": "hmm hm hmmm...",
+      "de": "hmm hm hmmm..."
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ]
+    },
+    {
+     "on": 1,
+     "add": 1.4,
+     "at": [
+      1090,
+      520
+     ],
+     "zoom": 1.35
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "story",
+   "set": "street",
+   "enter": "wipe",
+   "lines": [
+    {
+     "en": "Plan two: run away from it.",
+     "de": "Plan zwei: davor weglaufen.",
+     "tr": "İkinci plan: ondan kaçmak."
+    },
+    {
+     "en": "Bad news. It is faster.",
+     "de": "Schlechte Nachricht: Es ist schneller.",
+     "tr": "Kötü haber: O daha hızlı."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 300,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "run"
+      },
+      {
+       "on": 0,
+       "add": 0.2,
+       "x": 1250,
+       "dur": 4.5
+      },
+      {
+       "on": 1,
+       "add": 0.9,
+       "pose": "surprised",
+       "do": "hop"
+      },
+      {
+       "on": 1,
+       "add": 1.7,
+       "do": "",
+       "pose": "scared"
+      }
+     ]
+    }
+   ],
+   "shadow": "eyes",
+   "things": [
+    {
+     "n": "radio",
+     "x": -150,
+     "size": 240,
+     "acts": [
+      {
+       "on": 0,
+       "add": 0.8,
+       "x": 900,
+       "dur": 3.6,
+       "do": "bounce"
+      }
+     ]
+    },
+    {
+     "n": "dog",
+     "x": 1650,
+     "size": 230
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      700,
+      575
+     ]
+    },
+    {
+     "on": 0,
+     "add": 0.3,
+     "at": [
+      1100,
+      575
+     ],
+     "dur": 4.2
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "story",
+   "set": "lab",
+   "enter": "zoom",
+   "lines": [
+    {
+     "en": "Time to ask someone who measured it.",
+     "de": "Zeit, jemanden zu fragen, der es gemessen hat.",
+     "tr": "Bunu ölçen birine sorma vakti."
+    },
+    {
+     "en": "Chewing gum, she says. Really.",
+     "de": "Kaugummi, sagt sie. Wirklich.",
+     "tr": "Sakız, diyor. Ciddiyim."
+    }
+   ],
+   "cast": [
+    {
+     "who": "doc",
+     "x": 1180,
+     "acts": [
+      {
+       "pose": "neutral"
+      },
+      {
+       "on": 1,
+       "pose": "show",
+       "do": "talk",
+       "hold": "candy"
+      }
+     ]
+    },
+    {
+     "who": "moti",
+     "x": 620,
+     "acts": [
+      {
+       "pose": "sad"
+      },
+      {
+       "on": 1,
+       "add": 0.8,
+       "pose": "surprised"
+      }
+     ]
+    }
+   ],
+   "shadow": "copy",
+   "fx": [
+    {
+     "kind": "shock",
+     "on": 1,
+     "add": 0.8,
+     "x": 620,
+     "y": 420
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      900,
+      575
+     ],
+     "zoom": 1.05
+    },
+    {
+     "on": 1,
+     "at": "doc",
+     "zoom": 1.5
+    },
+    {
+     "on": 1,
+     "add": 1.6,
+     "at": "moti",
+     "zoom": 1.6,
+     "cut": true
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "type": "story",
+   "set": "stage",
+   "enter": "iris",
+   "music": "warm",
+   "lines": [
+    {
+     "en": "Morning. The big day.",
+     "de": "Morgen. Der große Tag.",
+     "tr": "Sabah oldu. Büyük gün."
+    },
+    {
+     "en": "Silence at last. Then the audience starts humming.",
+     "de": "Endlich Stille. Dann summt das Publikum los.",
+     "tr": "Sonunda sessizlik. Sonra seyirci mırıldanmaya başlıyor."
+    }
+   ],
+   "cast": [
+    {
+     "who": "moti",
+     "x": 960,
+     "acts": [
+      {
+       "pose": "proud"
+      },
+      {
+       "on": 1,
+       "add": 2.2,
+       "pose": "scared",
+       "do": "fall"
+      }
+     ]
+    }
+   ],
+   "things": [
+    {
+     "n": "microphone",
+     "x": 1160,
+     "size": 240
+    },
+    {
+     "n": "busts-in-silhouette",
+     "x": 420,
+     "y": 1090,
+     "size": 260,
+     "front": true,
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.4,
+       "do": "bounce"
+      }
+     ]
+    },
+    {
+     "n": "busts-in-silhouette",
+     "x": 1720,
+     "y": 1090,
+     "size": 260,
+     "front": true,
+     "acts": [
+      {
+       "on": 1,
+       "add": 1.5,
+       "do": "bounce"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "kind": "quake",
+     "on": 1,
+     "add": 2.7
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      575
+     ],
+     "zoom": 0.95
+    },
+    {
+     "on": 1,
+     "at": "moti",
+     "zoom": 1.3,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "p-livingroom",
+   "type": "story",
+   "set": "livingroom",
+   "enter": "cut",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "mia",
+     "on": 0,
+     "text": {
+      "en": "livingroom",
+      "de": "livingroom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-bedroom",
+   "type": "story",
+   "set": "bedroom",
+   "enter": "wipe",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "wave",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "ben",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "ben",
+     "on": 0,
+     "text": {
+      "en": "bedroom",
+      "de": "bedroom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-bedroomnight",
+   "type": "story",
+   "set": "bedroomnight",
+   "enter": "iris",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "opa",
+     "on": 0,
+     "text": {
+      "en": "bedroomnight",
+      "de": "bedroomnight"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-kitchen",
+   "type": "story",
+   "set": "kitchen",
+   "enter": "whip",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "text": {
+      "en": "kitchen",
+      "de": "kitchen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-bathroom",
+   "type": "story",
+   "set": "bathroom",
+   "enter": "zoom",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "doc",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "doc",
+     "on": 0,
+     "text": {
+      "en": "bathroom",
+      "de": "bathroom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-classroom",
+   "type": "story",
+   "set": "classroom",
+   "enter": "blink",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "shrug",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "kid",
+     "on": 0,
+     "text": {
+      "en": "classroom",
+      "de": "classroom"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-office",
+   "type": "story",
+   "set": "office",
+   "enter": "cut",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "boss",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "boss",
+     "on": 0,
+     "text": {
+      "en": "office",
+      "de": "office"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-lab",
+   "type": "story",
+   "set": "lab",
+   "enter": "wipe",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "wave",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "mia",
+     "on": 0,
+     "text": {
+      "en": "lab",
+      "de": "lab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-cafe",
+   "type": "story",
+   "set": "cafe",
+   "enter": "iris",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "ben",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "ben",
+     "on": 0,
+     "text": {
+      "en": "cafe",
+      "de": "cafe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-shop",
+   "type": "story",
+   "set": "shop",
+   "enter": "whip",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "opa",
+     "on": 0,
+     "text": {
+      "en": "shop",
+      "de": "shop"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-stage",
+   "type": "story",
+   "set": "stage",
+   "enter": "zoom",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "text": {
+      "en": "stage",
+      "de": "stage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-bus",
+   "type": "story",
+   "set": "bus",
+   "enter": "blink",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "shrug",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "doc",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "doc",
+     "on": 0,
+     "text": {
+      "en": "bus",
+      "de": "bus"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-cave",
+   "type": "story",
+   "set": "cave",
+   "enter": "cut",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "kid",
+     "on": 0,
+     "text": {
+      "en": "cave",
+      "de": "cave"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-street",
+   "type": "story",
+   "set": "street",
+   "enter": "wipe",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "wave",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "boss",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "boss",
+     "on": 0,
+     "text": {
+      "en": "street",
+      "de": "street"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-streetnight",
+   "type": "story",
+   "set": "streetnight",
+   "enter": "iris",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "mia",
+     "on": 0,
+     "text": {
+      "en": "streetnight",
+      "de": "streetnight"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-park",
+   "type": "story",
+   "set": "park",
+   "enter": "whip",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    },
+    {
+     "who": "ben",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "ben",
+     "on": 0,
+     "text": {
+      "en": "park",
+      "de": "park"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-forest",
+   "type": "story",
+   "set": "forest",
+   "enter": "zoom",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "opa",
+     "on": 0,
+     "text": {
+      "en": "forest",
+      "de": "forest"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-beach",
+   "type": "story",
+   "set": "beach",
+   "enter": "blink",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "shrug",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "text": {
+      "en": "beach",
+      "de": "beach"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-desert",
+   "type": "story",
+   "set": "desert",
+   "enter": "cut",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "doc",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "doc",
+     "on": 0,
+     "text": {
+      "en": "desert",
+      "de": "desert"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-snow",
+   "type": "story",
+   "set": "snow",
+   "enter": "wipe",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "wave",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "kid",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "kid",
+     "on": 0,
+     "text": {
+      "en": "snow",
+      "de": "snow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-underwater",
+   "type": "story",
+   "set": "underwater",
+   "enter": "iris",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "laugh",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "boss",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "boss",
+     "on": 0,
+     "text": {
+      "en": "underwater",
+      "de": "underwater"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-space",
+   "type": "story",
+   "set": "space",
+   "enter": "whip",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "scared",
+       "do": "shake"
+      }
+     ]
+    },
+    {
+     "who": "mia",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "mia",
+     "on": 0,
+     "text": {
+      "en": "space",
+      "de": "space"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-dream",
+   "type": "story",
+   "set": "dream",
+   "enter": "zoom",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "proud",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "ben",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "ben",
+     "on": 0,
+     "text": {
+      "en": "dream",
+      "de": "dream"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-head",
+   "type": "story",
+   "set": "head",
+   "enter": "blink",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "shrug",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "who": "opa",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "opa",
+     "on": 0,
+     "text": {
+      "en": "head",
+      "de": "head"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p-plain",
+   "type": "story",
+   "set": "plain",
+   "enter": "cut",
+   "shadow": "eyes",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 760,
+     "acts": [
+      {
+       "pose": "neutral",
+       "do": ""
+      }
+     ]
+    },
+    {
+     "who": "oma",
+     "x": 1240,
+     "acts": [
+      {
+       "pose": "show",
+       "do": "talk"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "A place to be.",
+     "de": "Ein Ort zum Sein.",
+     "tr": "Bir mekân."
+    }
+   ],
+   "say": [
+    {
+     "who": "oma",
+     "on": 0,
+     "text": {
+      "en": "plain",
+      "de": "plain"
+     }
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "a",
+   "title": {
+    "en": "Test",
+    "de": "Test"
+   },
+   "scenes": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ]
+  }
+ ],
+ "thumb": {
+  "text": {
+   "en": "MAKE IT STOP!",
+   "de": "HÖR AUF!"
+  },
+  "side": "left",
+  "y": 0.25,
+  "time": 1.5,
+  "scene": {
+   "set": "bedroomnight",
+   "cast": [
+    {
+     "who": "moti",
+     "x": 1010,
+     "acts": [
+      {
+       "pose": "plug",
+       "look": 0.3
+      }
+     ]
+    }
+   ],
+   "shadow": {
+    "x": 1330,
+    "acts": [
+     {
+      "pose": "laugh",
+      "do": "dance"
+     }
+    ]
+   },
+   "things": [
+    {
+     "n": "radio",
+     "x": 480,
+     "size": 330,
+     "front": true
+    }
+   ],
+   "fx": [
+    {
+     "kind": "rise",
+     "n": "musical-note",
+     "x": 560,
+     "y": 700,
+     "size": 130
+    }
+   ],
+   "camera": [
+    {
+     "at": [
+      960,
+      560
+     ],
+     "zoom": 1.35
+    }
+   ]
+  }
+ },
+ "youtube": {
+  "description": {
+   "en": "test",
+   "de": "test"
+  },
+  "tags": []
+ }
+}

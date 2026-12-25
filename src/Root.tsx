@@ -4,6 +4,7 @@ import {Episode, Lang, Plan, SceneCtx} from './ctx';
 import {CUSTOM, TYPES} from './scenes';
 import {Sheet} from './scenes/Sheet';
 import {Thumb} from './scenes/Library';
+import {Transition} from './Transition';
 
 const font = delayRender('font');
 new FontFace('PoppinsB', `url(${staticFile('fonts/Poppins-Bold.ttf')})`).load().then((f) => { (document.fonts as any).add(f); continueRender(font); });
@@ -11,11 +12,11 @@ new FontFace('PoppinsB', `url(${staticFile('fonts/Poppins-Bold.ttf')})`).load().
 type Props = {episode: string; out: string; lang: Lang; ep?: Episode; plan?: Plan};
 const Video: React.FC<Props> = ({out, lang, ep, plan}) => {
   const o = plan!.outputs.find((x) => x.id === out)!;
-  return <Series>{o.scenes.map((id) => {
+  return <Series>{o.scenes.map((id, k) => {
     const i = ep!.scenes.findIndex((x) => x.id === id), s = ep!.scenes[i], p = plan!.scenes[id];
     const S = s.type === 'custom' ? CUSTOM[s.component] : TYPES[s.type];
     if (!S) throw new Error(`${id}: unknown scene ${s.type} ${s.component ?? ''}`);
-    return <Series.Sequence key={id} durationInFrames={p.frames}><SceneCtx.Provider value={{s, p, lang, seed: i}}><S /></SceneCtx.Provider></Series.Sequence>;
+    return <Series.Sequence key={id} durationInFrames={p.frames}><SceneCtx.Provider value={{s, p, lang, seed: i}}><Transition enter={k ? s.enter : 'cut'} next={ep!.scenes.find((x) => x.id === o.scenes[k + 1])?.enter} frames={p.frames}><S /></Transition></SceneCtx.Provider></Series.Sequence>;
   })}</Series>;
 };
 const json = async (p: string) => (await fetch(staticFile(p))).json();
