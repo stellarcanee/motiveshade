@@ -13,6 +13,12 @@ import {SceneOpen} from './yawn/SceneOpen';
 import {SceneResist} from './yawn/SceneResist';
 import {SceneSix} from './yawn/SceneSix';
 import {SceneSnake} from './yawn/SceneSnake';
+import {SceneOpen as VoiceOpen} from './voice/SceneOpen';
+import {SceneRoads as VoiceRoads} from './voice/SceneRoads';
+import {SceneEars as VoiceEars} from './voice/SceneEars';
+import {SceneKnob as VoiceKnob} from './voice/SceneKnob';
+import {SceneLineup as VoiceLineup} from './voice/SceneLineup';
+import {SceneEnd as VoiceEnd} from './voice/SceneEnd';
 export const TYPES: Record<string, React.FC> = {moti: MotiScene, focus: Focus, compare: Compare, fact: Fact, bars: Bars, chain: Chain, crowd: Crowd, question: Question, brain: Brain, outro: Outro};
 /** Scenes drawn by hand for one episode: {"type": "custom", "component": "<name>"} */
-export const CUSTOM: Record<string, React.FC> = {'tickle-1': Scene01, 'tickle-2': Scene02, 'tickle-3': Scene03, 'tickle-4': Scene04, 'yawn-open': SceneOpen, 'yawn-resist': SceneResist, 'yawn-faces': SceneFaces, 'yawn-six': SceneSix, 'yawn-cool': SceneCool, 'yawn-lions': SceneLions, 'yawn-snake': SceneSnake, 'yawn-end': SceneEnd};
+export const CUSTOM: Record<string, React.FC> = {'tickle-1': Scene01, 'tickle-2': Scene02, 'tickle-3': Scene03, 'tickle-4': Scene04, 'yawn-open': SceneOpen, 'yawn-resist': SceneResist, 'yawn-faces': SceneFaces, 'yawn-six': SceneSix, 'yawn-cool': SceneCool, 'yawn-lions': SceneLions, 'yawn-snake': SceneSnake, 'yawn-end': SceneEnd, 'voice-open': VoiceOpen, 'voice-roads': VoiceRoads, 'voice-ears': VoiceEars, 'voice-knob': VoiceKnob, 'voice-lineup': VoiceLineup, 'voice-end': VoiceEnd};

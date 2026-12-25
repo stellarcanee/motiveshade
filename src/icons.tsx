@@ -5,6 +5,10 @@ const P = (d: string, st: string, w = 8, f = 'none') => <path d={d} stroke={st} 
 const F = (d: string, f: string) => <path d={d} fill={f} />;
 const face = (inner: React.ReactNode) => <><circle r={52} fill={s} /><path d="M30,-42 A52,52 0 0 1 20,48 Q46,0 30,-42" fill={sd} opacity={0.6} />{inner}</>;
 export const ICONS: Record<string, React.ReactNode> = {
+  mic: <><rect x={-20} y={-54} width={40} height={68} rx={20} fill={gr} />{P('M-20,-32 H20 M-20,-14 H20', n, 5)}{P('M-34,-4 Q-32,32 0,32 Q32,32 34,-4 M0,32 V50 M-22,52 H22', c, 9)}</>,
+  speaker: <>{F('M-48,-18 H-28 L2,-46 V46 L-28,18 H-48 Z', c)}{P('M18,-20 Q32,0 18,20 M32,-34 Q58,0 32,34', c, 9)}</>,
+  mirror: <><ellipse cy={-8} rx={38} ry={46} fill="#BFE6EE" /><ellipse cy={-8} rx={38} ry={46} fill="none" stroke={y} strokeWidth={11} />{P('M0,40 V54 M-22,56 H22', yd, 10)}{P('M-16,-24 L-2,-38 M-14,-4 L10,-28', c, 6)}</>,
+  earplug: <>{F('M-42,10 Q-42,-18 -10,-18 H30 Q50,0 30,18 H-10 Q-42,18 -42,10 Z', o)}{P('M30,-4 H52', od, 10)}{P('M-28,-6 Q-14,-12 4,-10', c, 6)}</>,
   shirt: <>{F('M-26,-46 L-56,-26 L-42,2 L-32,-4 V48 H32 V-4 L42,2 L56,-26 L26,-46 Q0,-26 -26,-46 Z', o)}{P('M-26,-46 Q0,-22 26,-46', od, 7)}</>,
   chair: <>{F('M-34,-54 H22 V8 H-34 Z', y)}{F('M-38,4 H40 V20 H-38 Z', yd)}{P('M-32,20 V54 M34,20 V54', k, 9)}</>,
   hand: <>{P('M-20,-6 V-36 M-3,-8 V-48 M14,-8 V-42 M29,0 V-26', s, 15)}{F('M-28,-10 H36 V20 Q32,52 4,52 Q-16,52 -28,30 Z', s)}{P('M-26,24 Q-46,14 -44,-4', s, 14)}{P('M-6,16 q14,-8 26,0', sd, 5)}</>,

@@ -15,6 +15,10 @@ const P: Record<string, Partial<Pose>> = {
   sleepy: {lid: 0.72, mw: 14, mc: -1, head: 9, headY: 8, brow: -0.2},
   yawn: {joy: 1, mw: 24, mo: 42, mc: 4, brow: 0.9, head: -8, rf: 1, rx: 34, ry: -420, rb: 1, rh: 'relax'},
   wave: {rx: 168, ry: -470, rb: 1, rf: 1, mw: 34, mc: 11, brow: 0.8, head: -4},
+  wince: {lid: 0.9, brow: 0.8, browTilt: -1.4, mw: 22, mc: -5, head: -7, headX: -8, lx: -150, ly: -300, lb: 1, rx: 150, ry: -300, rb: -1},
+  plug: {lx: -122, ly: -498, rx: 122, ry: -498, lb: 1, rb: -1, lh: 'grip', rh: 'grip', rf: 1, mw: 18, mc: 4, brow: 0.6},
+  hum: {lid: 0.85, mw: 13, mc: 3, brow: 0.6, head: 4},
+  talk: {mw: 18, mo: 18, mc: 4, brow: 0.5, rf: 1, rx: 74, ry: -384, rb: 1, rh: 'grip'},
   laugh: {},
 };
 export const POSES = Object.keys(P);
