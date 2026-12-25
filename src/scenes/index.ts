@@ -24,6 +24,10 @@ import {SceneLoop as WormLoop} from './earworm/SceneLoop';
 import {SceneGap as WormGap} from './earworm/SceneGap';
 import {SceneMouth as WormMouth} from './earworm/SceneMouth';
 import {ScenePush as WormPush} from './earworm/ScenePush';
+import {SceneRooms as DoorRooms} from './doorway/SceneRooms';
+import {SceneDesk as DoorDesk} from './doorway/SceneDesk';
+import {SceneLoad as DoorLoad} from './doorway/SceneLoad';
+import {SceneDrawers as DoorDrawers} from './doorway/SceneDrawers';
 export const TYPES: Record<string, React.FC> = {story: Story, moti: MotiScene, focus: Focus, compare: Compare, fact: Fact, bars: Bars, chain: Chain, crowd: Crowd, question: Question, brain: Brain, outro: Outro};
 /** Scenes drawn by hand for one episode: {"type": "custom", "component": "<name>"} */
-export const CUSTOM: Record<string, React.FC> = {'tickle-1': Scene01, 'tickle-2': Scene02, 'tickle-3': Scene03, 'tickle-4': Scene04, 'yawn-open': SceneOpen, 'yawn-resist': SceneResist, 'yawn-faces': SceneFaces, 'yawn-six': SceneSix, 'yawn-cool': SceneCool, 'yawn-lions': SceneLions, 'yawn-snake': SceneSnake, 'yawn-end': SceneEnd, 'voice-open': VoiceOpen, 'voice-roads': VoiceRoads, 'voice-ears': VoiceEars, 'voice-knob': VoiceKnob, 'voice-lineup': VoiceLineup, 'voice-end': VoiceEnd, 'earworm-loop': WormLoop, 'earworm-gap': WormGap, 'earworm-mouth': WormMouth, 'earworm-push': WormPush};
+export const CUSTOM: Record<string, React.FC> = {'tickle-1': Scene01, 'tickle-2': Scene02, 'tickle-3': Scene03, 'tickle-4': Scene04, 'yawn-open': SceneOpen, 'yawn-resist': SceneResist, 'yawn-faces': SceneFaces, 'yawn-six': SceneSix, 'yawn-cool': SceneCool, 'yawn-lions': SceneLions, 'yawn-snake': SceneSnake, 'yawn-end': SceneEnd, 'voice-open': VoiceOpen, 'voice-roads': VoiceRoads, 'voice-ears': VoiceEars, 'voice-knob': VoiceKnob, 'voice-lineup': VoiceLineup, 'voice-end': VoiceEnd, 'earworm-loop': WormLoop, 'earworm-gap': WormGap, 'earworm-mouth': WormMouth, 'earworm-push': WormPush, 'door-rooms': DoorRooms, 'door-desk': DoorDesk, 'door-load': DoorLoad, 'door-drawers': DoorDrawers};
