@@ -221,6 +221,8 @@ jobs:
     needs: [karar, birlestir]
     if: ${{ needs.karar.outputs.is != 'video' }}
     runs-on: ubuntu-latest
+    outputs:
+      kaggle: ${{ steps.k.outcome }}
     timeout-minutes: 350
     permissions:
       contents: write
@@ -236,32 +238,49 @@ jobs:
         with:
           node-version: 22
       - run: bash scripts/dene.sh "pip install -q 'kaggle>=2.2.6'"
-      - env:
+      - id: k
+        continue-on-error: true
+        env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_KULLANICI: ${{ vars.KAGGLE_KULLANICI }}
           SES_VERISI: ${{ vars.SES_VERISI }}
           EP: ${{ needs.birlestir.outputs.ep }}
         run: python scripts/kaggle_ses.py "$EP" && node scripts/check.mjs "$EP" --force
-      - env:
+      - if: ${{ steps.k.outcome == 'success' }}
+        env:
           EP: ${{ needs.birlestir.outputs.ep }}
         run: |
           git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "public/episodes/$EP"; git diff --cached --quiet || { git commit -q -m "Ses $EP (#$NO)"; git pull -q --rebase origin "$ANA"; git push -q origin "HEAD:$ANA"; }
           gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/ses-notu.md
-      - name: Hatanın nedenini yaz
-        if: ${{ failure() }}
-        run: if [ -f out/ses-hata.md ] && [ "${{ github.event_name }}" != workflow_dispatch ]; then { printf '🔎 **Neden:** '; cat out/ses-hata.md; } > out/h.md; gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/h.md; fi
+      - name: Yedeğe geç
+        if: ${{ steps.k.outcome != 'success' }}
+        run: |
+          { printf "🔀 Kaggle bu sefer olmadı, sesi GitHub'da üretiyorum. Bir şey yapmana gerek yok."; [ ! -f out/ses-hata.md ] || { printf '\n\nNeden: '; cat out/ses-hata.md; }; } > out/h.md
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/h.md
+  yedek:
+    name: "Ses yedeği"
+    needs: [karar, birlestir, ses]
+    if: ${{ !cancelled() && needs.ses.result == 'success' && needs.ses.outputs.kaggle != 'success' }}
+    permissions:
+      contents: write
+      issues: write
+    uses: ./.github/workflows/ses-github.yml
+    with:
+      episode: ${{ needs.birlestir.outputs.ep }}
+      sayfa: ${{ github.event.issue.number || inputs.sayfa }}
+    secrets: inherit
   video:
     name: "Video"
-    needs: [karar, birlestir, ses]
-    if: ${{ !cancelled() && needs.birlestir.result == 'success' && (needs.ses.result == 'success' || needs.karar.outputs.is == 'video') }}
+    needs: [karar, birlestir, ses, yedek]
+    if: ${{ !cancelled() && needs.birlestir.result == 'success' && (needs.ses.outputs.kaggle == 'success' || needs.yedek.result == 'success' || needs.karar.outputs.is == 'video') }}
     uses: ./.github/workflows/render.yml
     with:
       episode: ${{ needs.birlestir.outputs.ep }}
       force: true
   sonuc:
     name: "Haber ver"
-    needs: [karar, birlestir, ses, video]
+    needs: [karar, birlestir, ses, yedek, video]
     if: ${{ always() && contains(fromJson('["onay","ses","video"]'), needs.karar.outputs.is) }}
     runs-on: ubuntu-latest
     permissions:
@@ -270,7 +289,7 @@ jobs:
       - env:
           EP: ${{ needs.birlestir.outputs.ep }}
           B: ${{ needs.birlestir.result }}
-          S: ${{ needs.ses.result }}
+          S: ${{ needs.yedek.result == 'skipped' && needs.ses.result || needs.yedek.result }}
           V: ${{ needs.video.result }}
           OLAY: ${{ github.event_name }}
         run: |

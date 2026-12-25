@@ -24,6 +24,15 @@ def find_voice():
     if len(mine) == 1: print("Hesaptaki tek veri seti kullanılıyor."); return mine[0]   # the notebook checks that it holds a voice recording
     if mine: dur(f"`{USER}` hesabında {len(mine)} veri seti var ama ses örneği olan seçilemedi. Adresinin son kısmını GitHub'da `SES_VERISI` değişkenine yaz.")
     dur(f"`{USER}` Kaggle hesabında hiç veri seti yok. Ses örneği başka bir hesapta olabilir ya da bu hesaba henüz yüklenmemiş.")
+def note():
+    low = [r for r in json.load(open(f"public/episodes/{EP}/heard.json", encoding="utf-8")) if r["score"] < .95]; os.makedirs("out", exist_ok=True)
+    with open("out/ses-notu.md", "w", encoding="utf-8") as f:
+        if low: f.write(f"⚠️ {len(low)} cümlede telaffuz şüpheli, videoda dikkatle dinle:\n" + "\n".join(f"- {r['lang']} {r['scene']}: “{r['script']}” → duyulan: “{r['heard']}”" for r in low[:15]))
+        else: f.write("Telaffuz kontrolü temiz.")
+# other uses:  kaggle_ses.py <episode> ornek <folder> (only the voice sample) · kaggle_ses.py <episode> not (only the note)
+if sys.argv[2:3] == ["ornek"]: kg("datasets", "download", find_voice(), "-p", sys.argv[3], "--unzip"); sys.exit(0)
+if sys.argv[2:3] == ["not"]: note(); sys.exit(0)
+QUEUE = 15 * 60   # Kaggle sometimes leaves a notebook in the queue for hours; after this the backup on GitHub takes over
 W = "out/kaggle"; shutil.rmtree(W, ignore_errors=True); os.makedirs(W); D = f"public/episodes/{EP}"
 FILES = {"timing.json", "narration.mp3", "narration-de.mp3", "captions.json", "captions-de.json", "heard.json"}
 
@@ -60,26 +69,30 @@ def produce():
     if "not valid dataset" in out: dur("Kaggle ses örneği veri setini deftere bağlayamadı.", out[-400:])
     m = re.search(r"version (\d+) successfully", out)
     if not m: raise Again("Kaggle defteri başlatmadı (haftalık GPU süresi dolmuş olabilir).")
-    run = f"{KERNEL}/{m[1]}"; t0 = time.time(); last = ""
+    wait(f"{KERNEL}/{m[1]}")
+
+def state(run): return (re.search(r'status "(?:\w+\.)?(\w+)"', kg("kernels", "status", run, tries=5)) or [0, "?"])[1].upper()
+def wait(run):
+    t0 = time.time(); last = ""
     while True:
-        time.sleep(WAIT); st = kg("kernels", "status", run, tries=5); s = (re.search(r'status "(?:\w+\.)?(\w+)"', st) or [0, "?"])[1].upper()
+        time.sleep(WAIT); s = state(run)
         if s != last: print(f"{int(time.time() - t0) // 60} dk: {s}", flush=True); last = s
         if s == "COMPLETE": break
         if s in ("ERROR", "CANCEL_ACKNOWLEDGED", "CANCEL_REQUESTED"): raise Again(f"Kaggle defteri hata verdi. Kaydı: https://www.kaggle.com/code/{KERNEL}")
-        if time.time() - t0 > 5 * 3600: dur("Kaggle 5 saatte bitmedi.")
+        if s == "QUEUED" and time.time() - t0 > QUEUE: dur("Kaggle işi sıraya aldı ama başlatmadı.")
+        if time.time() - t0 > 2.5 * 3600: dur("Kaggle 2,5 saatte bitmedi.")
     if not fetch(run): raise Again(f"Ses üretildi ama indirilen dosya bu metne uymuyor ya da eksik. Defter: https://www.kaggle.com/code/{KERNEL}")
 
-# a sound that was made but never arrived is used again instead of spending GPU time twice
+# a sound that was made but never arrived is used again; a notebook that still waits in the queue is not started twice
+def old():
+    r = subprocess.run(["kaggle", "kernels", "status", KERNEL], capture_output=True, text=True); return next((x for x in ("QUEUED", "RUNNING") if x in (r.stdout + r.stderr).upper()), "")
 if not os.path.exists(f"{D}/timing.json") and fetch(KERNEL, quiet=True): print("Son çalıştırmada üretilen hazır ses kullanıldı.")
+elif old() == "QUEUED": dur("Kaggle'da önceki iş hâlâ sırada bekliyor.")
 else:
-    for i in range(3):
+    for i in range(2):
         try: produce(); break
         except Again as e:
             print(f"! {i + 1}. deneme: {e}", flush=True)
-            if i == 2: dur(str(e))
+            if i == 1: dur(str(e))
             time.sleep(WAIT * 5)
-low = [r for r in json.load(open(f"{D}/heard.json", encoding="utf-8")) if r["score"] < .95]
-with open("out/ses-notu.md", "w", encoding="utf-8") as f:
-    if low: f.write(f"⚠️ {len(low)} cümlede telaffuz şüpheli, videoda dikkatle dinle:\n" + "\n".join(f"- {r['lang']} {r['scene']}: “{r['script']}” → duyulan: “{r['heard']}”" for r in low[:15]))
-    else: f.write("Telaffuz kontrolü temiz.")
-print("✓ ses hazır")
+note(); print("✓ ses hazır")

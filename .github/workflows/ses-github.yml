@@ -1,0 +1,83 @@
+name: Ses yedeği (GitHub)
+# Kaggle ekran kartı vermezse aynı ses modeli burada, 16 parça halinde çalışır.
+on:
+  workflow_call:
+    inputs:
+      episode: {type: string, required: true}
+      sayfa: {type: string, required: true}
+env:
+  EP: ${{ inputs.episode }}
+  KAGGLE_KULLANICI: ${{ vars.KAGGLE_KULLANICI }}
+  SES_VERISI: ${{ vars.SES_VERISI }}
+jobs:
+  parca:
+    name: "Ses ${{ matrix.k }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Kurulum
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          bash scripts/dene.sh "pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu"
+          bash scripts/dene.sh "pip install -q chatterbox-tts faster-whisper num2words soundfile 'setuptools<81'"
+          python -m venv /tmp/kg; bash scripts/dene.sh "/tmp/kg/bin/pip install -q 'kaggle>=2.2.6'"
+      - name: Ses örneği
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: PATH="/tmp/kg/bin:$PATH" python scripts/kaggle_ses.py "$EP" ornek "$RUNNER_TEMP/ornek"
+      - name: Cümleleri oku
+        env:
+          K: ${{ matrix.k }}
+        run: bash scripts/dene.sh "python -u scripts/ses_github.py parca '$EP' '$K' 16 '$RUNNER_TEMP/ornek'"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ses-parca-${{ matrix.k }}
+          path: out/parca-ses/*.pkl
+          retention-days: 1
+          overwrite: true
+  topla:
+    name: "Sesi birleştir"
+    needs: parca
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NO: ${{ inputs.sayfa }}
+      ANA: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ses-parca-*
+          path: out/parca-ses
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          bash scripts/dene.sh "pip install -q numpy soundfile num2words"
+          python scripts/ses_github.py topla "$EP"
+          node scripts/check.mjs "$EP" --force
+          python scripts/kaggle_ses.py "$EP" not
+          git config user.name "MotiveShade hattı"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "public/episodes/$EP"; git diff --cached --quiet || { git commit -q -m "Ses $EP (#$NO)"; git pull -q --rebase origin "$ANA"; git push -q origin "HEAD:$ANA"; }
+          gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/ses-notu.md
