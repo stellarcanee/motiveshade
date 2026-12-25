@@ -51,17 +51,18 @@ World units: feet at y = 960, Moti is 720 tall, visible x from 140 to 1780 at zo
 |---|---|
 | `set` | livingroom bedroom bedroomnight kitchen bathroom classroom office lab cafe shop stage bus cave street streetnight park forest beach desert snow underwater space dream head plain (`head` = inside a mind) |
 | `enter` | transition into the scene: cut (default) wipe iris whip zoom blink. Use it at turns, not everywhere |
-| `cast` | `[{who, x, y?, wear: [object], behind?, acts: [{on, add, pose, do, x, look, hold, dur}]}]`. who: moti mia ben opa oma doc kid boss. `x` makes them walk. `look` -1 to 1. `hold` an object or null. The first act is the starting state |
+| `cast` | `[{who, x, y?, wear: [object], behind?, acts: [{on, add, pose, do, x, look, hold, dur}]}]`. who: moti mia ben opa oma doc kid boss. `x` makes them walk. `look` -1 to 1. `hold` an object or null (the shadow can hold things too). `wear` in an act changes what they wear (`["headphone"]`, `[]`). The first act is the starting state |
 | `do` | jump hop shake dance nod no talk run sit lie fall float shrink sneak, "" stops |
 | `shadow` | "copy", "eyes", "none" or `{x, acts}` with its own acting. On the wall indoors, on the ground outdoors |
-| `things` | `[{n, id?, x, y?, size, r?, flip?, front?, mid?, from: {on, add}, acts: [{on, add, x, y, size, r, dur, do, to}]}]`. `n` = one of 1,300 objects (`node scripts/nesne.mjs word`). `size` = height. Stands on y (960); `mid` centres it. `from` = pops up then. do: shake spin float bounce beat swing drop wiggle gone. `to` turns it into another object |
+| `things` | `[{n, id?, x, y?, size, r?, paint?, flip?, front?, mid?, from: {on, add}, acts: [{on, add, x, y, size, r, dur, do, to}]}]`. `n` = one of 1,300 objects (`node scripts/nesne.mjs word`). `size` = height. Stands on y (960); `mid` centres it. `from` = pops up then. `paint` = other colour, e.g. "#8B5CC6" (say purple, show purple). do: shake spin float bounce beat swing drop wiggle gone. `to` turns it into another object |
 | `camera` | `[{at: [x, y] or a name, zoom}, {on, add, at, zoom, dur, cut}]`. zoom 1 wide, 1.6 face, 0.9 very wide. Shorts are framed automatically |
 | `say` | `[{who, on, add, dur, text: {en, de}, think?}]`, at most five words |
 | `fx` | `[{kind, on, add, dur, x, y, n?, count, size}]`: burst rain rise orbit (with object `n` or confetti), waves, shock, quake |
+| `tune` | `[{on, add}]`: a short five-note melody of our own, for scenes in which a song is heard |
 | `word` | one big word: `{on, add, dur, text, x, y, size}` |
 | `source` | small print when a study is shown |
 
-Stage it like a film: wide to show the place, close for a face, a hard `cut` for a joke. Give people distance (about 380 units), keep the shadow visible, let things react to each other. Do not illustrate words with a floating object when somebody could do the thing. Every line needs an event with that `on`.
+Stage it like a film: wide to show the place, close for a face, a hard `cut` for a joke. Give people distance (about 380 units), keep the shadow visible, let things react to each other. Do not illustrate words with a floating object when somebody could do the thing. Every line needs an event with that `on`. What the narration names must be what the picture shows: the same colour, the same person doing it, looking the right way (animals look left, `flip` turns them right).
 
 **Cover:** `thumb: {text, side: left/right, y, time, scene: {set, cast, shadow, things, fx, camera}}`: one funny or worrying moment of this episode, big face, open eyes, at most three words that do not repeat the title. Never the same arrangement twice.
 
