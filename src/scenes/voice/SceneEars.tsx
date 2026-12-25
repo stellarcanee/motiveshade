@@ -28,8 +28,8 @@ export const SceneEars: React.FC = () => {
       <g transform={`translate(${MX} ${GY})`}><Character pose={p} id="vem" /></g>
       {[0, 1, 2, 3].map((i) => { const u = (t * 0.45 + i / 4) % 1, q = i % 2 ? 1 : -1;
         return <g key={i} opacity={(1 - u) * span(t, 0.8, 23)}><Icon name="music" x={MX + q * (150 + u * (130 - big * 60))} y={head + 40 - u * 190} s={(0.42 + big * 0.3)} /></g>; })}
-      {shut > 0.02 && <g transform={`translate(${tall ? 990 : 1540} ${tall ? 90 : 420}) scale(${pop(t, 10.6) * (1 + Math.sin(t * 30) * 0.015)})`} opacity={shut}>
-        <Text x={0} y={0} text="MMMMM!" max={tall ? 900 : 440} size={tall ? 150 : 120} rows={1} fill="#FFD66B" /></g>}
+      {shut > 0.02 && <g transform={`translate(${tall ? 990 : 1560} ${tall ? 90 : 420}) scale(${pop(t, 10.6) * (1 + Math.sin(t * 30) * 0.015)})`} opacity={shut}>
+        <Text x={0} y={0} text="MMMMM!" max={tall ? 900 : 380} size={tall ? 150 : 88} rows={1} fill="#FFD66B" /></g>}
       {t < 5.8 && <g opacity={1 - fade(t, 5.4)}><Text x={tall ? 990 : 1540} y={tall ? 90 : 420} text={de ? 'SUMM!' : 'HUM!'} max={440} size={tall ? 120 : 110} rows={1} o={fade(t, 0.4)} /></g>}
       {t > 16.6 && t < 19.4 && <Text x={tall ? 990 : 1540} y={tall ? 90 : 420} text="mm" max={300} size={56} rows={1} o={fade(t, 16.7)} />}
     </Stage>

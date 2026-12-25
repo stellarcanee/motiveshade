@@ -18,11 +18,12 @@ export const SceneLineup: React.FC = () => {
   const cw = tall ? 420 : 380, ch = tall ? 400 : 520;
   const lift = kf(t, [[19.4, 0], [20.6, 1]]);
   const [wx, wy] = cards[WIN];
-  const s = tall ? 0.72 : 0.95, shX = wx + (tall ? 70 : 250), shY = tall ? 1470 : 1070;
-  const come = kf(t, [[17.6, 420], [19.0, 0, 'out']]);
-  const grab = fade(t, 18.8);
+  const s = tall ? 0.72 : 0.95, shX = tall ? wx - 440 : wx + 300, shY = tall ? 1470 : 1070;
+  const come = kf(t, [[17.6, tall ? -620 : 420], [19.0, 0, 'out']]);
+  const grab = kf(t, [[18.8, 0], [19.3, 1], [20.9, 1], [21.4, 0]]); // lets go again, so the face and the stars stay visible
   const bottom = wy + ch * 0.08 + lift * ch * 0.22;
-  const sp = {...idle(t, 2), lx: lerp(-112, (wx + 40 - shX) / s, grab), ly: lerp(-190, (bottom - shY) / s, grab), lh: 'grip' as const, lb: 1, head: -6 * grab};
+  const gx = (wx + (tall ? -150 : 40) - shX) / s, gy = (bottom - shY) / s;
+  const sp = {...idle(t, 2), ...(tall ? {rx: lerp(112, gx, grab), ry: lerp(-190, gy, grab), rh: 'grip' as const, rb: 1, head: 6 * grab} : {lx: lerp(-112, gx, grab), ly: lerp(-190, gy, grab), lh: 'grip' as const, lb: 1, head: -6 * grab})};
   return (
     <AbsoluteFill><svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
       <Bg k="teal" W={W} H={H} />
@@ -46,9 +47,9 @@ export const SceneLineup: React.FC = () => {
           {playing && <Waves x={60} y={-ch * 0.2} t={t} k={1} dir={0} size={0.5} />}
         </g>;
       })}
-      {t > 19.9 && <g transform={`translate(${tall ? 420 : 800} ${tall ? 1345 : 910}) scale(${pop(t, 19.9)})`}>
-        <Text x={0} y={0} text={de ? 'DEINE EIGENE!' : 'YOUR OWN!'} max={tall ? 620 : 600} size={tall ? 96 : 80} rows={1} fill="#FFD66B" /></g>}
-      {t > 17.6 && <g transform={`translate(${shX + come} ${shY}) scale(${s})`}><Shadow pose={sp} color={DARK} id="ls" t={t} look={-9} /></g>}
+      {t > 19.9 && <g transform={`translate(${tall ? 770 : 800} ${tall ? 1345 : 910}) scale(${pop(t, 19.9)})`}>
+        <Text x={0} y={0} text={de ? 'DEINE EIGENE!' : 'YOUR OWN!'} max={tall ? 500 : 600} size={tall ? 84 : 80} rows={1} fill="#FFD66B" /></g>}
+      {t > 17.6 && <g transform={`translate(${shX + come} ${shY}) scale(${s})`}><Shadow pose={sp} color={DARK} id="ls" t={t} look={tall ? 9 : -9} /></g>}
       <Source W={W} H={H} text="Hughes & Harrison, Perception 2013" />
     </svg></AbsoluteFill>
   );
