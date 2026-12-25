@@ -12,27 +12,27 @@ import {useScene} from '../ctx';
 // One staged moment, described in video.json: place + cast + objects + camera. See CLAUDE.md, "Story scenes".
 const GY = 960, WALL = 925;
 type When = {on?: number; add?: number};
-type Act = When & {pose?: string; do?: string; x?: number; y?: number; look?: number; dur?: number; hold?: string | null};
+type Act = When & {pose?: string; do?: string; x?: number; y?: number; look?: number; dur?: number; hold?: string | null; wear?: string[]};
 type Person = {who: string; id?: string; x: number; y?: number; k?: number; wear?: string[]; acts?: Act[]; behind?: boolean};
-type Thing = {n: string; id?: string; x: number; y?: number; size?: number; r?: number; flip?: boolean; front?: boolean; mid?: boolean; acts?: (When & {x?: number; y?: number; size?: number; r?: number; do?: string; dur?: number; to?: string})[]; from?: When};
+type Thing = {n: string; id?: string; x: number; y?: number; size?: number; r?: number; paint?: string; flip?: boolean; front?: boolean; mid?: boolean; acts?: (When & {x?: number; y?: number; size?: number; r?: number; do?: string; dur?: number; to?: string})[]; from?: When};
 const HATS: Record<string, [number, number, number]> = {'top-hat': [0, -690, 220], crown: [0, -676, 170], headphone: [0, -560, 290], 'graduation-cap': [0, -660, 250], 'billed-cap': [10, -640, 220], 'womans-hat': [0, -640, 280], sunglasses: [0, -512, 190], glasses: [0, -512, 190], goggles: [0, -512, 200], 'military-helmet': [0, -640, 250], 'rescue-workers-helmet': [0, -640, 250], scarf: [0, -370, 190], ribbon: [70, -640, 110], 'cowboy-hat-face': [0, -520, 300], 'party-popper': [0, -690, 120]};
 
-const Sil: React.FC<{p: Pose; color: string; id: string; t: number; look: number; wear?: string[]; eyes: number}> = ({p, color, id, t, look, eyes}) => {
+const Sil: React.FC<{p: Pose; color: string; id: string; t: number; look: number; eyes: number; prop?: React.ReactNode}> = ({p, color, id, t, look, eyes, prop}) => {
   const lid = 1 - blinks(t % 3.7, [2.4]);
-  return <Character pose={p} shade={color} id={id}>{eyes > 0 && [-40, 40].map((x) => <g key={x}>{p.joy > 0.5 ? <path d={`M${x - 20},-494 Q${x + 2},-522 ${x + 24},-494`} stroke="#C9F0D6" strokeWidth={9} strokeLinecap="round" fill="none" /> : <><ellipse cx={x + 4} cy={-500} rx={20} ry={26 * lid + 2} fill="#C9F0D6" /><circle cx={x + 4 + look * 9} cy={-497} r={lid > 0.5 ? 9 : 0} fill={color} /></>}</g>)}
+  return <Character pose={p} shade={color} id={id} prop={prop}>{eyes > 0 && [-40, 40].map((x) => <g key={x}>{p.joy > 0.5 ? <path d={`M${x - 20},-494 Q${x + 2},-522 ${x + 24},-494`} stroke="#C9F0D6" strokeWidth={9} strokeLinecap="round" fill="none" /> : <><ellipse cx={x + 4} cy={-500} rx={20} ry={26 * lid + 2} fill="#C9F0D6" /><circle cx={x + 4 + look * 9} cy={-497} r={lid > 0.5 ? 9 : 0} fill={color} /></>}</g>)}
     {p.mo > 6 && <ellipse cx={0} cy={-446 + p.mo * 0.05} rx={p.mw} ry={p.mo * 0.5} fill="#C9F0D6" />}</Character>;
 };
 
 /** Position, pose and held object of one person at time t. Walks by itself when `x` changes. */
 const perform = (t: number, who: Person, cue: (on?: number, add?: number) => number, seed: number) => {
   const acts = who.acts?.length ? who.acts : [{pose: 'neutral'} as Act];
-  let p = pose(acts[0].pose ?? 'neutral'), x = who.x, y = who.y ?? 0, rot = 0, look = acts[0].look ?? 0, hold = acts[0].hold ?? null, act = acts[0].do ?? '', since = 0, k = 1, prev = act, wave = acts[0].pose === 'wave' ? 1 : 0, L = acts[0].pose === 'laugh' ? 1 : 0, sc = acts[0].pose === 'scared' ? 1 : 0, walk = 0, dir = 1;
+  let p = pose(acts[0].pose ?? 'neutral'), x = who.x, y = who.y ?? 0, rot = 0, look = acts[0].look ?? 0, hold = acts[0].hold ?? null, wear = acts[0].wear ?? who.wear ?? [], act = acts[0].do ?? '', since = 0, k = 1, prev = act, wave = acts[0].pose === 'wave' ? 1 : 0, L = acts[0].pose === 'laugh' ? 1 : 0, sc = acts[0].pose === 'scared' ? 1 : 0, walk = 0, dir = 1;
   acts.forEach((a, i) => {
     const at = i ? cue(a.on, a.add ?? 0) : -9; if (t < at - 0.12) return;
     if (i && a.pose) { const m = kf(t, [[at - 0.12, 0], [at + 0.22, 1, 'back']]), on = (n: string) => (a.pose === n ? 1 : 0); p = mix(p, pose(a.pose), m); wave += (on('wave') - wave) * m; L += (on('laugh') - L) * m; sc += (on('scared') - sc) * m; }
     if (i && (a.x != null || a.y != null)) { const x1 = a.x ?? x, d = a.dur ?? Math.max(0.5, Math.min(2.2, Math.abs(x1 - x) / 420)), m = kf(t, [[at, 0], [at + d, 1]]); if (m > 0 && m < 1 && Math.abs(x1 - x) > 20) { walk = Math.min(1, m * 8, (1 - m) * 8); dir = Math.sign(x1 - x); } x = lerp(x, x1, m); y = lerp(y, a.y ?? y, m); }
     if (a.look != null) look = lerp(look, a.look, kf(t, [[at, 0], [at + 0.2, 1]]));
-    if (a.hold !== undefined) hold = a.hold;
+    if (a.hold !== undefined) hold = a.hold; if (a.wear) wear = a.wear;
     if (i) { prev = act; act = a.do ?? ''; since = at; k = prev === act ? 1 : kf(t, [[at, 0], [at + 0.35, 1]]); }
   });
   const u = t - since, b = Math.sin(t * 2.6 + seed);
@@ -57,7 +57,7 @@ const perform = (t: number, who: Person, cue: (on?: number, add?: number) => num
   if (walk > 0) { const s = Math.sin(t * 11) * walk; p = {...p, fly: p.fly - Math.max(0, s) * 40, fry: p.fry - Math.max(0, -s) * 40, flx: p.flx + s * 26, frx: p.frx + s * 26, lift: p.lift + Math.abs(s) * 10, lx: p.lx + s * 30, rx: p.rx + s * 30, lean: p.lean + dir * 4 * walk, gx: lerp(p.gx, dir * 0.9, walk)}; }
   p = {...p, sy: p.sy + b * 0.006, sx: p.sx - b * 0.004, head: p.head + Math.sin(t * 1.3 + seed) * 1.2, hair: p.hair + b * 2, gx: Math.max(-1, Math.min(1, p.gx + look)), lid: Math.max(p.lid, blinks((t + seed * 0.37) % 3.4, [1.6, 2.9])), ry: p.ry + wave * Math.sin(t * 13) * 14, rx: p.rx + wave * Math.sin(t * 13) * 26 + sc * Math.sin(t * 38) * 2.5, lx: p.lx + sc * Math.sin(t * 41) * 2.5};
   if (L > 0.02) p = laugh(p, t, L);
-  return {p, x, y, rot, look, hold, k: (who.k ?? 1) * (LOOKS[who.who]?.k ?? 1)};
+  return {p, x, y, rot, look, hold, wear, k: (who.k ?? 1) * (LOOKS[who.who]?.k ?? 1)};
 };
 
 const thing = (t: number, o: Thing, cue: (on?: number, add?: number) => number, seed: number) => {
@@ -91,12 +91,22 @@ const Fx: React.FC<{f: any; t: number; cue: any}> = ({f, t, cue}) => {
   return null;
 };
 
-/** Speech or thought, always inside the picture. */
-const Bubble: React.FC<{b: any; x: number; y: number; t: number; a: number; z: number; text: string; think?: boolean; lo: number; hi: number; top: number}> = ({top, x, y: y1, t, a, z, text, think, lo, hi}) => {
+/** Speech or thought, always inside the picture. In a close shot there is no room above the head, so it moves beside the face. */
+const Bubble: React.FC<{x: number; y: number; face?: {x: number; y: number; r: number}; avoid: number[]; t: number; a: number; z: number; text: string; think?: boolean; lo: number; hi: number; top: number}> = ({x, y, face, avoid, t, a, z, text, think, lo, hi, top}) => {
   const k = kf(t, [[a, 0], [a + 0.25, 1, 'back']]) * (1 - kf(t, [[z, 0], [z + 0.15, 1]])); if (k <= 0.01) return null;
-  const f = fit(text, Math.min(560, hi - lo - 140), 58, 3), w = Math.max(...f.lines.map((l) => textW(l, f.size))) + 90, h = f.lines.length * f.size * 1.12 + 62, cx = Math.max(lo + w / 2 + 20, Math.min(hi - w / 2 - 20, x)), cy = Math.max(top + h / 2 + 24, y1 - h / 2 - 50), y = Math.max(y1, cy + h / 2 + 36);
-  return <g transform={`translate(${x} ${y}) scale(${k}) translate(${-x} ${-y})`}>
-    {think ? <><circle cx={x + 6} cy={y - 4} r={12} fill="#FFFAF0" /><circle cx={x + 2} cy={y - 34} r={20} fill="#FFFAF0" /></> : <path d={`M${x - 26},${cy + h / 2 - 14} L${x},${y} L${x + 34},${cy + h / 2 - 14} Z`} fill="#FFFAF0" />}
+  const box = (max: number) => { const f = fit(text, max, 58, 3); return {f, w: Math.max(...f.lines.map((l) => textW(l, f.size))) + 90, h: f.lines.length * f.size * 1.12 + 62}; };
+  let {f, w, h} = box(Math.min(560, hi - lo - 140)), cx = Math.max(lo + w / 2 + 20, Math.min(hi - w / 2 - 20, x)), cy = y - h / 2 - 50, side = 0;
+  if (cy - h / 2 < top + 16) {
+    if (face) {
+      const L = face.x - face.r - lo, R = hi - face.x - face.r, crowd = (d: number) => avoid.filter((v) => Math.sign(v - face.x) === d && Math.abs(v - face.x) < face.r + 420).length;
+      side = crowd(1) !== crowd(-1) && Math.min(L, R) > 230 ? (crowd(1) < crowd(-1) ? 1 : -1) : R > L ? 1 : -1;
+      ({f, w, h} = box(Math.max(170, (side > 0 ? R : L) - 150))); cx = face.x + side * (face.r + 50 + w / 2); cy = Math.max(top + h / 2 + 24, face.y - h * 0.2);
+    } else { cy = top + h / 2 + 24; }
+  }
+  const px = side && face ? face.x + side * face.r : x, py = side && face ? face.y + 30 : Math.max(y, cy + h / 2 + 36);
+  return <g transform={`translate(${px} ${py}) scale(${k}) translate(${-px} ${-py})`}>
+    {think ? <><circle cx={side ? px + side * 8 : px + 6} cy={py - 4} r={12} fill="#FFFAF0" /><circle cx={side ? px + side * 32 : px + 2} cy={side ? py - 14 : py - 34} r={20} fill="#FFFAF0" /></>
+      : side ? <path d={`M${cx - side * (w / 2 - 14)},${cy - 24} L${px},${py} L${cx - side * (w / 2 - 14)},${cy + 26} Z`} fill="#FFFAF0" /> : <path d={`M${x - 26},${cy + h / 2 - 14} L${px},${py} L${x + 34},${cy + h / 2 - 14} Z`} fill="#FFFAF0" />}
     <rect x={cx - w / 2} y={cy - h / 2} width={w} height={h} rx={think ? h / 2.2 : 34} fill="#FFFAF0" /><Text x={cx} y={cy} mid text={text} max={w} size={f.size} rows={3} fill={COL.ink} /></g>;
 };
 
@@ -123,24 +133,27 @@ export const Story: React.FC<{s?: any; still?: number}> = ({still}) => {
   if (tall) cy = cy - (z < 1.3 ? 0.06 * h : 0.02 * h) + (GY - 560) * 0.35 * (1 / z); 
   cy = Math.min(cy, (tall ? GY + 0.24 * h : 1130) - h / 2 + (z > 1.3 && !tall ? 0 : 0)); const x0 = cx - w / 2 + Math.sin(t * 61) * quake, y0 = cy - h / 2 + Math.cos(t * 53) * quake;
   const sh = s.shadow, SP = sh && sh !== 'none' ? (() => { const m = P.find((q) => q.c.who === 'moti'); if (sh === 'copy' || !sh.acts) return m ? {...m, x: m.x + (set.out ? 0 : m.x > 1130 ? -330 : 330), eyes: sh === 'copy' ? 0 : 1} : null; return {...perform(t, {who: 'moti', x: sh.x ?? (m?.x ?? 800) + 330, y: sh.y, k: sh.k, acts: sh.acts}, cue, seed + 7), eyes: 1}; })() : null;
+  // a held object never covers the face of the one who holds it
+  const held = (q: {hold: string | null; p: Pose}) => (q.hold ? <Obj n={q.hold} x={q.p.ry < -350 ? Math.max(q.p.rx + 14, 185) : q.p.rx + 14} y={q.p.ry - 34} size={150} mid /> : undefined);
   const person = (q: (typeof P)[number], i: number) => { const lie = Math.abs(q.rot) > 45; return <g key={i}>
     {q.y > -40 || lie ? <ellipse cx={q.x + (lie ? Math.sign(q.rot) * 300 * q.k : 12)} cy={GY + Math.min(0, q.c.y ?? 0) + 4} rx={(lie ? 330 : 125) * q.k} ry={15} fill="#1B1030" opacity={0.38} /> : null}
-    <g transform={`translate(${q.x} ${GY + q.y}) rotate(${q.rot}) scale(${q.k})`}><Character pose={q.p} look={LOOKS[q.c.who]} id={`c${i}`} prop={q.hold ? <Obj n={q.hold} x={q.p.rx + 14} y={q.p.ry - 34} size={150} mid /> : undefined}>
-      {(q.c.wear ?? []).map((n) => { const [hx, hy, hs] = HATS[n] ?? [0, -680, 190]; return <Obj key={n} n={n} x={hx} y={hy} size={hs} mid />; })}</Character></g></g>; };
-  const obj = (q: (typeof T)[number], i: number) => <g key={i}>{!q.o.mid && Math.abs(q.y - GY) < 90 && <ellipse cx={q.x} cy={q.y} rx={q.size * 0.42 * Math.abs(q.sx)} ry={12} fill="#1B1030" opacity={0.28} />}<Obj n={q.n} x={q.x} y={q.y} size={q.size} r={q.r} flip={q.o.flip} mid={q.o.mid} sx={q.sx} sy={q.sy} /></g>;
+    <g transform={`translate(${q.x} ${GY + q.y}) rotate(${q.rot}) scale(${q.k})`}><Character pose={q.p} look={LOOKS[q.c.who]} id={`c${i}`} prop={held(q)}>
+      {q.wear.map((n) => { const [hx, hy, hs] = HATS[n] ?? [0, -680, 190]; return <Obj key={n} n={n} x={hx} y={hy} size={hs} mid />; })}</Character></g></g>; };
+  const obj = (q: (typeof T)[number], i: number) => <g key={i}>{!q.o.mid && Math.abs(q.y - GY) < 90 && <ellipse cx={q.x} cy={q.y} rx={q.size * 0.42 * Math.abs(q.sx)} ry={12} fill="#1B1030" opacity={0.28} />}<Obj n={q.n} x={q.x} y={q.y} size={q.size} r={q.r} flip={q.o.flip} mid={q.o.mid} sx={q.sx} sy={q.sy} paint={q.o.paint} /></g>;
   const lo = x0, hi = x0 + w, ink = set.dark || ['stage', 'plain', 'livingroom', 'underwater', 'bedroom', 'head', 'cafe'].includes(s.set) ? COL.cream : COL.ink;
   return <AbsoluteFill><svg width={W} height={H} viewBox={`${x0} ${y0} ${w} ${h}`}>
     <defs><clipPath id="stw"><rect x={-1600} y={-1700} width={5200} height={2576} /></clipPath></defs>
     <set.Back t={t} cx={cx} />
-    {SP && (set.out ? <g transform={`translate(${SP.x} ${GY + 4}) skewX(38) scale(1 ${tall ? -0.42 : -0.26}) translate(0 ${SP.y})`} ><g transform={`rotate(${SP.rot}) scale(${SP.k})`}><Sil p={SP.p} color={set.shade} id="ss" t={t} look={SP.look} eyes={SP.eyes} /></g></g>
-      : <g clipPath="url(#stw)"><g transform={`translate(${SP.x} ${WALL + SP.y}) rotate(${SP.rot}) scale(${SP.k})`}><Sil p={SP.p} color={set.shade} id="ss" t={t} look={SP.look} eyes={SP.eyes} /></g></g>)}
+    {SP && (set.out ? <g transform={`translate(${SP.x} ${GY + 4}) skewX(38) scale(1 ${tall ? -0.42 : -0.26}) translate(0 ${SP.y})`} ><g transform={`rotate(${SP.rot}) scale(${SP.k})`}><Sil p={SP.p} color={set.shade} id="ss" t={t} look={SP.look} eyes={SP.eyes} prop={sh !== 'copy' ? held(SP) : undefined} /></g></g>
+      : <g clipPath="url(#stw)"><g transform={`translate(${SP.x} ${WALL + SP.y}) rotate(${SP.rot}) scale(${SP.k})`}><Sil p={SP.p} color={set.shade} id="ss" t={t} look={SP.look} eyes={SP.eyes} prop={sh !== 'copy' ? held(SP) : undefined} /></g></g>)}
     {P.filter((q) => q.c.behind).map((q, i) => person(q, 20 + i))}
     {T.filter((q) => !q.o.front).map(obj)}
     {P.filter((q) => !q.c.behind).map(person)}
     {T.filter((q) => q.o.front).map((q, i) => obj(q, 50 + i))}
     {(s.fx ?? []).map((f: any, i: number) => <Fx key={i} f={f} t={t} cue={cue} />)}
-    {(s.say ?? []).map((b: any, i: number) => { const [bx, by] = spot(b.who), q = P.find((r) => (r.c.id ?? r.c.who) === b.who), sp = b.who === 'shadow' && SP ? [SP.x, WALL + SP.y - 700 * SP.k] : null; const a = cue(b.on, b.add ?? 0); return <Bubble key={i} b={b} x={sp ? sp[0] : bx + 60} y={sp ? sp[1] : q ? (Math.abs(q.rot) > 45 ? by - 90 : by - 320 * q.k) : by - 120} t={t} a={a} z={a + (b.dur ?? 2.6)} text={tx(b.text)} think={b.think} lo={lo} hi={hi} top={y0 + (tall ? h * 0.05 : 0)} />; })}
-    {s.word && (() => { const a = cue(s.word.on, s.word.add ?? 0), k = kf(t, [[a, 0], [a + 0.25, 1, 'back']]) * (1 - kf(t, [[a + (s.word.dur ?? 99), 0], [a + (s.word.dur ?? 99) + 0.2, 1]])), wx = x0 + w * (tall ? 0.5 : s.word.x ?? 0.5), wy = y0 + h * (tall ? 0.16 : s.word.y ?? 0.14); return k > 0.01 && <g transform={`translate(${wx} ${wy}) scale(${k})`}><Text x={0} y={0} mid text={tx(s.word.text)} max={w * (tall ? 0.88 : s.word.max ?? 0.7)} size={(tall ? 0.125 : 0.09) * w * (s.word.size ?? 1)} rows={2} fill={s.word.color ?? ink} /></g>; })()}
+    {(s.say ?? []).map((b: any, i: number) => { const [bx, by] = spot(b.who), q = P.find((r) => (r.c.id ?? r.c.who) === b.who), sp = b.who === 'shadow' && SP ? [SP.x, WALL + SP.y - 700 * SP.k] : null; const a = cue(b.on, b.add ?? 0); const up = q && Math.abs(q.rot) < 45, face = sp ? {x: SP!.x, y: WALL + SP!.y - 500 * SP!.k, r: 150 * SP!.k} : up ? {x: q!.x, y: GY + q!.y - q!.p.lift - 500 * q!.k, r: 150 * q!.k} : undefined;
+      return <Bubble key={i} x={sp ? sp[0] : bx + 60} y={sp ? sp[1] : q ? (Math.abs(q.rot) > 45 ? by - 90 : by - 320 * q.k) : by - 120} face={face} avoid={[...P.filter((r) => r !== q).map((r) => r.x), ...(SP && !sp && !set.out ? [SP.x] : [])]} t={t} a={a} z={a + (b.dur ?? 2.6)} text={tx(b.text)} think={b.think} lo={lo} hi={hi} top={y0 + (tall ? h * 0.05 : 0)} />; })}
+    {s.word && (() => { const a = cue(s.word.on, s.word.add ?? 0), k = kf(t, [[a, 0], [a + 0.25, 1, 'back']]) * (1 - kf(t, [[a + (s.word.dur ?? 99), 0], [a + (s.word.dur ?? 99) + 0.2, 1]])), wx = x0 + w * (tall ? 0.5 : s.word.x ?? 0.5), wy = y0 + h * (tall ? 0.16 : s.word.y ?? 0.14); return k > 0.01 && <g transform={`translate(${wx} ${wy}) scale(${k})`}><Text x={0} y={0} mid text={tx(s.word.text)} max={w * (tall ? 0.88 : s.word.max ?? 0.7)} size={(tall ? 0.125 : 0.09) * w * (s.word.size ?? 1)} rows={2} fill={s.word.color ?? ink} edge={(s.word.color ?? ink) === COL.ink ? '#FFF9EC' : '#1B1030'} /></g>; })()}
     {s.source && <text x={tall ? cx : x0 + w * 0.03} y={y0 + h * (tall ? 0.8 : 0.955)} textAnchor={tall ? 'middle' : 'start'} fontFamily="PoppinsB" fontSize={w * (tall ? 0.031 : 0.0146)} fill={COL.cream} stroke="#1B1030" strokeOpacity={0.45} strokeWidth={w * 0.004} paintOrder="stroke">{s.source}</text>}
   </svg></AbsoluteFill>;
 };

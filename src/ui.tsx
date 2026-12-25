@@ -25,10 +25,10 @@ export const fit = (text: string, max: number, size: number, rows = 2) => {
   }
   return {lines: [text], size: 20};
 };
-export const Text: React.FC<{x: number; y: number; text: string; max: number; size: number; rows?: number; fill?: string; anchor?: 'start' | 'middle'; o?: number; ls?: number; mid?: boolean}> =
-({x, y, text, max, size, rows = 2, fill = COL.cream, anchor = 'middle', o = 1, ls = 0, mid}) => {
+export const Text: React.FC<{x: number; y: number; text: string; max: number; size: number; rows?: number; fill?: string; anchor?: 'start' | 'middle'; o?: number; ls?: number; mid?: boolean; edge?: string}> =
+({x, y, text, max, size, rows = 2, fill = COL.cream, anchor = 'middle', o = 1, ls = 0, mid, edge}) => {
   const f = fit(text, max, size, rows), y0 = mid ? y - ((f.lines.length - 1) * f.size * 1.12) / 2 + f.size * 0.35 : y;
-  return <g fontFamily="PoppinsB" fontWeight={700} fontSize={f.size} fill={fill} textAnchor={anchor} opacity={o} letterSpacing={ls}>{f.lines.map((l, i) => <text key={i} x={x} y={y0 + i * f.size * 1.12}>{l}</text>)}</g>;
+  return <g fontFamily="PoppinsB" fontWeight={700} fontSize={f.size} fill={fill} textAnchor={anchor} opacity={o} letterSpacing={ls} {...(edge ? {stroke: edge, strokeWidth: f.size * 0.16, strokeLinejoin: 'round' as const, paintOrder: 'stroke'} : {})}>{f.lines.map((l, i) => <text key={i} x={x} y={y0 + i * f.size * 1.12}>{l}</text>)}</g>;
 };
 export const Pill: React.FC<{x: number; y: number; text: string; size?: number; k?: number; fill?: string; color?: string; max?: number}> = ({x, y, text, size = 42, k = 1, fill = COL.coral, color = COL.cream, max = 900}) => {
   const f = fit(text, max, size, 1), w = textW(f.lines[0], f.size) + f.size * 1.7;

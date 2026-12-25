@@ -135,14 +135,20 @@ def fx(name):
     elif name == "servo": t = T(1.0); x = (sw(210 + 130 * t) + .4 * sw(630 + 390 * t)) * np.clip(t / .08, 0, 1) * np.clip((1 - t) / .15, 0, 1) * .28
     elif name == "whoosh": t = T(.5); e = np.sin(np.pi * np.clip(t / .5, 0, 1)) ** 2; x = (flt(rng.standard_normal(len(t)), [500, 2600], "band")) * e * .9
     elif name == "thud": t = T(.4); x = sw(60 + 90 * np.exp(-t * 30)) * np.exp(-t * 11)
+    elif name == "tune":   # five notes of our own: doo-bi doo, pur-ple shoe
+        x = np.zeros(int(SR * 3.4), np.float32)
+        for at, m in [(0, 76), (.21, 72), (.42, 76), (.84, 79), (1.05, 77), (1.26, 74)]:
+            n = note("mar", m) * .8 + 0; b = note("pluck", m - 12); i = int(at * SR); x[i:i + len(n)] += n; x[i:i + len(b)] += b * .5
+        x = x[: int(SR * 2.4)]
     else: sys.exit(f"✗ bilinmeyen efekt: {name}")
     x = x * np.minimum(1, np.arange(len(x)) / 60); _c["fx", name] = x.astype(np.float32); return _c["fx", name]
 
-FXVOL = dict(pop=.2, tick=.16, ding=.15, boing=.24, down=.2, up=.18, servo=.2, whoosh=.16, thud=.4)
+FXVOL = dict(pop=.2, tick=.16, ding=.15, boing=.24, down=.2, up=.18, servo=.2, whoosh=.16, thud=.4, tune=.3)
 AUTO = {"focus": "pop", "compare": "pop", "fact": "up", "bars": "up", "moti": "pop", "brain": "ding", "chain": "tick", "outro": "ding", "question": "thud", "crowd": "pop"}
 def cues(s, sp):
     """Effects written in the episode, otherwise one small sound whenever something new appears."""
     L = sp["lines"]
+    for c in s.get("tune", []): yield L[c.get("on", 0)]["start"] + c.get("add", 0), "tune"
     if "sfx" in s:
         for c in s["sfx"]: yield (real(sp["warp"], c["at"]) if "at" in c else L[c.get("on", 0)]["start"] + c.get("add", 0)), c["s"]
         return

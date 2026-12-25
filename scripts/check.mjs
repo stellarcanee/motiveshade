@@ -16,11 +16,12 @@ const DO = ['', 'jump', 'hop', 'shake', 'dance', 'nod', 'no', 'talk', 'run', 'si
 const story = (s, e, n, thumb) => {
   const ob = (x) => { if (x && !OBJ.has(x)) e(`nesne yok: "${x}" (node scripts/nesne.mjs <kelime>)`); }, moved = new Set([0]), on = (x, w) => { if (x?.on != null) { if (!(Number.isInteger(x.on) && x.on >= 0 && x.on < n)) e(`${w}: "on" ${x.on}, ama ${n} cümle var.`); else moved.add(x.on); } };
   if (!PLACES.includes(s.set)) e(`bilinmeyen mekân "${s.set}"`);
-  const acts = (l, w) => (l ?? []).forEach((a) => { on(a, w); if (a.pose && !poses.includes(a.pose)) e(`bilinmeyen poz "${a.pose}"`); if (a.do && !DO.includes(a.do)) e(`bilinmeyen hareket "${a.do}"`); ob(a.hold); });
+  const acts = (l, w) => (l ?? []).forEach((a) => { on(a, w); if (a.pose && !poses.includes(a.pose)) e(`bilinmeyen poz "${a.pose}"`); if (a.do && !DO.includes(a.do)) e(`bilinmeyen hareket "${a.do}"`); ob(a.hold); (a.wear ?? []).forEach(ob); });
   for (const c of s.cast ?? []) { if (!WHO.includes(c.who)) e(`bilinmeyen kişi "${c.who}"`); if (typeof c.x !== 'number') e(`${c.who}: "x" eksik.`); (c.wear ?? []).forEach(ob); acts(c.acts, c.who); }
   if (s.shadow && typeof s.shadow === 'object') acts(s.shadow.acts, 'shadow'); else if (s.shadow && !['copy', 'eyes', 'none'].includes(s.shadow)) e(`bilinmeyen gölge "${s.shadow}"`);
   for (const o of s.things ?? []) { ob(o.n); if (typeof o.x !== 'number') e(`${o.n}: "x" eksik.`); on(o.from, o.n); (o.acts ?? []).forEach((a) => { on(a, o.n); ob(a.to); if (a.do && !MOVE.includes(a.do)) e(`${o.n}: bilinmeyen hareket "${a.do}"`); }); }
   const names = [...(s.cast ?? []).map((c) => c.id ?? c.who), ...(s.things ?? []).map((o) => o.id ?? o.n), 'shadow'];
+  for (const c of s.tune ?? []) on(c, 'tune');
   for (const c of s.camera ?? []) { on(c, 'camera'); if (c.at != null && !Array.isArray(c.at) && !names.includes(c.at)) e(`kamera "${c.at}" sahnede yok.`); }
   for (const f of s.fx ?? []) { on(f, 'fx'); ob(f.n); if (!FXK.includes(f.kind)) e(`bilinmeyen efekt "${f.kind}"`); }
   for (const b of s.say ?? []) { on(b, 'say'); if (!names.includes(b.who)) e(`konuşan "${b.who}" sahnede yok.`); if (!b.text) e('konuşma balonu boş.'); both(b.text, s.id); }
