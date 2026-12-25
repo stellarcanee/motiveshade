@@ -9,7 +9,8 @@ Konuyu yaz, onay ver, videoyu indir. Uzun video ve Short, İngilizce ve Almanca.
 
 | Yorum | Ne olur |
 |---|---|
-| `onay` | Kaggle sesi, GitHub videoları üretir |
+| `onay` | Ses ve videolar GitHub'da üretilir |
+| `ses kaggle` | Sesi bu seferlik Kaggle'da üretir, olmazsa kendiliğinden GitHub'a geçer (`onay kaggle` da olur) |
 | `düzelt: …` | İsteğine göre taslak yenilenir |
 | `devam` | Yarıda kalan yazma işi hemen sürer (yazmasan da saatte bir kendisi dener) |
 | `ses` | Ses ve videolar yeniden üretilir |
@@ -28,6 +29,9 @@ Hataları sen takip etmezsin:
 4. "Hazır" yorumundaki bağlantıdan `video-<bölüm>` dosyasını indir, izle, YouTube'a yükle.
 
 Hazır yazılmış bir bölümü üretmek için başlığa klasör adını yaz: `Bölüm: ms01-tickle`.
+
+## Ses nerede üretilir
+Varsayılan yer `ayarlar.json` dosyasındadır: `"ses": "github"`. Kalıcı olarak Kaggle'a dönmek için bunu `"kaggle"` yap. Kaggle dosyaları (`kaggle/`, `scripts/kaggle_ses.py`) silinmez: GitHub yolu da aynı defteri ve Kaggle'daki gizli ses örneğini kullanır.
 
 ## İndirilen dosyalar
 Her yükleme için ayrı klasör vardır: `1-uzun-video`, `2-short-a`, `3-short-b`, `4-short-c`. Her birinin içinde:

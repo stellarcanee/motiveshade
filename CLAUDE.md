@@ -1,6 +1,6 @@
 # MotiveShade: rules for writing and building episodes
 
-Channel: the hidden reason behind everyday things. English main language, German second. General audience (never "made for kids"). Faceless 2D animation; narration is the owner's cloned voice (Chatterbox on Kaggle). The owner, Sirac, reads Turkish: every line carries `tr` and he approves the Turkish before anything is produced. Talk to him in short, plain Turkish.
+Channel: the hidden reason behind everyday things. English main language, German second. General audience (never "made for kids"). Faceless 2D animation; narration is the owner's cloned voice (Chatterbox, on GitHub by default, on Kaggle on request: `ayarlar.json`; keep the files of both ways). The owner, Sirac, reads Turkish: every line carries `tr` and he approves the Turkish before anything is produced. Talk to him in short, plain Turkish.
 
 **Signature:** Moti lives the question. His **shadow** has a will of its own. It must do something that changes the story in every episode, but its part changes: helper, trickster, wrong, rival, scared, teacher, thief, late. Never end again on "the shadow knew it all along".
 
@@ -80,4 +80,4 @@ The owner opens an issue titled `Bölüm: <topic>`. `.github/workflows/bolum.yml
 
 ## Check before delivering
 `node scripts/check.mjs <id> --before-voice`, then `python scripts/build.py plan <id>` and `node scripts/preview.mjs <id>`; look at every picture in both languages and formats. The checker refuses missing translations, unknown names, two neighbouring scenes of one type, more than 25 % of one type and text shared with earlier episodes.
-Without a voice file the engine estimates sentence lengths, so previews work before Kaggle.
+Without a voice file the engine estimates sentence lengths, so previews work before the voice exists.

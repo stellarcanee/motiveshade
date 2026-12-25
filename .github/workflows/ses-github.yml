@@ -1,5 +1,5 @@
-name: Ses yedeği (GitHub)
-# Kaggle ekran kartı vermezse aynı ses modeli burada, 16 parça halinde çalışır.
+name: Ses (GitHub)
+# Ses modeli ekran kartı olmadan, 16 parça halinde yan yana çalışır. Kaggle yolu: kaggle_ses.py, seçimi: ayarlar.json
 on:
   workflow_call:
     inputs:
@@ -50,6 +50,7 @@ jobs:
   topla:
     name: "Sesi birleştir"
     needs: parca
+    if: ${{ !cancelled() && needs.parca.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

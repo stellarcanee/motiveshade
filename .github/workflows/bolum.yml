@@ -30,6 +30,7 @@ jobs:
       is: ${{ steps.k.outputs.is }}
       dal: ${{ steps.k.outputs.dal }}
       ep: ${{ steps.k.outputs.ep }}
+      yer: ${{ steps.k.outputs.yer }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -54,6 +55,11 @@ jobs:
           case "$C" in
             onay*) IS=onay;; yaz|düzelt*|duzelt*|devam*) IS=yaz;; ses*) IS=ses;; video*) IS=video;;
           esac
+          # sesin nerede üretileceği: ayarlar.json, tek seferlik istek: "ses kaggle", "onay kaggle", "ses github"
+          YER=$(jq -r '.ses // "github"' ayarlar.json 2>/dev/null || echo github)
+          case "$C" in onay\ kaggle*|ses\ kaggle*) YER=kaggle;; onay\ github*|ses\ github*) YER=github;; esac
+          [ "$YER" = kaggle ] || YER=github
+          echo "yer=$YER" >> "$GITHUB_OUTPUT"; if [ "$YER" = kaggle ]; then NEREDE="Kaggle'da"; else NEREDE="GitHub'da"; fi
           for x in yaziliyor onay-bekliyor bekliyor-devam bekliyor-ses bekliyor-video sirada; do gh label create "$x" -R "$R" --force >/dev/null || true; done
           if [ "$IS" = yaz ] && git log --format=%s -F --grep "onaylandı (#$NO)" | grep -q .; then
             gh issue comment "$NO" -R "$R" -b "Bu bölüm onaylandı ve ana depoda. Sesi ya da videoyu yenilemek için \`ses\` ya da \`video\` yaz; yeni bir konu için yeni issue aç."
@@ -72,8 +78,8 @@ jobs:
           echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "dal=$DAL" >> "$GITHUB_OUTPUT"; echo "ep=$EP" >> "$GITHUB_OUTPUT"
           case "$IS" in
             yaz) M="✍️ Yazıyorum: araştırma, metin, sahneler ve ön izleme."; gh issue edit "$NO" -R "$R" --add-label yaziliyor --remove-label "sirada,onay-bekliyor,bekliyor-devam";;
-            onay) M="🎙️ Onay alındı. Ses Kaggle'da üretiliyor, ardından videolar çizilecek.";;
-            ses) M="🎙️ Ses Kaggle'da üretiliyor, ardından videolar çizilecek.";; video) M="🎬 Videolar yeniden çiziliyor.";; *) exit 0;;
+            onay) M="🎙️ Onay alındı. Ses $NEREDE üretiliyor, ardından videolar çizilecek.";;
+            ses) M="🎙️ Ses $NEREDE üretiliyor, ardından videolar çizilecek.";; video) M="🎬 Videolar yeniden çiziliyor.";; *) exit 0;;
           esac
           [ "$IS" = yaz ] || gh issue edit "$NO" -R "$R" --remove-label "bekliyor-ses,bekliyor-video"
           [ "$OLAY" = workflow_dispatch ] || gh issue comment "$NO" -R "$R" -b "$M [Canlı durum]($GITHUB_SERVER_URL/$R/actions/runs/$GITHUB_RUN_ID)"
@@ -219,7 +225,7 @@ jobs:
   ses:
     name: "Ses (Kaggle)"
     needs: [karar, birlestir]
-    if: ${{ needs.karar.outputs.is != 'video' }}
+    if: ${{ needs.karar.outputs.is != 'video' && needs.karar.outputs.yer == 'kaggle' }}
     runs-on: ubuntu-latest
     outputs:
       kaggle: ${{ steps.k.outcome }}
@@ -259,9 +265,10 @@ jobs:
           { printf "🔀 Kaggle bu sefer olmadı, sesi GitHub'da üretiyorum. Bir şey yapmana gerek yok."; [ ! -f out/ses-hata.md ] || { printf '\n\nNeden: '; cat out/ses-hata.md; }; } > out/h.md
           gh issue comment "$NO" -R "$GITHUB_REPOSITORY" -F out/h.md
   yedek:
-    name: "Ses yedeği"
+    name: "Ses (GitHub)"
     needs: [karar, birlestir, ses]
-    if: ${{ !cancelled() && needs.ses.result == 'success' && needs.ses.outputs.kaggle != 'success' }}
+    # varsayılan yol; Kaggle seçilmiş ama olmamışsa da buraya geçilir
+    if: ${{ !cancelled() && needs.birlestir.result == 'success' && needs.karar.outputs.is != 'video' && (needs.karar.outputs.yer != 'kaggle' || (needs.ses.result == 'success' && needs.ses.outputs.kaggle != 'success')) }}
     permissions:
       contents: write
       issues: write
